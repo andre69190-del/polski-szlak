@@ -1,5 +1,13 @@
 # Arbeitsstand (laufend gepflegt)
 
+## Aktuell: Version 3.9 (14.11.2026)
+- Inhalt: 40 Orte (Szlak 1 A1: 16, Szlak 2 A2: 12, Szlak 3 B1: 12 mit Buch „Klucz z Wieliczki“), B1-Probeprüfung, Urkunde je Szlak, Tagesrunde, Serie mit freiem Tag pro Woche. Details: docs/AENDERUNGSPROTOKOLL.md.
+- Stimmen: Piper Gosia/Darek (audio/<stimme>/<schlüssel>.mp3); Muttersprachler-Aufnahmen in audio/native/ haben Vorrang (voices.json → native).
+- **Aufnahmen Magdalena:** Leselisten docs/aufnahmen/paket1–3 (PDF/HTML). Sprachmemos → Ordner feedback/aufnahmen → `python3 tools/audio_split.py <paket> <unit-id> <datei>` (ordnet auch Wiederholungen über die Satzlänge zu; Probe: tests/audio_split_test.py). Danach audio/native/ + audio/voices.json committen, Andre lädt hoch. Vorher: schriftliche Zustimmung (docs/PRUEFUNG_MAGDALENA.md) und Hinweis im Impressum/Datenschutz.
+- Prüfung: Sopot vollständig geprüft (Magdalena), Badge „geprüft“ aus data.json → reviewed (tools/review_apply.py).
+- **Beim Nutzer offen:** deploy/supabase_ps_progress_backup.sql und supabase_ps_review_status.sql ausführen (falls noch nicht), Testzeilen in ps_feedback und Test-Konten löschen.
+- Git auf Andres PC: ohne Löschrecht bleiben .lock/tmp_obj-Dateien liegen → nach jedem Commit nach _archiv/git_tmp verschieben.
+
 ## Aktuell: Version 3.1 (28.10.2026, nachts)
 - 3.0 ist live (Andre hat hochladen.bat ausgeführt). GitHub-Check von 3.0 war rot: Tour-Fenster blieb über Spielen liegen → in 3.1 behoben, in frischer Kopie von GitHub zweimal grün getestet.
 - KI-Gespräch gebaut (Client + deploy/functions/ps-chat + deploy/supabase_ps_chat.sql + docs/KI_GESPRAECH.md). **Beim Nutzer offen:** SQL ausführen, Groq-Schlüssel holen, Funktion in den Ordner der Edge Functions legen, LLM_*-Variablen setzen, Dienst neu starten. Danach Anbieter in datenschutz.html konkret nennen.

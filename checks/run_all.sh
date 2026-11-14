@@ -16,6 +16,7 @@ run "Barrierefreiheit"         python3 checks/a11y_check.py
 run "WCAG-Kontrast"            python3 checks/contrast_check.py
 run "Performance / Größe"      python3 checks/perf_check.py
 run "Logik-Tests (core.js)"    node    --test tests/core.test.js
+if [ -d audio/darkman ] && [ -d audio/gosia ] && command -v ffmpeg >/dev/null; then run "Aufnahmen schneiden (Probe)" python3 tests/audio_split_test.py; fi
 if [ "$1" = "--ui" ]; then run "Browser-Test (Playwright)" python3 tests/ui_test.py; fi
 echo ""; echo "############################################################"
 [ "$rc" -eq 0 ] && echo "# GESAMT: alles bestanden ✓" || echo "# GESAMT: mindestens ein Check meldet Befunde (siehe oben)"

@@ -423,7 +423,7 @@ with sync_playwright() as p:
     np_.click('#ob-why [data-v="travel"]'); np_.click('#ob-goal [data-v="3"]'); np_.click('#ob-go'); np_.wait_for_timeout(300)
     np_.evaluate("() => window.PSApp.go('city', 0)"); np_.wait_for_selector('.li [data-say]')
     txt = np_.locator('.li [data-say]').first.get_attribute('data-say')
-    import re as _re
+    import re as _re; re = _re
     def _fnv(t):
         t = _re.sub(r'\s+', ' ', t.replace('…', '')).strip().lower(); h = 2166136261; bb = t.encode('utf-16-le')
         for i in range(0, len(bb), 2): h ^= int.from_bytes(bb[i:i + 2], 'little'); h = (h * 16777619) & 0xFFFFFFFF
@@ -435,6 +435,8 @@ with sync_playwright() as p:
     np_.locator('.li [data-say]').first.click(); np_.wait_for_timeout(200)
     pl = np_.evaluate("() => window.__played")
     (ok if pl and pl[-1].endswith('/audio/native/' + nk + '.mp3') else bad)('Muttersprachler-Aufnahme vor Gerätestimme: %s' % pl[-1:])
+    np_.evaluate("() => window.PSApp.go('me')"); np_.wait_for_selector('#vs-src')
+    (ok if re.search('echter Stimme|native speaker from Krak', np_.inner_text('#voice')) else bad)('Einstellungen nennen die Muttersprachler-Aufnahmen')
     nx.close()
 
     # ---------- 3.5 Weiterlernen statt warten, „sicher“ erklärt ----------
