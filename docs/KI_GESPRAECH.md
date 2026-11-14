@@ -123,3 +123,13 @@ Invoke-RestMethod -Method Post -Uri https://supabase.arndt-software.de/functions
 - Die **Datenschutzerklärung** nennt den Anbieter nur allgemein („z. B. Groq oder Google“). Wenn feststeht, welchen du nutzt, den Namen dort eintragen (`datenschutz.html`, Abschnitt KI-Gespräch).
 - Limit ändern: `CHAT_DAILY_LIMIT` anpassen und den Dienst neu starten.
 - Anbieter wechseln: die drei `LLM_*`-Variablen ändern und den Dienst neu starten.
+
+
+## Aktualisieren (z. B. 3.10: Schreibwerkstatt und B1)
+
+Wenn sich `deploy/functions/ps-chat/index.ts` ändert, muss die neue Fassung auf den Server – sonst zeigt die App bei der KI-Korrektur „wird gerade eingerichtet“ (das Gespräch selbst läuft weiter):
+
+1. Auf dem gleichen Weg wie beim Einrichten (Coolify-Dateiansicht des Dienstes **supabase-edge-functions** oder per SSH mit `nano`) die Datei `/home/deno/functions/ps-chat/index.ts` öffnen.
+2. Den gesamten Inhalt durch die neue Datei aus dem Projektordner ersetzen und speichern.
+3. Den Dienst **supabase-edge-functions** neu starten (Restart). Variablen und Schlüssel bleiben unverändert.
+4. Test: in der App Üben → Schreibwerkstatt → Aufgabe schreiben → „Von der KI korrigieren lassen“.

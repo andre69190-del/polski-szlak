@@ -1,5 +1,14 @@
 # Polski Szlak – Änderungsprotokoll
 
+## 3.10 · 14.11.2026 · Schreibwerkstatt mit KI-Korrektur
+
+- **Schreibwerkstatt** (Üben → „📝 Schreibwerkstatt“, `renderWrite`): 10 Aufgaben (5× A2, 5× B1) mit je drei Inhaltspunkten, Mindestlänge, Musterlösung (DE/EN-Übersetzung, vorlesen). Ablauf: schreiben → eigene Prüfung (Anrede, Bitte/Frage, Gruß, Zeitformen/Verknüpfungen, Länge) + Inhaltspunkte abhaken → Musterlösung. Ergebnis in `S.write[id]` (bestes, Versuche, letzter Text); `mergeSave` übernimmt das bessere Ergebnis (Test in core.test.js).
+- **KI-Korrektur:** `ps-chat` kennt `mode: "write"` – korrigierte Fassung, bis 8 Fehler mit Erklärung, abgedeckte Inhaltspunkte, Bewertung 0–100, Lob und Tipp; gleiches Konto und Tageslimit. Die B1-Probeprüfung nutzt das direkt (statt den Text ins Gespräch zu kopieren).
+- **KI-Gespräch auf B1:** neues Feld `cefr` (Szlak 3 → B1). Ältere Server-Funktion bekommt weiter `level` A2, die App bleibt verträglich; ohne aktualisierte Funktion erscheint „wird gerade eingerichtet“.
+- Inhalte in `content/pisanie/tasks.py`, nachgeladen aus `data-pisanie.json` (Größenbudget); im Prüfmodus neuer Abschnitt „Pisanie (wzory)“.
+- **Beim Nutzer:** neue `deploy/functions/ps-chat/index.ts` auf den Server kopieren und Edge-Functions neu starten (Anleitung docs/KI_GESPRAECH.md, Abschnitt „Aktualisieren“).
+- Service Worker Cache v3-10, `data-pisanie.json` im Dockerfile und im Cache.
+
 ## 3.9 · 14.11.2026 · Tagesrunde, Urkunde als Bild, leichterer Einstieg
 
 - **Tagesrunde** (`dayround`, Karte `dayBox` auf der Startseite): 6 fällige Wörter (gewichtet), 1 Hörübung, 1 Schreibaufgabe, 1 Satzbau aus der aktuellen Stadt. Ergebnis zählt für die Serie.

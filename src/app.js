@@ -21,6 +21,13 @@
   var POL_URL = 'data-polacy.json', polWait = null;
   /* 3.3: Szlak 2 (A2) und 3 (B1) kommen aus data-szlak.json und werden direkt nach Szlak 1 eingefügt – Fortschritt hängt nur an den IDs */
   var S3_URL = 'data-szlak.json', s3Wait = null;
+  /* 3.10: Schreibwerkstatt aus data-pisanie.json */
+  var PI_URL = 'data-pisanie.json', piWait = null, piOff = false;
+  function needWrite(cb, quiet) {
+    if (RAW.write || !RAW.writeLazy) return cb();
+    if (!piWait) piWait = fetch(PI_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { RAW.write = j; delete RAW.writeLazy; loadData(); }, function (e) { piWait = null; throw e; });
+    piWait.then(cb, function () { if (!quiet) toast(t('lazy_fail')); else { piOff = true; cb(); } });
+  }
   function addUnits(arr) {
     var u = RAW.units, k = 0, have = {}; while (k < u.length && !u[k].pack) k++;
     u.forEach(function (x) { have[x.id] = 1; });
@@ -179,6 +186,7 @@
       city_all_ex: 'Alle Übungen dieser Stadt anzeigen',
       dr_title: 'Tagesrunde · 5 Minuten', dr_go: 'Los', dr_done: 'Tagesrunde erledigt', dr_start: 'Jeden Tag eine kurze Runde – fällige Wörter, Hören, Schreiben, ein Satz.', dr_streak: '{n} Tage in Folge', dr_more: 'Weiter so! Ein Tag Pause pro Woche bricht die Serie nicht.', dr_same: 'Heute schon gezählt – morgen geht es weiter.',
       sz_share: 'Als Bild teilen', sz_share_txt: 'Ich habe Szlak {r} in Polski Szlak geschafft!', sz_saved: 'Bild gespeichert', sz_share_fail: 'Das Bild konnte nicht erstellt werden.',
+      pi_title: 'Schreibwerkstatt', pi_tile_d: 'E-Mails, Nachrichten, Meinungen – wie in der B1-Prüfung', pi_intro: 'Echte Texte schreiben: erst selbst, dann mit der Musterlösung vergleichen. Mit Konto korrigiert die KI deinen Text und erklärt jeden Fehler.', pi_points: 'Das gehört hinein:', pi_min: 'Ziel: {n} Wörter', pi_check: 'Fertig – prüfen', pi_last: 'Letzten Text laden', pi_self: 'Deine Prüfung', pi_ai: 'Von der KI korrigieren lassen', pi_ai_d: 'Zählt wie eine Nachricht im KI-Gespräch (Tageslimit).', pi_ai_busy: 'Die KI liest deinen Text …', pi_ai_login: 'Mit Konto (Ich → Geräte-Abgleich) korrigiert die KI deinen Text und erklärt die Fehler.', pi_ai_old: 'Die KI-Korrektur wird gerade eingerichtet – bald verfügbar. Bis dahin: Musterlösung vergleichen.', pi_ai_err: 'Die KI ist gerade nicht erreichbar. Versuch es später noch einmal.', pi_score: 'Bewertung der KI', pi_errs: 'Fehler und Erklärung', pi_noerr: 'Keine Fehler gefunden – stark!', pi_corr: 'Korrigierte Fassung', pi_model: 'Musterlösung', pi_tr: 'Übersetzung', pi_again: 'Neu schreiben', pi_list: 'Alle Aufgaben', pi_best: 'Bestes', pi_listen: 'Vorlesen',
       vc_diag: 'Ton-Test mit Diagnose'
     },
     en: {
@@ -310,6 +318,7 @@
       city_all_ex: 'Show all exercises for this city',
       dr_title: 'Daily round · 5 minutes', dr_go: 'Go', dr_done: 'Daily round done', dr_start: 'A short round every day – due words, listening, typing, a sentence.', dr_streak: '{n} days in a row', dr_more: 'Keep it up! One day off per week doesn’t break the streak.', dr_same: 'Already counted today – back tomorrow.',
       sz_share: 'Share as image', sz_share_txt: 'I completed Szlak {r} in Polski Szlak!', sz_saved: 'Image saved', sz_share_fail: 'The image could not be created.',
+      pi_title: 'Writing workshop', pi_tile_d: 'Emails, messages, opinions – like in the B1 exam', pi_intro: 'Write real texts: first on your own, then compare with the model answer. With an account, the AI corrects your text and explains every mistake.', pi_points: 'What to include:', pi_min: 'Target: {n} words', pi_check: 'Done – check', pi_last: 'Load last text', pi_self: 'Your check', pi_ai: 'Have the AI correct it', pi_ai_d: 'Counts like one message in the AI chat (daily limit).', pi_ai_busy: 'The AI is reading your text …', pi_ai_login: 'With an account (Me → Device sync), the AI corrects your text and explains the mistakes.', pi_ai_old: 'AI correction is being set up – coming soon. Until then: compare with the model answer.', pi_ai_err: 'The AI can’t be reached right now. Please try again later.', pi_score: 'AI rating', pi_errs: 'Mistakes and explanation', pi_noerr: 'No mistakes found – great!', pi_corr: 'Corrected version', pi_model: 'Model answer', pi_tr: 'Translation', pi_again: 'Write again', pi_list: 'All tasks', pi_best: 'Best', pi_listen: 'Read aloud',
       vc_diag: 'Sound test with diagnostics'
     }
   };
@@ -594,6 +603,7 @@
     if (tab === 'read') return renderRead(arg);
     if (tab === 'cert') return renderCert(arg);
     if (tab === 'exam') return renderExam();
+    if (tab === 'write') return RAW.writeLazy ? needWrite(function () { if (tab === 'write') renderWrite(arg); }) : renderWrite(arg);
     if (tab === 'themes') return renderThemes(arg);
     if (tab === 'chat') return renderChat(arg);
     if (tab === 'news') return renderNews();
@@ -954,6 +964,7 @@
       tileBtn('review', t('review'), t('review_d'), due ? '<span class="badge num">' + due + ' ' + esc(t('due')) + '</span>' : '') +
       tileBtn('lex', t('lex'), t('lex_d'), '<span class="badge num">' + allWords().filter(function (x) { return S.cards[x.id]; }).length + '</span>') +
       tileBtn('writeall', '✍️ ' + t('writeall'), t('writeall_d'), '<span class="badge num">' + allWords().filter(function (x) { return S.cards[x.id]; }).length + '</span>') +
+      tileBtn('pisanie', '📝 ' + t('pi_title'), t('pi_tile_d'), S.write && Object.keys(S.write).length ? '<span class="badge num">' + Object.keys(S.write).length + '/' + (RAW.writeN || (D.write || []).length) + '</span>' : '') +
       tileBtn('exam', '🎓 ' + t('ex_title'), t('ex_tile_d'), S.exam && S.exam.best ? '<span class="badge ' + (S.exam.passed ? 'good' : '') + ' num">' + S.exam.best + '%</span>' : '') +
       tileBtn('themes', t('themes'), t('themes_d')) + tileBtn('daily', t('daily'), t('daily_d')) + tileBtn('blitz', t('blitz'), t('blitz_d')) + tileBtn('survival', t('survival'), t('survival_d'), S.best.survival ? '<span class="badge num">' + esc(t('best')) + ' ' + S.best.survival + '</span>' : '') + tileBtn('cases', t('cases'), t('cases_d')) + tileBtn('chat', t('chat'), t('chat_d'), '<span class="badge">Beta</span>') + tileBtn('conj', t('conj'), t('conj_d')) + tileBtn('aspect', t('aspect'), t('aspect_d')) + tileBtn('spell', t('spell'), t('spell_d')) +
       tileBtn('sounds', t('sounds'), t('sounds_d')) + tileBtn('prices', t('prices'), t('prices_d')) +
@@ -1134,7 +1145,7 @@
     var gr = C.sample(D.cases || [], 4, R).concat(C.sample(D.aspects || [], 2, R)).map(function (c) { return { s: c.s, a: c.a, o: C.shuffle(c.opts.slice(), R), tr: L(c.tr), why: L(c.why) }; });
     var rus = U.map(function (u, i) { return u.read ? i : -1; }).filter(function (i) { return i >= 0; }), ru = rus.length ? rus[Math.floor(R() * rus.length)] : null;
     EX = { step: 0, i: 0, pick: null, sc: {}, ls: ls, gr: gr, ru: ru, rpick: {}, rorder: ru == null ? [] : U[ru].read.q.map(function (q) { return C.shuffle(q.o.map(function (o, k) { return k; }), R); }),
-      wt: EX_WRITE[Math.floor(R() * EX_WRITE.length)], st: EX_SPEAK[Math.floor(R() * EX_SPEAK.length)], txt: '', wres: null };
+      wt: (function () { var ws = (D.write || []).filter(function (w) { return w.lv === 'B1'; }); return ws.length ? ws[Math.floor(R() * ws.length)] : EX_WRITE[Math.floor(R() * EX_WRITE.length)]; })(), st: EX_SPEAK[Math.floor(R() * EX_SPEAK.length)], txt: '', wres: null };
     if (ru == null) EX.sc.read = null;
   }
   /* Schreiben: einfache, nachvollziehbare Kriterien (Länge, Anrede, Bitte/Frage, Gruß, Zeitformen) */
@@ -1152,6 +1163,7 @@
   function exPassed() { return exTotal() >= 60 && EX_PARTS.every(function (k) { return EX.sc[k] == null || EX.sc[k] >= 50; }); }
   function renderExam() {
     if (RAW.unitsLazy) return needS3(function () { renderExam(); });
+    if (RAW.writeLazy && !EX && !piOff) return needWrite(function () { renderExam(); }, true);
     if (!EX) exNew();
     var html = '<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(t('back')) + '</button><h1>🎓 ' + esc(t('ex_title')) + '</h1>';
     var prog = '<div class="ex-steps" aria-hidden="true">' + EX_PARTS.map(function (k, i) { return '<span class="' + (i + 1 < EX.step ? 'done' : i + 1 === EX.step ? 'cur' : '') + '">' + esc(t('ex_p_' + k)) + '</span>'; }).join('') + '</div>';
@@ -1187,7 +1199,7 @@
         '<textarea id="ex-txt" rows="7" lang="pl" maxlength="1500" aria-label="' + esc(t('ex_p_write')) + '"' + (wr ? ' readonly' : '') + '>' + esc(EX.txt) + '</textarea>' + (wr ? '' : plKeys()) +
         '<p class="small muted num" id="ex-wc">' + exWriteScore(EX.txt).w + ' ' + esc(t('ex_words')) + '</p>' +
         (wr ? '<ul class="ex-crit">' + wr.crit.map(function (c) { return '<li class="' + (c[1] ? 'ok' : 'no') + '">' + (c[1] ? '✓ ' : '○ ') + esc(t(c[0])) + '</li>'; }).join('') + '</ul><p class="num"><b>' + wr.score + ' %</b></p>' +
-          (A && A.uid ? '<button class="btn" id="ex-ai">💬 ' + esc(t('ex_ai_fix')) + '</button>' : '<p class="small muted">' + esc(t('ex_ai_login')) + '</p>') +
+          (EX.ai ? piAiHtml(EX.ai, EX.wt) : A && A.uid ? '<button class="btn" id="ex-ai" style="justify-self:start">💬 ' + esc(t('ex_ai_fix')) + '</button>' : '<p class="small muted">' + esc(t('ex_ai_login')) + '</p>') +
           '<button class="btn primary" id="ex-next" style="justify-self:start">' + esc(t('next')) + ' →</button>'
           : '<button class="btn primary" id="ex-wcheck" style="justify-self:start">' + esc(t('check')) + '</button>') + '</section>';
     } else if (part === 'speak') {
@@ -1227,11 +1239,92 @@
     var ta = document.getElementById('ex-txt');
     if (ta && !EX.wres) { ta.oninput = function () { EX.txt = ta.value; var wc = document.getElementById('ex-wc'); if (wc) wc.textContent = exWriteScore(ta.value).w + ' ' + t('ex_words'); }; document.querySelectorAll('.pl-keys [data-k]').forEach(function (k) { k.onclick = function () { var p0 = ta.selectionStart || ta.value.length; ta.value = ta.value.slice(0, p0) + k.getAttribute('data-k') + ta.value.slice(ta.selectionEnd || p0); ta.focus(); ta.selectionStart = ta.selectionEnd = p0 + 1; ta.oninput(); }; }); }
     if ((b = document.getElementById('ex-wcheck'))) b.onclick = function () { EX.txt = ta.value; EX.wres = exWriteScore(EX.txt); EX.sc.write = EX.wres.score; renderExam(); };
-    if ((b = document.getElementById('ex-ai'))) b.onclick = function () { startMode('chat', { txt: 'B1: ' + EX.wt.pl + ' – ' + t('ex_ai_sc'), open: t('ex_ai_open') }); setTimeout(function () { var i = document.getElementById('ch-in'); if (i) i.value = EX.txt.slice(0, 400); }, 60); };
-    if ((b = document.getElementById('ex-sai'))) b.onclick = function () { startMode('chat', { txt: 'B1: ' + EX.st.pl, open: EX.st.pl }); };
+    if ((b = document.getElementById('ex-ai'))) b.onclick = function () { EX.ai = { busy: true }; renderExam(); piAsk(EX.wt, EX.txt, function (r) { EX.ai = r; if (r.score != null) EX.sc.write = r.score; if (tab === 'exam') renderExam(); }); };
+    if ((b = document.getElementById('ex-sai'))) b.onclick = function () { startMode('chat', { txt: 'B1: ' + EX.st.pl, open: EX.st.pl, lv: 'B1' }); };
     document.querySelectorAll('[data-r]').forEach(function (x) { x.onclick = function () { EX.sc.speak = +x.getAttribute('data-r'); EX.step++; exFinish(); renderExam(); window.scrollTo(0, 0); }; });
     if ((b = document.getElementById('ex-again'))) b.onclick = function () { exNew(); renderExam(); window.scrollTo(0, 0); };
     if ((b = document.getElementById('ex-home'))) b.onclick = function () { EX = null; go('home'); };
+  }
+
+  /* ---------- 3.10 Schreibwerkstatt (Pisanie): echte Texte wie in der B1-Prüfung ----------
+     Selbst schreiben → Inhaltspunkte abhaken → Musterlösung vergleichen. Mit Konto korrigiert die KI (ps-chat, mode "write"):
+     korrigierte Fassung, Fehler mit Erklärung, Punkte 0–100. Ohne KI zählt die einfache Prüfung (exWriteScore + Inhaltspunkte). */
+  var PI = null;
+  function piTask(id) { return (D.write || []).filter(function (w) { return w.id === id; })[0] || null; }
+  function piWords(x) { return String(x || '').trim().split(/\s+/).filter(Boolean).length; }
+  function piAsk(w, txt, cb) {
+    if (!(A && A.uid)) return cb({ err: t('pi_ai_login') });
+    if (!navigator.onLine) return cb({ err: t('chat_offline') });
+    sbToken().then(function () { return sbFetch('/functions/v1/ps-chat', { method: 'POST', auth: true, body: { mode: 'write', text: String(txt).slice(0, 1500), task: w.pl, points: (w.pts || []).map(function (p) { return p[0]; }).join(' | '), level: 'A2', cefr: w.lv || 'B1', base: S.base, gender: S.gender === 'f' ? 'f' : 'm' } }); })
+      .then(function (j) {
+        if (!j || j.corrected == null) return cb({ err: t('pi_ai_old') });
+        CH.used = j.used || CH.used; CH.limit = j.limit || CH.limit; markActive(); addXp(5); save(); cb(j);
+      }, function (e) {
+        cb({ err: e && e.status === 429 ? t('chat_limit') : e && e.status === 401 ? t('pi_ai_login') : e && (e.status === 503 || e.status === 400) ? t('pi_ai_old') : e && e.code === 'net' ? t('chat_offline') : t('pi_ai_err') });
+      });
+  }
+  function piAiHtml(r, w) {
+    if (r.busy) return '<p class="small muted" role="status">⏳ ' + esc(t('pi_ai_busy')) + '</p>';
+    if (r.err) return '<p class="small" role="status" style="color:var(--bad)">' + esc(r.err) + '</p>';
+    var pts = (w.pts || []).map(function (p, i) { return r.points && r.points[i] != null ? '<li class="' + (r.points[i] ? 'ok' : 'no') + '">' + (r.points[i] ? '✓ ' : '○ ') + esc(L(p.slice(1))) + '</li>' : ''; }).join('');
+    return '<section class="stack pi-ai"><div class="row" style="justify-content:space-between;align-items:center"><b>' + esc(t('pi_score')) + '</b><b class="num" style="font-size:1.5rem">' + r.score + ' %</b></div><div class="bar"><i style="width:' + r.score + '%"></i></div>' +
+      (r.praise ? '<p class="small">👍 ' + esc(r.praise) + '</p>' : '') + (pts ? '<ul class="ex-crit">' + pts + '</ul>' : '') +
+      '<b>' + esc(t('pi_errs')) + '</b>' + (r.errors && r.errors.length ? '<ul class="pi-errs">' + r.errors.map(function (e) { return '<li><s lang="pl">' + esc(e.wrong) + '</s> → <b lang="pl">' + esc(e.right) + '</b>' + (e.why ? '<br><span class="small muted">' + esc(e.why) + '</span>' : '') + '</li>'; }).join('') + '</ul>' : '<p class="small">' + esc(t('pi_noerr')) + '</p>') +
+      '<b>' + esc(t('pi_corr')) + '</b><div class="book pi-text" lang="pl">' + esc(r.corrected).replace(/\n/g, '<br>') + '</div>' +
+      (r.tip ? '<p class="small">💡 ' + esc(r.tip) + '</p>' : '') + '</section>';
+  }
+  function piSave(id, score) {
+    var wr = S.write = S.write || {}, o = wr[id] = wr[id] || { n: 0, best: 0 };
+    o.n = (o.n | 0) + 1; o.best = Math.max(o.best | 0, score | 0); o.d = today(); o.txt = String(PI.txt).slice(0, 1500); save();
+  }
+  function renderWrite(id) {
+    var html = '<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(t('back')) + '</button>', ws = D.write || [];
+    if (!id || !piTask(id)) {
+      PI = null;
+      html += '<h1>📝 ' + esc(t('pi_title')) + ' <span class="badge">Beta</span></h1><p class="muted">' + esc(t('pi_intro')) + '</p><section class="stack">' + ws.map(function (w) {
+        var o = S.write && S.write[w.id];
+        return '<button class="card pi-item" data-pi="' + w.id + '"><div class="row" style="justify-content:space-between;align-items:center;flex-wrap:nowrap"><span class="badge">' + w.lv + '</span>' + (o ? '<span class="badge good num">' + (o.best ? o.best + ' %' : '✓') + '</span>' : '') + '</div><span>' + esc(L(w.d)) + '</span></button>';
+      }).join('') + '</section>';
+      shell(html);
+      document.getElementById('back').onclick = function () { go('practice'); };
+      document.querySelectorAll('[data-pi]').forEach(function (b) { b.onclick = function () { go('write', b.getAttribute('data-pi')); }; });
+      return;
+    }
+    var w = piTask(id), prev = S.write && S.write[id];
+    if (!PI || PI.id !== id) PI = { id: id, txt: '', done: false, self: {}, ai: null };
+    var wc = piWords(PI.txt), loc = PI.done ? exWriteScore(PI.txt) : null;
+    html += '<h1>📝 ' + esc(t('pi_title')) + '</h1><section class="card stack"><div class="row" style="gap:8px"><span class="badge">' + w.lv + '</span>' + (prev ? '<span class="small muted num">' + esc(t('pi_best')) + ': ' + (prev.best || 0) + ' % · ' + prev.n + '×</span>' : '') + '</div>' +
+      '<p class="lt-pl" lang="pl">' + esc(w.pl) + '</p><p class="small muted">' + esc(L(w.d)) + '</p>' +
+      '<b class="small">' + esc(t('pi_points')) + '</b><ul class="small pi-pts' + (PI.done ? ' done' : '') + '">' + w.pts.map(function (p, i) {
+        return PI.done ? '<li><label class="pi-chk"><input type="checkbox" data-self="' + i + '"' + (PI.self[i] ? ' checked' : '') + '> <span><span lang="pl">' + esc(p[0]) + '</span> <span class="muted">(' + esc(L(p.slice(1))) + ')</span></span></label></li>' : '<li><span lang="pl">' + esc(p[0]) + '</span> <span class="muted">(' + esc(L(p.slice(1))) + ')</span></li>';
+      }).join('') + '</ul>' +
+      '<textarea id="pi-txt" rows="9" lang="pl" maxlength="1500" aria-label="' + esc(t('pi_title')) + '"' + (PI.done ? ' readonly' : '') + '>' + esc(PI.txt) + '</textarea>' + (PI.done ? '' : plKeys()) +
+      '<p class="small muted num" id="pi-wc">' + wc + ' ' + esc(t('ex_words')) + ' · ' + esc(t('pi_min').replace('{n}', w.min)) + '</p>' +
+      (PI.done ? '' : '<div class="row"><button class="btn primary" id="pi-check"' + (wc < 5 ? ' disabled' : '') + '>' + esc(t('pi_check')) + '</button>' + (prev && prev.txt ? '<button class="btn ghost" id="pi-last">' + esc(t('pi_last')) + '</button>' : '') + '</div>') + '</section>';
+    if (PI.done) {
+      html += '<section class="card stack"><b>' + esc(t('pi_self')) + '</b><ul class="ex-crit">' + loc.crit.filter(function (c) { return c[0] !== 'ex_w_len'; }).map(function (c) { return '<li class="' + (c[1] ? 'ok' : 'no') + '">' + (c[1] ? '✓ ' : '○ ') + esc(t(c[0])) + '</li>'; }).join('') +
+        '<li class="' + (wc >= w.min ? 'ok' : 'no') + '">' + (wc >= w.min ? '✓ ' : '○ ') + esc(t('pi_min').replace('{n}', w.min)) + '</li></ul>' +
+        (PI.ai ? piAiHtml(PI.ai, w) : A && A.uid ? '<button class="btn primary" id="pi-ai" style="justify-self:start">💬 ' + esc(t('pi_ai')) + '</button><p class="small muted">' + esc(t('pi_ai_d')) + '</p>' : '<p class="small muted">' + esc(t('pi_ai_login')) + '</p>') + '</section>' +
+        '<section class="card stack"><details' + (PI.ai && !PI.ai.err && !PI.ai.busy ? '' : ' open') + '><summary style="cursor:pointer;font-weight:700">' + esc(t('pi_model')) + '</summary><div class="stack" style="margin-top:8px"><button class="btn" id="pi-say" style="justify-self:start">' + I.spk + esc(t('pi_listen')) + '</button>' +
+        '<div class="book pi-text" lang="pl">' + esc(w.model).replace(/\n/g, '<br>') + '</div><details><summary class="small" style="cursor:pointer">' + esc(t('pi_tr')) + '</summary><p class="small muted">' + esc(L(w.mt)) + '</p></details></div></details></section>' +
+        '<div class="row"><button class="btn" id="pi-again">↺ ' + esc(t('pi_again')) + '</button><button class="btn ghost" id="pi-list">' + esc(t('pi_list')) + '</button></div>';
+    }
+    shell(html);
+    document.getElementById('back').onclick = function () { PI = null; go('write'); };
+    var ta = document.getElementById('pi-txt'), b;
+    if (ta && !PI.done) {
+      ta.oninput = function () { PI.txt = ta.value; var n = piWords(ta.value), e = document.getElementById('pi-wc'); if (e) e.textContent = n + ' ' + t('ex_words') + ' · ' + t('pi_min').replace('{n}', w.min); var c = document.getElementById('pi-check'); if (c) c.disabled = n < 5; };
+      document.querySelectorAll('.pl-keys [data-k]').forEach(function (k) { k.onclick = function () { var p0 = ta.selectionStart || ta.value.length; ta.value = ta.value.slice(0, p0) + k.getAttribute('data-k') + ta.value.slice(ta.selectionEnd || p0); PI.txt = ta.value; ta.focus(); ta.setSelectionRange(p0 + 1, p0 + 1); }; });
+    }
+    if ((b = document.getElementById('pi-last'))) b.onclick = function () { PI.txt = prev.txt; renderWrite(id); };
+    if ((b = document.getElementById('pi-check'))) b.onclick = function () {
+      PI.txt = ta.value; PI.done = true; var sc = exWriteScore(PI.txt).score; markActive(); addXp(10); piSave(id, Math.round(sc * 0.6 + (piWords(PI.txt) >= w.min ? 40 : 20 * piWords(PI.txt) / w.min))); renderWrite(id); window.scrollTo(0, 0);
+    };
+    document.querySelectorAll('[data-self]').forEach(function (x) { x.onchange = function () { PI.self[+x.getAttribute('data-self')] = x.checked; }; });
+    if ((b = document.getElementById('pi-ai'))) b.onclick = function () { PI.ai = { busy: true }; renderWrite(id); piAsk(w, PI.txt, function (r) { if (!PI || PI.id !== id) return; PI.ai = r; if (r.score != null) { var o = S.write[id]; o.best = Math.max(o.best | 0, r.score); o.ai = r.score; save(); } if (tab === 'write') renderWrite(id); }); };
+    if ((b = document.getElementById('pi-say'))) b.onclick = function () { speakSeq(w.model.replace(/([.!?])\s+/g, '$1\n').split('\n').filter(Boolean)); };
+    if ((b = document.getElementById('pi-again'))) b.onclick = function () { PI = { id: id, txt: '', done: false, self: {}, ai: null }; renderWrite(id); };
+    if ((b = document.getElementById('pi-list'))) b.onclick = function () { PI = null; go('write'); };
   }
   function exFinish() {
     if (EX.finished) return; EX.finished = true;
@@ -1240,7 +1333,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '3.9', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '3.10', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<textarea maxlength="1000" rows="3" aria-label="' + esc(t('rep')) + '" placeholder="' + esc(t('rep_ph')) + '"></textarea>' +
@@ -1925,6 +2018,7 @@
     }
     if (mode === 'themes') { tab = 'themes'; return renderThemes(); }
     if (mode === 'exam') { go('exam'); return; }
+    if (mode === 'pisanie') { go('write', ui != null && typeof ui === 'string' ? ui : null); return; }
     if (mode === 'chat') { tab = 'chat'; view = null; polUI = false; return renderChat(ui != null ? ui : null); }
     if (mode === 'themelearn' || mode === 'themeq') {
       var th = themeById(curTheme); if (!th) return go('themes');
@@ -2040,10 +2134,10 @@
      Nur mit Konto (Tageslimit pro Konto) und online. Der KI-Schlüssel liegt auf dem Server, nie in der App. */
   var CH = { ui: null, msgs: [], busy: false, err: '', used: 0, limit: 0, avail: null, talk: true };
   function chatScenario(ui) {
-    if (ui && typeof ui === 'object') return { txt: ui.txt, lv: 'A2', open: ui.open };
+    if (ui && typeof ui === 'object') return { txt: ui.txt, lv: ui.lv || 'A2', open: ui.open };
     if (ui == null || !U[ui]) return { txt: t('chat_free_sc'), lv: szlakOf(nextUnit()) >= 2 ? 'A2' : 'A1', open: 'Cześć! Jak się masz?' };
     var u = U[ui], sc = u.scene;
-    return { txt: (u.pack ? cityName(u) : u.city) + ': ' + L(u.title) + (sc ? ' – ' + L(sc.intro) : ''), lv: u.pack || szlakOf(ui) >= 2 ? 'A2' : 'A1', open: sc ? sc.steps[0].npc[0] : 'Cześć! Jak się masz?' };
+    return { txt: (u.pack ? cityName(u) : u.city) + ': ' + L(u.title) + (sc ? ' – ' + L(sc.intro) : ''), lv: szlakOf(ui) >= 3 && !u.pack ? 'B1' : u.pack || szlakOf(ui) >= 2 ? 'A2' : 'A1', open: sc ? sc.steps[0].npc[0] : 'Cześć! Jak się masz?' };
   }
   function chatReset(ui) { CH.ui = ui; CH.err = ''; CH.msgs = [{ role: 'assistant', content: chatScenario(ui).open }]; }
   function renderChat(arg) {
@@ -2094,7 +2188,7 @@
     var sc = chatScenario(CH.ui), me = { role: 'user', content: text.slice(0, 400) };
     CH.msgs.push(me); CH.busy = true; CH.err = ''; renderChat();
     var hist = CH.msgs.slice(-12).map(function (m) { return { role: m.role, content: m.content }; });
-    sbToken().then(function () { return sbFetch('/functions/v1/ps-chat', { method: 'POST', auth: true, body: { messages: hist, scenario: sc.txt, level: sc.lv, base: S.base, gender: S.gender === 'f' ? 'f' : 'm' } }); })
+    sbToken().then(function () { return sbFetch('/functions/v1/ps-chat', { method: 'POST', auth: true, body: { messages: hist, scenario: sc.txt, level: sc.lv === 'B1' ? 'A2' : sc.lv, cefr: sc.lv, base: S.base, gender: S.gender === 'f' ? 'f' : 'm' } }); })
       .then(function (j) {
         CH.busy = false; if (j.fix) me.fix = j.fix; if (j.hint) me.hint = j.hint; CH.used = j.used || CH.used; CH.limit = j.limit || CH.limit;
         if (j.reply) { CH.msgs.push({ role: 'assistant', content: j.reply }); if (CH.talk) speak(j.reply); }
@@ -3013,7 +3107,7 @@
      ================================================================ */
   var REVIEW = /[?&]review\b/.test(location.search), RVK = 'polski_szlak_review', RV = null, rvSec = 'new', rvCur = null, rvBad = false;
   var RVX = { title: 'Sprawdzanie treści', intro: 'Dziękujemy za pomoc! Sprawdź, czy polskie zdania są poprawne i naturalne, a tłumaczenia pasują. Formy w nawiasach {…|…} pokazujemy jako wersję męską i żeńską.', name: 'Twoje imię (opcjonalnie)', all: 'Wszystko', units_done: 'Sprawdzone w całości', newer: 'Najpierw: Szlak 2, 3 i pakiety', ok: '✓ Poprawne', bad: '✗ Do poprawy', skip: 'Pomiń', how: 'Jak powinno być? Co jest nie tak?', send: 'Wyślij uwagę', done: 'Gotowe! Wszystko w tej części sprawdzone.', prog: 'sprawdzone', sent: 'Wysłano', pend: 'czeka na wysłanie', flush: 'Wyślij teraz', export: 'Wyniki jako tekst (kopia zapasowa)', copy: 'Kopiuj', fail: 'Brak połączenia – wyniki są zapisane i zostaną wysłane później.', back: 'Do aplikacji', listen: 'Odsłuchaj', undo: 'Cofnij ostatnie',
-    secs: { rd: 'Książka (Szlak 3)', w: 'Słówka', s: 'Zdania', sc: 'Scenki', l: 'List i pocztówki', m: 'Misje', c: 'Przypadki', a: 'Aspekt', v: 'Czasowniki', t: 'Łamańce językowe', k: 'Krasnale', p: 'Dla Polaków' } };
+    secs: { rd: 'Książka (Szlak 3)', pi: 'Pisanie (wzory)', w: 'Słówka', s: 'Zdania', sc: 'Scenki', l: 'List i pocztówki', m: 'Misje', c: 'Przypadki', a: 'Aspekt', v: 'Czasowniki', t: 'Łamańce językowe', k: 'Krasnale', p: 'Dla Polaków' } };
   /* 3.7 Prüfstand vom Server (alle Prüfer, nur Schlüssel + Vorname): auf jedem Gerät sichtbar, was schon geprüft ist */
   var RVS = null, rvsTried = false;
   function rvDone(k) { return !!(RV.res[k] || (RVS && RVS[k])); }
@@ -3052,6 +3146,8 @@
     [['l', R0.letter], ['d', R0.diary]].forEach(function (x) { rvR = x[0] === 'd' ? 2 : 1; if (x[1]) x[1].lines.forEach(function (l, i) { add(x[0] + ':' + i, 'l', l.pl, l.tr[0], l.tr[1]); }); });
     rvR = 2;
     Object.keys(R0.missions || {}).forEach(function (k) { add('m:' + k, 'm', R0.missions[k].pl, R0.missions[k].d[0], R0.missions[k].d[1]); });
+    rvR = 3;
+    (R0.write || []).forEach(function (w) { add('pi:' + w.id + ':t', 'pi', w.pl, w.d[0], w.d[1], w.lv + ' · zadanie'); w.pts.forEach(function (p, i) { add('pi:' + w.id + ':p' + i, 'pi', p[0], p[1], p[2], w.lv + ' · punkt ' + (i + 1)); }); add('pi:' + w.id + ':m', 'pi', w.model.replace(/\n/g, ' / '), w.mt[0], w.mt[1], w.lv + ' · wzór odpowiedzi'); });
     rvR = 1;
     (R0.cases || []).forEach(function (c, i) { add('c:' + i, 'c', c.s.replace('___', c.a), c.tr[0], c.tr[1], c.base + ' → ' + c.a + ' · ' + c.case[0]); });
     (R0.aspects || []).forEach(function (c, i) { add('a:' + i, 'a', c.s.replace('___', c.a), c.tr[0], c.tr[1], c.base + ' → ' + c.a); });
@@ -3116,7 +3212,7 @@
   if (REVIEW) document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && RV && RV.pend.length) rvFlush().catch(function () {}); });
 
   function boot() {
-    if (REVIEW) { needS3(function () { renderReview(); }); renderReview(); if (!RAW.polacy && RAW.polacyLazy) needPolacy(function () { renderReview(); }); return; }
+    if (REVIEW) { needS3(function () { renderReview(); }); needWrite(function () { renderReview(); }, true); renderReview(); if (!RAW.polacy && RAW.polacyLazy) needPolacy(function () { renderReview(); }); return; }
     startSafety(); sbFromHash(); if (S.vsrc) needAV(); else setTimeout(function () { needAV(); }, 3000); /* 3.9: Muttersprachler-Aufnahmen auch ohne App-Stimme */
     /* Erst zeichnen, wenn Szlak 2/3 da sind (aus dem Cache: Millisekunden) – spätestens nach 1,2 s; kommt es später, Startseite neu zeichnen */
     var first = false;

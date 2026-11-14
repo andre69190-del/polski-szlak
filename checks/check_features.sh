@@ -110,6 +110,9 @@ chk "3.9 Tagesrunde" "dayround"
 chk "3.9 Serie mit freiem Tag" "streakAdd"
 chk "3.9 Urkunde als Bild" "function certPng"
 chk "3.9 Muttersprachler-Aufnahmen vorrangig" "audio/native/"
+chk "3.10 Schreibwerkstatt" "function renderWrite"
+chk "3.10 KI-Korrektur von Texten" "mode: 'write'"
+chk "3.10 KI auf B1-Niveau" "cefr: sc.lv"
 [ -f sw.js ] && echo "  [OK] sw.js vorhanden" || { echo "  [!!] sw.js fehlt"; fail=1; }
 [ -f manifest.json ] && echo "  [OK] manifest.json vorhanden" || { echo "  [!!] manifest.json fehlt"; fail=1; }
 [ $fail -eq 0 ] && echo PASS || echo FAIL

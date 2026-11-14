@@ -340,6 +340,8 @@
     /* 3.3 B1-Probeprüfung: bestes Ergebnis, Anzahl Versuche, „bestanden“ bleibt */
     var ea = obj(nw.exam), eb = obj(ol.exam);
     if (Object.keys(ea).length || Object.keys(eb).length) o.exam = { n: max(ea.n, eb.n), best: max(ea.best, eb.best), passed: ea.passed || eb.passed || undefined, last: ea.last || eb.last };
+    /* 3.10 Schreibwerkstatt: je Aufgabe das bessere Ergebnis, Versuche als Maximum, Text vom neueren Stand */
+    each('write', function (x, y) { x = obj(x); y = obj(y); var r = Object.assign({}, y, x); r.best = max(x.best, y.best); r.n = max(x.n, y.n); if (x.ai != null || y.ai != null) r.ai = max(x.ai, y.ai); return r; });
     ['scenes', 'skipped'].forEach(function (k) { each(k, function (x, y) { return !!(x || y); }); });
     each('opened', function (x, y) { return x || y; });
     each('done', function (x, y) { return Object.assign({}, y, x); });

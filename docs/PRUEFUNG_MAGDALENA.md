@@ -37,6 +37,8 @@ Zwei Aufgaben, beide freiwillig und in kleinen Portionen:
 
 ---
 
+**Neu (3.10): Abschnitt „Pisanie (wzory)“** im Prüfmodus – 10 Schreibaufgaben mit Inhaltspunkten und Musterlösungen (je ca. 60–90 Wörter). Hier zählt besonders, ob die Musterbriefe natürlich klingen (Anrede, Grußformeln, Höflichkeit). Dauer etwa 15 Minuten.
+
 ## B. Einsprechen (Muttersprachler-Aufnahmen)
 
 **Warum:** Eine echte Stimme aus Kraków ist für Szenen und Geschichten viel lebendiger als die Computerstimme. Für die über 1200 einzelnen Wörter reichen die Stimmen Gosia und Darek. Magdalena spricht nur, wo es am meisten bringt.

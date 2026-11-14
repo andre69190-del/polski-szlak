@@ -269,11 +269,16 @@ with sync_playwright() as p:
 
     # ---------- 3.1 KI-Gespräch (Server nachgebaut) ----------
     import json as _json
+    WRQ = []
     def _sb(route):
         u = route.request.url
         if '/functions/v1/ps-chat' in u:
             b = _json.loads(route.request.post_data or '{}')
             if b.get('ping'): return route.fulfill(status=200, content_type='application/json', body='{"ok":true,"configured":true,"limit":40}')
+            if b.get('mode') == 'write':
+                WRQ.append(b)
+                if 'ALT' in b.get('text', ''): return route.fulfill(status=400, content_type='application/json', body='{"error":"no_message"}')
+                return route.fulfill(status=200, content_type='application/json', body=_json.dumps({'corrected': 'Szanowny Panie,\nod tygodnia nie działa ogrzewanie.', 'errors': [{'wrong': 'nie dziala', 'right': 'nie działa', 'why': 'Polnisches ł'}], 'points': [True, False, True], 'score': 72, 'praise': 'Klare Bitte.', 'tip': 'Übe Höflichkeitsformen.', 'used': 4, 'limit': 40}))
             last = b['messages'][-1]['content']
             return route.fulfill(status=200, content_type='application/json', body=_json.dumps({'reply': 'Super! A co pijesz?', 'fix': 'Poproszę kawę.' if 'kawe' in last else '', 'hint': 'kawę (Akkusativ)', 'used': 3, 'limit': 40}))
         if '/rest/v1/ps_progress' in u: return route.fulfill(status=200, content_type='application/json', body='[]')
@@ -291,7 +296,28 @@ with sync_playwright() as p:
     w = ch.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
     (ok if w <= 0 else bad)('KI-Gespräch ohne horizontales Scrollen')
     if SHOTS: ch.screenshot(path=str(SHOT_DIR / '31_chat.png'), full_page=True)
+    # 3.10 Schreibwerkstatt mit KI-Korrektur
+    ch.evaluate("() => window.PSApp.go('practice')"); ch.click('[data-mode="pisanie"]'); ch.wait_for_selector('[data-pi]')
+    (ok if ch.locator('[data-pi]').count() >= 10 else bad)('Schreibwerkstatt: Liste mit 10 Aufgaben')
+    ch.click('[data-pi="ogrz"]'); ch.wait_for_selector('#pi-txt')
+    ch.fill('#pi-txt', 'Dzień dobry, od tygodnia nie dziala ogrzewanie. Proszę o pomoc. Pozdrawiam'); ch.click('#pi-check'); ch.wait_for_selector('#pi-ai')
+    (ok if ch.locator('.pi-text').count() and 'Szanowny Panie' in ch.inner_text('main') else bad)('Nach dem Prüfen: eigene Prüfung und Musterlösung')
+    ch.click('#pi-ai'); ch.wait_for_selector('.pi-errs')
+    tx = ch.inner_text('main')
+    (ok if '72 %' in tx and 'nie działa' in tx and 'Polnisches ł' in tx else bad)('KI-Korrektur: Bewertung, Fehler mit Erklärung, korrigierte Fassung')
+    (ok if WRQ and WRQ[-1].get('cefr') == 'B1' and 'dziala' in WRQ[-1].get('text', '') and WRQ[-1].get('points') else bad)('KI-Anfrage enthält Text, Niveau B1 und Inhaltspunkte')
+    st = ch.evaluate("() => window.PSApp.state().write.ogrz")
+    (ok if st and st['best'] == 72 and st['n'] == 1 and 'ogrzewanie' in st['txt'] else bad)('Ergebnis wird gespeichert: %s' % {k: st[k] for k in ('best', 'n')} if st else st)
+    w = ch.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
+    (ok if w <= 0 else bad)('Schreibwerkstatt ohne horizontales Scrollen')
+    if SHOTS: ch.screenshot(path=str(SHOT_DIR / '60_pisanie.png'), full_page=True)
+    ch.click('#pi-again'); ch.fill('#pi-txt', 'ALT Funktion noch nicht aktualisiert, Test.'); ch.click('#pi-check'); ch.click('#pi-ai'); ch.wait_for_selector('.pi-ai, [role=status]')
+    ch.wait_for_function("() => /eingerichtet|being set up/.test(document.querySelector('main').innerText)")
+    ok('Alte Server-Funktion: freundlicher Hinweis statt Fehler')
     ch.evaluate("() => { localStorage.removeItem('polski_szlak_auth'); }"); ch.reload(); ch.wait_for_selector('.map')
+    ch.evaluate("() => window.PSApp.go('write', 'hotel')"); ch.wait_for_selector('#pi-txt')
+    ch.fill('#pi-txt', 'Dzień dobry, chciałbym zarezerwować pokój na dwie noce. Czy jest parking? Pozdrawiam'); ch.click('#pi-check'); ch.wait_for_selector('.pi-text')
+    (ok if not ch.locator('#pi-ai').count() and 'Konto' in ch.inner_text('main') else bad)('Ohne Konto: eigene Prüfung + Musterlösung, Hinweis auf KI mit Konto')
     ch.evaluate("() => window.PSApp.startMode('chat')"); ch.wait_for_selector('#ch-login')
     ok('Ohne Konto: Hinweis zur Anmeldung')
     ch.close()

@@ -489,3 +489,11 @@ test('3.9 Tagesrunde: Serie mit einem Pausentag pro Woche', () => {
   const m = C.mergeSave({ app: 'polski-szlak', xp: 1, cards: {}, ts: 2, streak: { last: '2026-11-12', n: 3 } }, { app: 'polski-szlak', xp: 1, cards: {}, ts: 1, streak: { last: '2026-11-13', n: 4 } });
   assert.equal(m.streak.n, 4);
 });
+
+test('mergeSave: Schreibwerkstatt behält das beste Ergebnis', () => {
+  const base = { app: 'polski-szlak', v: 1, cards: {}, xp: 0 };
+  const a = Object.assign({}, base, { ts: 2, write: { ogrz: { n: 1, best: 50, txt: 'neu' } } });
+  const b = Object.assign({}, base, { ts: 1, write: { ogrz: { n: 3, best: 80, ai: 80, txt: 'alt' }, hotel: { n: 1, best: 60 } } });
+  const m = C.mergeSave(a, b);
+  assert.equal(m.write.ogrz.best, 80); assert.equal(m.write.ogrz.n, 3); assert.equal(m.write.ogrz.txt, 'neu'); assert.equal(m.write.ogrz.ai, 80); assert.equal(m.write.hotel.best, 60);
+});

@@ -1,6 +1,10 @@
 # Arbeitsstand (laufend gepflegt)
 
-## Aktuell: Version 3.9 (14.11.2026)
+## Aktuell: Version 3.10 (14.11.2026)
+- 3.10: Schreibwerkstatt (10 Aufgaben A2/B1, Musterlösungen, `content/pisanie/tasks.py` → `data-pisanie.json`), KI-Korrektur über `ps-chat` mode "write", KI-Gespräch auf B1 für Szlak 3 (`cefr`). **Beim Nutzer:** neue ps-chat-Funktion auf den Server kopieren + Edge-Functions neu starten (docs/KI_GESPRAECH.md → Aktualisieren). Musterlösungen von Magdalena prüfen lassen (Prüfmodus → Pisanie).
+- Nächste sinnvolle Schritte (Roadmap Etappe 2–4): Hördialoge je Ort mit Fragen; Fortschrittsanzeige „Weg zu B1“; Szlak 4 erst nach Prüfung von Szlak 3.
+
+## Version 3.9 (14.11.2026)
 - Inhalt: 40 Orte (Szlak 1 A1: 16, Szlak 2 A2: 12, Szlak 3 B1: 12 mit Buch „Klucz z Wieliczki“), B1-Probeprüfung, Urkunde je Szlak, Tagesrunde, Serie mit freiem Tag pro Woche. Details: docs/AENDERUNGSPROTOKOLL.md.
 - Stimmen: Piper Gosia/Darek (audio/<stimme>/<schlüssel>.mp3); Muttersprachler-Aufnahmen in audio/native/ haben Vorrang (voices.json → native).
 - **Aufnahmen Magdalena:** Leselisten docs/aufnahmen/paket1–3 (PDF/HTML). Sprachmemos → Ordner feedback/aufnahmen → `python3 tools/audio_split.py <paket> <unit-id> <datei>` (ordnet auch Wiederholungen über die Satzlänge zu; Probe: tests/audio_split_test.py). Danach audio/native/ + audio/voices.json committen, Andre lädt hoch. Vorher: schriftliche Zustimmung (docs/PRUEFUNG_MAGDALENA.md) und Hinweis im Impressum/Datenschutz.

@@ -35,6 +35,12 @@ def main():
         lazy['polacyLazy'] = 'data-polacy.json'
         with open(os.path.join(ROOT, 'data-polacy.json'), 'w', encoding='utf-8') as f:
             json.dump(pol, f, ensure_ascii=False, separators=(',', ':'))
+    # 3.10: Schreibwerkstatt (Aufgaben + Musterlösungen) wird nachgeladen (data-pisanie.json)
+    wr = lazy.pop('write', None)
+    if wr:
+        lazy['writeLazy'] = 'data-pisanie.json'; lazy['writeN'] = len(wr)
+        with open(os.path.join(ROOT, 'data-pisanie.json'), 'w', encoding='utf-8') as f:
+            json.dump(wr, f, ensure_ascii=False, separators=(',', ':'))
     # 3.3: Szlak 2 und 3 werden nachgeladen (data-szlak.json, offline aus dem Service-Worker-Cache) – gleiche Reihenfolge,
     # die App fügt die Orte direkt nach Szlak 1 ein. Fortschritt hängt nur an den IDs (checks/progress_lock.py).
     s3 = [u for u in data['units'] if (u.get('r') or 1) >= 2 and not u.get('pack')]
