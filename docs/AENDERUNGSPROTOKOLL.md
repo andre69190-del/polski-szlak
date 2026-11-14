@@ -1,5 +1,12 @@
 # Polski Szlak – Änderungsprotokoll
 
+## 3.12 · 14.11.2026 · Hördialoge in allen Orten
+
+- 24 neue Gespräche: Szlak 1 (A1, 6–7 Zeilen, Gegenwart) und Szlak 2 (A2, Vergangenheit/Zukunft), je drei Fragen. Inhalte `content/sluchanie/dialogs12.py`.
+- `build.py` lagert die Dialoge von Szlak 1/2 nach `data-dialogi.json` aus (Orte tragen nur `dl: 1`), geladen beim Öffnen (`needDlg`) – der App-Kern wächst nicht. Dockerfile, Service Worker und Sicherheitsprüfung ergänzt.
+- „Geprüft“ für Dialoge getrennt: `tools/review_apply.py` setzt `reviewed["<id>:dl"]`, sobald Gespräch und Fragen bestätigt sind; bis dahin „Beta“ auf der Dialogseite. Bereits geprüfte Orte (Sopot) bleiben „geprüft“.
+- 148 neue Tondateien je Stimme (insgesamt 2726). Service Worker Cache v3-12.
+
 ## 3.11 · 14.11.2026 · Hördialoge und „Weg zu B1“
 
 - **Hördialoge** (`renderDialog`, Kachel „🎧 Gespräch hören“ in den 12 Orten von Szlak 3, auch unter „Mehr für heute“): je Ort ein Gespräch mit zwei Rollen (7–9 Zeilen) und drei Fragen. Inhalte in `content/sluchanie/dialogs.py` → `units[].listen` (nachgeladen mit Szlak 2/3). Weibliche Rollen mit Gosia, männliche mit Darek (Tondateien, unabhängig von der gewählten App-Stimme); ohne Dateien Gerätestimme. Text zunächst eingeklappt, Zeilen einzeln anhörbar, Ergebnis in `S.dlg` (mergeSave: Maximum). Prüfmodus: Abschnitt „Dialogi (Szlak 3)“, zählt für „Ort vollständig geprüft“.

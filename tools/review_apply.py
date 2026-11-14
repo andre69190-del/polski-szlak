@@ -33,6 +33,10 @@ for u in D['units']:
     done = sum(1 for x in st if x and x[1]); bad = sum(1 for x in st if x and not x[1])
     if done == len(ks): rev[u['id']] = ', '.join(sorted({x[2] for x in st}))
     if done or bad: print('%-4s %-16s %3d/%3d bestätigt%s' % (u['id'], u['city'], done, len(ks), ' · %d zu korrigieren' % bad if bad else ''))
+    if u.get('listen'):   # 3.12 Hördialog getrennt: „<id>:dl“ = Gespräch und Fragen vollständig bestätigt
+        i = u['id']; dk = ['dl:%s:%d' % (i, n) for n in range(len(u['listen']['lines']))] + ['dq:%s:%d' % (i, n) for n in range(len(u['listen']['q']))]
+        ds = [state.get(k) for k in dk]
+        if all(x and x[1] for x in ds): rev[i + ':dl'] = ', '.join(sorted({x[2] for x in ds}))
 D['reviewed'] = rev
 P.write_text(json.dumps(D, ensure_ascii=False, indent=1), encoding='utf-8')
 print('OK  vollständig geprüft:', ', '.join(rev) or '–')

@@ -412,6 +412,101 @@
      "Geschafft: Du hast dein erstes Gespräch auf Polnisch geführt.",
      "Done: you've had your first conversation in Polish."
     ]
+   },
+   "listen": {
+    "t": [
+     "Im Hotel",
+     "At the hotel"
+    ],
+    "who": [
+     [
+      "Recepcjonista",
+      "m"
+     ],
+     [
+      "Turystka",
+      "f"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dobry wieczór! W czym mogę pomóc?",
+      "Guten Abend! Wie kann ich helfen?",
+      "Good evening! How can I help?"
+     ],
+     [
+      1,
+      "Dobry wieczór. Mam rezerwację. Przepraszam, mówię tylko trochę po polsku.",
+      "Guten Abend. Ich habe eine Reservierung. Entschuldigung, ich spreche nur ein bisschen Polnisch.",
+      "Good evening. I have a reservation. Sorry, I only speak a little Polish."
+     ],
+     [
+      0,
+      "Nie ma problemu. Poproszę paszport.",
+      "Kein Problem. Ihren Pass, bitte.",
+      "No problem. Your passport, please."
+     ],
+     [
+      1,
+      "Proszę bardzo.",
+      "Bitte sehr.",
+      "Here you are."
+     ],
+     [
+      0,
+      "Dziękuję. Pokój numer siedem. Dobranoc!",
+      "Danke. Zimmer Nummer sieben. Gute Nacht!",
+      "Thank you. Room number seven. Good night!"
+     ],
+     [
+      1,
+      "Dziękuję bardzo. Dobranoc!",
+      "Vielen Dank. Gute Nacht!",
+      "Thank you very much. Good night!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Co mówi recepcjonista na początku?",
+      "o": [
+       "Dzień dobry!",
+       "Dobry wieczór!",
+       "Cześć!"
+      ],
+      "a": 1,
+      "tr": [
+       "Was sagt der Rezeptionist am Anfang?",
+       "What does the receptionist say first?"
+      ]
+     },
+     {
+      "q": "Co daje turystka?",
+      "o": [
+       "Paszport.",
+       "Bilet.",
+       "Klucz."
+      ],
+      "a": 0,
+      "tr": [
+       "Was gibt die Touristin?",
+       "What does the tourist hand over?"
+      ]
+     },
+     {
+      "q": "Jaki numer ma pokój?",
+      "o": [
+       "Dwa.",
+       "Siedemnaście.",
+       "Siedem."
+      ],
+      "a": 2,
+      "tr": [
+       "Welche Nummer hat das Zimmer?",
+       "What number is the room?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -674,6 +769,101 @@
     "outro": [
      "Kasia schreibt dir ihre Nummer auf eine Serviette. Du hast dich auf Polnisch vorgestellt.",
      "Kasia writes her number on a napkin. You introduced yourself in Polish."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Im Sprachkurs",
+     "At the language course"
+    ],
+    "who": [
+     [
+      "Ola",
+      "f"
+     ],
+     [
+      "Ben",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Cześć! Jak masz na imię?",
+      "Hallo! Wie heißt du?",
+      "Hi! What’s your name?"
+     ],
+     [
+      1,
+      "Cześć! Mam na imię Ben. A ty?",
+      "Hallo! Ich heiße Ben. Und du?",
+      "Hi! My name is Ben. And you?"
+     ],
+     [
+      0,
+      "Jestem Ola. Miło mi! Skąd jesteś?",
+      "Ich bin Ola. Freut mich! Woher kommst du?",
+      "I’m Ola. Nice to meet you! Where are you from?"
+     ],
+     [
+      1,
+      "Jestem z Niemiec, z Berlina. A ty jesteś z Łodzi?",
+      "Ich komme aus Deutschland, aus Berlin. Und du bist aus Łódź?",
+      "I’m from Germany, from Berlin. And are you from Łódź?"
+     ],
+     [
+      0,
+      "Tak, jestem z Łodzi. Co robisz w Polsce?",
+      "Ja, ich bin aus Łódź. Was machst du in Polen?",
+      "Yes, I’m from Łódź. What are you doing in Poland?"
+     ],
+     [
+      1,
+      "Uczę się polskiego. Moja dziewczyna jest Polką.",
+      "Ich lerne Polnisch. Meine Freundin ist Polin.",
+      "I’m learning Polish. My girlfriend is Polish."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Skąd jest Ben?",
+      "o": [
+       "Z Polski.",
+       "Z Niemiec.",
+       "Z Austrii."
+      ],
+      "a": 1,
+      "tr": [
+       "Woher kommt Ben?",
+       "Where is Ben from?"
+      ]
+     },
+     {
+      "q": "Skąd jest Ola?",
+      "o": [
+       "Z Łodzi.",
+       "Z Krakowa.",
+       "Z Berlina."
+      ],
+      "a": 0,
+      "tr": [
+       "Woher kommt Ola?",
+       "Where is Ola from?"
+      ]
+     },
+     {
+      "q": "Co robi Ben w Polsce?",
+      "o": [
+       "Pracuje w biurze.",
+       "Jest na urlopie.",
+       "Uczy się polskiego."
+      ],
+      "a": 2,
+      "tr": [
+       "Was macht Ben in Polen?",
+       "What is Ben doing in Poland?"
+      ]
+     }
     ]
    }
   },
@@ -938,6 +1128,107 @@
      "Das Hörnchen ist mit weißem Mohn gefüllt. Du hast auf Polnisch bestellt und bezahlt.",
      "The croissant is filled with white poppy seed. You ordered and paid in Polish."
     ]
+   },
+   "listen": {
+    "t": [
+     "Auf dem Markt",
+     "At the market"
+    ],
+    "who": [
+     [
+      "Sprzedawczyni",
+      "f"
+     ],
+     [
+      "Klient",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dzień dobry! Co podać?",
+      "Guten Tag! Was darf es sein?",
+      "Good day! What can I get you?"
+     ],
+     [
+      1,
+      "Dzień dobry. Ile kosztują jabłka?",
+      "Guten Tag. Was kosten die Äpfel?",
+      "Good day. How much are the apples?"
+     ],
+     [
+      0,
+      "Pięć złotych za kilogram.",
+      "Fünf Złoty das Kilo.",
+      "Five złoty a kilo."
+     ],
+     [
+      1,
+      "Poproszę dwa kilogramy. I jeszcze trzy pomidory.",
+      "Zwei Kilo, bitte. Und noch drei Tomaten.",
+      "Two kilos, please. And three tomatoes too."
+     ],
+     [
+      0,
+      "Proszę. Razem dwanaście złotych.",
+      "Bitte. Zusammen zwölf Złoty.",
+      "Here you are. Twelve złoty altogether."
+     ],
+     [
+      1,
+      "Proszę, dwadzieścia złotych.",
+      "Bitte, zwanzig Złoty.",
+      "Here’s twenty złoty."
+     ],
+     [
+      0,
+      "Osiem złotych reszty. Dziękuję!",
+      "Acht Złoty zurück. Danke!",
+      "Eight złoty change. Thank you!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Ile kosztuje kilogram jabłek?",
+      "o": [
+       "Dwa złote.",
+       "Dwanaście złotych.",
+       "Pięć złotych."
+      ],
+      "a": 2,
+      "tr": [
+       "Was kostet ein Kilo Äpfel?",
+       "How much is a kilo of apples?"
+      ]
+     },
+     {
+      "q": "Ile kilogramów jabłek kupuje klient?",
+      "o": [
+       "Dwa.",
+       "Trzy.",
+       "Pięć."
+      ],
+      "a": 0,
+      "tr": [
+       "Wie viele Kilo Äpfel kauft der Kunde?",
+       "How many kilos of apples does the customer buy?"
+      ]
+     },
+     {
+      "q": "Ile reszty dostaje klient?",
+      "o": [
+       "Dwanaście złotych.",
+       "Osiem złotych.",
+       "Dwadzieścia złotych."
+      ],
+      "a": 1,
+      "tr": [
+       "Wie viel Wechselgeld bekommt er?",
+       "How much change does he get?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -1194,6 +1485,101 @@
     "outro": [
      "Der Tee kommt im Glas, wie es in Polen üblich ist. Bestellung erfolgreich.",
      "The tea comes in a glass, as is common in Poland. Order complete."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Im Café",
+     "In the café"
+    ],
+    "who": [
+     [
+      "Kelnerka",
+      "f"
+     ],
+     [
+      "Gość",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dzień dobry! Co dla pana?",
+      "Guten Tag! Was darf es für Sie sein?",
+      "Good day! What would you like?"
+     ],
+     [
+      1,
+      "Poproszę kawę z mlekiem i wodę.",
+      "Einen Kaffee mit Milch und ein Wasser, bitte.",
+      "A coffee with milk and a water, please."
+     ],
+     [
+      0,
+      "Kawa z cukrem?",
+      "Kaffee mit Zucker?",
+      "Coffee with sugar?"
+     ],
+     [
+      1,
+      "Nie, bez cukru, dziękuję. Czy jest zupa?",
+      "Nein, ohne Zucker, danke. Gibt es Suppe?",
+      "No, without sugar, thanks. Is there any soup?"
+     ],
+     [
+      0,
+      "Tak, dzisiaj jest zupa pomidorowa.",
+      "Ja, heute gibt es Tomatensuppe.",
+      "Yes, today there’s tomato soup."
+     ],
+     [
+      1,
+      "To poproszę też zupę i chleb.",
+      "Dann bitte auch die Suppe und Brot.",
+      "Then I’ll have the soup and some bread too."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Co pije gość?",
+      "o": [
+       "Herbatę.",
+       "Kawę z mlekiem i wodę.",
+       "Piwo."
+      ],
+      "a": 1,
+      "tr": [
+       "Was trinkt der Gast?",
+       "What does the guest drink?"
+      ]
+     },
+     {
+      "q": "Czy gość chce cukier?",
+      "o": [
+       "Nie, bez cukru.",
+       "Tak, dwa.",
+       "Tak, trochę."
+      ],
+      "a": 0,
+      "tr": [
+       "Möchte der Gast Zucker?",
+       "Does the guest want sugar?"
+      ]
+     },
+     {
+      "q": "Jaka jest dzisiaj zupa?",
+      "o": [
+       "Ogórkowa.",
+       "Żurek.",
+       "Pomidorowa."
+      ],
+      "a": 2,
+      "tr": [
+       "Welche Suppe gibt es heute?",
+       "What is today’s soup?"
+      ]
+     }
     ]
    }
   },
@@ -1458,6 +1844,107 @@
      "Burek bellt einmal, als hätte er dich verstanden. Familiengespräch gemeistert.",
      "Burek barks once, as if he understood. Family chat mastered."
     ]
+   },
+   "listen": {
+    "t": [
+     "Ein Familienfoto",
+     "A family photo"
+    ],
+    "who": [
+     [
+      "Marta",
+      "f"
+     ],
+     [
+      "Piotr",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "To jest zdjęcie mojej rodziny.",
+      "Das ist ein Foto von meiner Familie.",
+      "This is a photo of my family."
+     ],
+     [
+      1,
+      "Kto to jest?",
+      "Wer ist das?",
+      "Who is that?"
+     ],
+     [
+      0,
+      "To moja mama i mój tata. A to mój brat, Kuba.",
+      "Das sind meine Mama und mein Papa. Und das ist mein Bruder Kuba.",
+      "That’s my mum and my dad. And that’s my brother, Kuba."
+     ],
+     [
+      1,
+      "A ta mała dziewczynka?",
+      "Und das kleine Mädchen?",
+      "And the little girl?"
+     ],
+     [
+      0,
+      "To moja córka, Zosia. Ma pięć lat.",
+      "Das ist meine Tochter Zosia. Sie ist fünf.",
+      "That’s my daughter, Zosia. She’s five."
+     ],
+     [
+      1,
+      "Jaka śliczna! Masz też siostrę?",
+      "Wie hübsch! Hast du auch eine Schwester?",
+      "How lovely! Do you have a sister too?"
+     ],
+     [
+      0,
+      "Nie, mam tylko brata.",
+      "Nein, ich habe nur einen Bruder.",
+      "No, I only have a brother."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Jak ma na imię brat Marty?",
+      "o": [
+       "Piotr.",
+       "Zosia.",
+       "Kuba."
+      ],
+      "a": 2,
+      "tr": [
+       "Wie heißt Martas Bruder?",
+       "What is Marta’s brother called?"
+      ]
+     },
+     {
+      "q": "Ile lat ma Zosia?",
+      "o": [
+       "Pięć.",
+       "Piętnaście.",
+       "Dwa."
+      ],
+      "a": 0,
+      "tr": [
+       "Wie alt ist Zosia?",
+       "How old is Zosia?"
+      ]
+     },
+     {
+      "q": "Czy Marta ma siostrę?",
+      "o": [
+       "Tak, jedną.",
+       "Nie.",
+       "Tak, dwie."
+      ],
+      "a": 1,
+      "tr": [
+       "Hat Marta eine Schwester?",
+       "Does Marta have a sister?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -1715,6 +2202,101 @@
      "Am nächsten Tag formst du deinen eigenen Lebkuchen. Verabredung auf Polnisch klappt.",
      "The next day you shape your own gingerbread. Making plans in Polish works."
     ]
+   },
+   "listen": {
+    "t": [
+     "Pläne fürs Wochenende",
+     "Weekend plans"
+    ],
+    "who": [
+     [
+      "Kasia",
+      "f"
+     ],
+     [
+      "Tomek",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Kasia, masz czas w sobotę?",
+      "Kasia, hast du am Samstag Zeit?",
+      "Kasia, are you free on Saturday?"
+     ],
+     [
+      0,
+      "W sobotę nie, pracuję. Ale w niedzielę mam czas.",
+      "Am Samstag nicht, da arbeite ich. Aber am Sonntag habe ich Zeit.",
+      "Not on Saturday, I’m working. But I’m free on Sunday."
+     ],
+     [
+      1,
+      "Super. Idziemy w niedzielę do Muzeum Piernika?",
+      "Super. Gehen wir am Sonntag ins Lebkuchenmuseum?",
+      "Great. Shall we go to the Gingerbread Museum on Sunday?"
+     ],
+     [
+      0,
+      "Dobry pomysł! O której?",
+      "Gute Idee! Um wie viel Uhr?",
+      "Good idea! What time?"
+     ],
+     [
+      1,
+      "O dziesiątej, dobrze?",
+      "Um zehn, okay?",
+      "At ten, okay?"
+     ],
+     [
+      0,
+      "Dobrze. Do zobaczenia w niedzielę!",
+      "Gut. Bis Sonntag!",
+      "Okay. See you on Sunday!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Dlaczego Kasia nie ma czasu w sobotę?",
+      "o": [
+       "Bo pracuje.",
+       "Bo jest chora.",
+       "Bo jedzie do mamy."
+      ],
+      "a": 0,
+      "tr": [
+       "Warum hat Kasia am Samstag keine Zeit?",
+       "Why isn’t Kasia free on Saturday?"
+      ]
+     },
+     {
+      "q": "Kiedy idą do muzeum?",
+      "o": [
+       "W sobotę.",
+       "W piątek.",
+       "W niedzielę."
+      ],
+      "a": 2,
+      "tr": [
+       "Wann gehen sie ins Museum?",
+       "When are they going to the museum?"
+      ]
+     },
+     {
+      "q": "O której się spotykają?",
+      "o": [
+       "O ósmej.",
+       "O dziesiątej.",
+       "O drugiej."
+      ],
+      "a": 1,
+      "tr": [
+       "Um wie viel Uhr treffen sie sich?",
+       "What time are they meeting?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -1970,6 +2552,101 @@
     "outro": [
      "Der Wisent schaut kurz rüber und frisst weiter. Ein Moment, den du auf Polnisch erzählen kannst.",
      "The bison glances over and keeps grazing. A moment you can now tell in Polish."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Anruf bei Oma",
+     "Calling Grandma"
+    ],
+    "who": [
+     [
+      "Babcia",
+      "f"
+     ],
+     [
+      "Adam",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Halo, babciu! Jaka jest pogoda w Białymstoku?",
+      "Hallo, Oma! Wie ist das Wetter in Białystok?",
+      "Hello, Grandma! What’s the weather like in Białystok?"
+     ],
+     [
+      0,
+      "Zimno i pada śnieg. A u ciebie?",
+      "Kalt, und es schneit. Und bei dir?",
+      "Cold and snowing. And where you are?"
+     ],
+     [
+      1,
+      "U mnie jest ciepło i świeci słońce.",
+      "Bei mir ist es warm, und die Sonne scheint.",
+      "It’s warm here and the sun is shining."
+     ],
+     [
+      0,
+      "Oj, a tu jest minus pięć stopni!",
+      "Oh, und hier sind es minus fünf Grad!",
+      "Oh, and here it’s minus five degrees!"
+     ],
+     [
+      1,
+      "To uważaj na siebie, babciu. Jutro też będzie zimno?",
+      "Dann pass auf dich auf, Oma. Wird es morgen auch kalt?",
+      "Then take care, Grandma. Will it be cold tomorrow too?"
+     ],
+     [
+      0,
+      "Tak, ale jutro nie będzie padać.",
+      "Ja, aber morgen schneit es nicht.",
+      "Yes, but tomorrow it won’t snow."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Jaka jest pogoda u babci?",
+      "o": [
+       "Ciepło i słonecznie.",
+       "Zimno i pada śnieg.",
+       "Pada deszcz."
+      ],
+      "a": 1,
+      "tr": [
+       "Wie ist das Wetter bei Oma?",
+       "What is the weather like at Grandma’s?"
+      ]
+     },
+     {
+      "q": "Ile stopni jest u babci?",
+      "o": [
+       "Plus pięć.",
+       "Piętnaście.",
+       "Minus pięć."
+      ],
+      "a": 2,
+      "tr": [
+       "Wie viel Grad sind es bei Oma?",
+       "How many degrees is it at Grandma’s?"
+      ]
+     },
+     {
+      "q": "Jaka jest pogoda u Adama?",
+      "o": [
+       "Jest ciepło i świeci słońce.",
+       "Wieje wiatr.",
+       "Pada śnieg."
+      ],
+      "a": 0,
+      "tr": [
+       "Wie ist das Wetter bei Adam?",
+       "What is the weather like where Adam is?"
+      ]
+     }
     ]
    }
   },
@@ -2227,6 +2904,101 @@
      "Passt perfekt. Draußen holst du dir noch einen cebularz.",
      "Fits perfectly. Outside you grab a cebularz."
     ]
+   },
+   "listen": {
+    "t": [
+     "Ein T-Shirt kaufen",
+     "Buying a T-shirt"
+    ],
+    "who": [
+     [
+      "Sprzedawczyni",
+      "f"
+     ],
+     [
+      "Klient",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dzień dobry, w czym mogę pomóc?",
+      "Guten Tag, wie kann ich helfen?",
+      "Good day, how can I help?"
+     ],
+     [
+      1,
+      "Szukam koszulki. Czy jest niebieska?",
+      "Ich suche ein T-Shirt. Gibt es ein blaues?",
+      "I’m looking for a T-shirt. Is there a blue one?"
+     ],
+     [
+      0,
+      "Niebieska jest tylko mała. Duża jest czarna albo biała.",
+      "Blau gibt es nur in klein. In groß gibt es Schwarz oder Weiß.",
+      "The blue one is only small. The large one is black or white."
+     ],
+     [
+      1,
+      "To poproszę dużą czarną koszulkę. Ile kosztuje?",
+      "Dann bitte das große schwarze T-Shirt. Was kostet es?",
+      "Then I’ll have the large black T-shirt, please. How much is it?"
+     ],
+     [
+      0,
+      "Czterdzieści złotych.",
+      "Vierzig Złoty.",
+      "Forty złoty."
+     ],
+     [
+      1,
+      "Dobrze, biorę.",
+      "Gut, ich nehme es.",
+      "Fine, I’ll take it."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Czego szuka klient?",
+      "o": [
+       "Kurtki.",
+       "Koszulki.",
+       "Butów."
+      ],
+      "a": 1,
+      "tr": [
+       "Was sucht der Kunde?",
+       "What is the customer looking for?"
+      ]
+     },
+     {
+      "q": "Dlaczego nie kupuje niebieskiej koszulki?",
+      "o": [
+       "Bo jest droga.",
+       "Bo nie lubi niebieskiego.",
+       "Bo jest tylko mała."
+      ],
+      "a": 2,
+      "tr": [
+       "Warum kauft er nicht das blaue T-Shirt?",
+       "Why doesn’t he buy the blue T-shirt?"
+      ]
+     },
+     {
+      "q": "Jaką koszulkę kupuje?",
+      "o": [
+       "Dużą czarną.",
+       "Małą niebieską.",
+       "Dużą białą."
+      ],
+      "a": 0,
+      "tr": [
+       "Welches T-Shirt kauft er?",
+       "Which T-shirt does he buy?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -2477,6 +3249,101 @@
     "outro": [
      "Die Trompete bricht mitten im Ton ab. Du findest den Weg zum Wawel ohne Karte.",
      "The trumpet stops mid-note. You find your way to Wawel without a map."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Nach dem Weg fragen",
+     "Asking the way"
+    ],
+    "who": [
+     [
+      "Turysta",
+      "m"
+     ],
+     [
+      "Pani",
+      "f"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Przepraszam, gdzie jest Rynek Główny?",
+      "Entschuldigung, wo ist der Hauptmarkt?",
+      "Excuse me, where is the Main Square?"
+     ],
+     [
+      1,
+      "Prosto, a potem w lewo. To blisko, pięć minut.",
+      "Geradeaus und dann links. Das ist nah, fünf Minuten.",
+      "Straight on and then left. It’s close, five minutes."
+     ],
+     [
+      0,
+      "A gdzie jest przystanek tramwajowy?",
+      "Und wo ist die Straßenbahnhaltestelle?",
+      "And where is the tram stop?"
+     ],
+     [
+      1,
+      "Na placu, obok kościoła, po prawej stronie.",
+      "Auf dem Platz, neben der Kirche, auf der rechten Seite.",
+      "On the square, next to the church, on the right."
+     ],
+     [
+      0,
+      "Dziękuję bardzo!",
+      "Vielen Dank!",
+      "Thank you very much!"
+     ],
+     [
+      1,
+      "Proszę bardzo. Miłego dnia!",
+      "Gern geschehen. Einen schönen Tag!",
+      "You’re welcome. Have a nice day!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Jak daleko jest rynek?",
+      "o": [
+       "Pół godziny.",
+       "Pięć minut.",
+       "Bardzo daleko."
+      ],
+      "a": 1,
+      "tr": [
+       "Wie weit ist der Markt?",
+       "How far is the square?"
+      ]
+     },
+     {
+      "q": "Jak iść na rynek?",
+      "o": [
+       "Prosto, a potem w lewo.",
+       "W prawo.",
+       "Za dworcem."
+      ],
+      "a": 0,
+      "tr": [
+       "Wie kommt man zum Markt?",
+       "How do you get to the square?"
+      ]
+     },
+     {
+      "q": "Gdzie jest przystanek?",
+      "o": [
+       "Przy dworcu.",
+       "Na rynku.",
+       "Obok kościoła."
+      ],
+      "a": 2,
+      "tr": [
+       "Wo ist die Haltestelle?",
+       "Where is the stop?"
+      ]
+     }
     ]
    }
   },
@@ -2729,6 +3596,101 @@
      "Zum Frühstück gibt es oscypek mit Preiselbeeren. Check-in auf Polnisch erledigt.",
      "Breakfast comes with oscypek and cranberries. Check-in done in Polish."
     ]
+   },
+   "listen": {
+    "t": [
+     "Eine Fahrkarte nach Zakopane",
+     "A ticket to Zakopane"
+    ],
+    "who": [
+     [
+      "Kasjer",
+      "m"
+     ],
+     [
+      "Podróżna",
+      "f"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Dzień dobry, poproszę bilet do Zakopanego.",
+      "Guten Tag, eine Fahrkarte nach Zakopane, bitte.",
+      "Good day, a ticket to Zakopane, please."
+     ],
+     [
+      0,
+      "Normalny czy ulgowy?",
+      "Normal oder ermäßigt?",
+      "Full price or reduced?"
+     ],
+     [
+      1,
+      "Normalny. O której jest pociąg?",
+      "Normal. Um wie viel Uhr fährt der Zug?",
+      "Full price. What time is the train?"
+     ],
+     [
+      0,
+      "Odjazd o czternastej, przyjazd do Zakopanego o siedemnastej trzydzieści.",
+      "Abfahrt um vierzehn Uhr, Ankunft in Zakopane um siebzehn Uhr dreißig.",
+      "Departure at two p.m., arrival in Zakopane at five thirty."
+     ],
+     [
+      1,
+      "Dobrze. Ile kosztuje bilet?",
+      "Gut. Was kostet die Fahrkarte?",
+      "Fine. How much is the ticket?"
+     ],
+     [
+      0,
+      "Dwadzieścia pięć złotych. Peron trzeci.",
+      "Fünfundzwanzig Złoty. Bahnsteig drei.",
+      "Twenty-five złoty. Platform three."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Dokąd jedzie podróżna?",
+      "o": [
+       "Do Krakowa.",
+       "Do Warszawy.",
+       "Do Zakopanego."
+      ],
+      "a": 2,
+      "tr": [
+       "Wohin fährt die Reisende?",
+       "Where is the traveller going?"
+      ]
+     },
+     {
+      "q": "O której jest odjazd?",
+      "o": [
+       "O czternastej.",
+       "O siedemnastej.",
+       "O czwartej."
+      ],
+      "a": 0,
+      "tr": [
+       "Um wie viel Uhr ist die Abfahrt?",
+       "What time does it leave?"
+      ]
+     },
+     {
+      "q": "Z którego peronu odjeżdża pociąg?",
+      "o": [
+       "Z pierwszego.",
+       "Z trzeciego.",
+       "Z piątego."
+      ],
+      "a": 1,
+      "tr": [
+       "Von welchem Bahnsteig fährt der Zug?",
+       "Which platform does the train leave from?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -2980,6 +3942,101 @@
      "Das Team nickt in die Kamera. Dein erstes Meeting auf Polnisch.",
      "The team nods into their cameras. Your first meeting in Polish."
     ]
+   },
+   "listen": {
+    "t": [
+     "Im Büro",
+     "At the office"
+    ],
+    "who": [
+     [
+      "Dyrektor",
+      "m"
+     ],
+     [
+      "Anna",
+      "f"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Pani Anno, kiedy jest spotkanie z klientem?",
+      "Frau Anna, wann ist das Treffen mit dem Kunden?",
+      "Anna, when is the meeting with the client?"
+     ],
+     [
+      1,
+      "Jutro o dziewiątej, w biurze.",
+      "Morgen um neun, im Büro.",
+      "Tomorrow at nine, in the office."
+     ],
+     [
+      0,
+      "Dobrze. Czy projekt jest gotowy?",
+      "Gut. Ist das Projekt fertig?",
+      "Good. Is the project ready?"
+     ],
+     [
+      1,
+      "Prawie. Dzisiaj piszę jeszcze fakturę i umowę.",
+      "Fast. Heute schreibe ich noch die Rechnung und den Vertrag.",
+      "Almost. Today I’m still writing the invoice and the contract."
+     ],
+     [
+      0,
+      "Świetnie. Proszę wysłać umowę do klienta po południu.",
+      "Prima. Bitte schicken Sie den Vertrag am Nachmittag an den Kunden.",
+      "Great. Please send the contract to the client this afternoon."
+     ],
+     [
+      1,
+      "Oczywiście, panie dyrektorze.",
+      "Selbstverständlich, Herr Direktor.",
+      "Of course, sir."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Kiedy jest spotkanie?",
+      "o": [
+       "Dzisiaj po południu.",
+       "Jutro o dziewiątej.",
+       "W piątek."
+      ],
+      "a": 1,
+      "tr": [
+       "Wann ist das Treffen?",
+       "When is the meeting?"
+      ]
+     },
+     {
+      "q": "Gdzie jest spotkanie?",
+      "o": [
+       "W kawiarni.",
+       "U klienta.",
+       "W biurze."
+      ],
+      "a": 2,
+      "tr": [
+       "Wo ist das Treffen?",
+       "Where is the meeting?"
+      ]
+     },
+     {
+      "q": "Co Anna pisze dzisiaj?",
+      "o": [
+       "Fakturę i umowę.",
+       "E-mail do szefa.",
+       "List do mamy."
+      ],
+      "a": 0,
+      "tr": [
+       "Was schreibt Anna heute?",
+       "What is Anna writing today?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -3230,6 +4287,101 @@
     "outro": [
      "Der Patient geht mit einem Übungsplan nach Hause. Und draußen vor der Tür sitzt ein Bronzezwerg.",
      "The patient goes home with an exercise plan. And outside the door sits a bronze dwarf."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Beim Arzt",
+     "At the doctor’s"
+    ],
+    "who": [
+     [
+      "Lekarka",
+      "f"
+     ],
+     [
+      "Pacjent",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dzień dobry. Co panu dolega?",
+      "Guten Tag. Was fehlt Ihnen?",
+      "Good day. What seems to be the problem?"
+     ],
+     [
+      1,
+      "Boli mnie głowa i gardło. Mam też gorączkę.",
+      "Ich habe Kopf- und Halsschmerzen. Und ich habe Fieber.",
+      "I have a headache and a sore throat. I also have a temperature."
+     ],
+     [
+      0,
+      "Od kiedy?",
+      "Seit wann?",
+      "Since when?"
+     ],
+     [
+      1,
+      "Od wczoraj.",
+      "Seit gestern.",
+      "Since yesterday."
+     ],
+     [
+      0,
+      "To przeziębienie. Proszę pić dużo herbaty i odpoczywać. Tu jest recepta.",
+      "Das ist eine Erkältung. Trinken Sie viel Tee und ruhen Sie sich aus. Hier ist das Rezept.",
+      "It’s a cold. Drink lots of tea and rest. Here is the prescription."
+     ],
+     [
+      1,
+      "Dziękuję, pani doktor. Do widzenia!",
+      "Danke, Frau Doktor. Auf Wiedersehen!",
+      "Thank you, doctor. Goodbye!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Co boli pacjenta?",
+      "o": [
+       "Głowa i gardło.",
+       "Noga i plecy.",
+       "Brzuch."
+      ],
+      "a": 0,
+      "tr": [
+       "Was tut dem Patienten weh?",
+       "What hurts?"
+      ]
+     },
+     {
+      "q": "Od kiedy jest chory?",
+      "o": [
+       "Od tygodnia.",
+       "Od dzisiaj.",
+       "Od wczoraj."
+      ],
+      "a": 2,
+      "tr": [
+       "Seit wann ist er krank?",
+       "How long has he been ill?"
+      ]
+     },
+     {
+      "q": "Co radzi lekarka?",
+      "o": [
+       "Iść do pracy.",
+       "Pić herbatę i odpoczywać.",
+       "Dużo jeść."
+      ],
+      "a": 1,
+      "tr": [
+       "Was rät die Ärztin?",
+       "What does the doctor advise?"
+      ]
+     }
     ]
    }
   },
@@ -3568,6 +4720,101 @@
      "Ihr lacht über die freche Möwe. Szymek sitzt auf dem Geländer und kaut … an deinem Eis?",
      "You both laugh at the cheeky seagull. Szymek sits on the railing, chewing … your ice cream?"
     ]
+   },
+   "listen": {
+    "t": [
+     "Wie war’s in Sopot?",
+     "How was Sopot?"
+    ],
+    "who": [
+     [
+      "Ewa",
+      "f"
+     ],
+     [
+      "Michał",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Cześć, Ewa! Jak było w Sopocie?",
+      "Hallo Ewa! Wie war’s in Sopot?",
+      "Hi Ewa! How was Sopot?"
+     ],
+     [
+      0,
+      "Wspaniale! Byłam tam tydzień z koleżanką. Codziennie pływałyśmy w morzu.",
+      "Großartig! Ich war eine Woche mit einer Freundin dort. Wir sind jeden Tag im Meer geschwommen.",
+      "Wonderful! I was there for a week with a friend. We swam in the sea every day."
+     ],
+     [
+      1,
+      "Nie było za zimno?",
+      "War es nicht zu kalt?",
+      "Wasn’t it too cold?"
+     ],
+     [
+      0,
+      "Woda była zimna, ale pogoda była piękna. Wieczorem spacerowałyśmy po molo.",
+      "Das Wasser war kalt, aber das Wetter war schön. Abends sind wir auf der Seebrücke spazieren gegangen.",
+      "The water was cold, but the weather was lovely. In the evenings we walked along the pier."
+     ],
+     [
+      1,
+      "Zazdroszczę! Ja cały lipiec pracowałem.",
+      "Beneidenswert! Ich habe den ganzen Juli gearbeitet.",
+      "I’m jealous! I worked all of July."
+     ],
+     [
+      0,
+      "Następnym razem pojedziemy razem!",
+      "Nächstes Mal fahren wir zusammen!",
+      "Next time we’ll go together!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Jak długo Ewa była w Sopocie?",
+      "o": [
+       "Tydzień.",
+       "Miesiąc.",
+       "Dwa dni."
+      ],
+      "a": 0,
+      "tr": [
+       "Wie lange war Ewa in Sopot?",
+       "How long was Ewa in Sopot?"
+      ]
+     },
+     {
+      "q": "Co robiły wieczorem?",
+      "o": [
+       "Tańczyły w klubie.",
+       "Spacerowały po molo.",
+       "Oglądały telewizję."
+      ],
+      "a": 1,
+      "tr": [
+       "Was haben sie abends gemacht?",
+       "What did they do in the evenings?"
+      ]
+     },
+     {
+      "q": "Co robił Michał w lipcu?",
+      "o": [
+       "Był na urlopie.",
+       "Pływał w morzu.",
+       "Pracował."
+      ],
+      "a": 2,
+      "tr": [
+       "Was hat Michał im Juli gemacht?",
+       "What did Michał do in July?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -3904,6 +5151,101 @@
     "outro": [
      "Am Ausgang verkauft ein Mann Ritterhelme aus Pappe. Szymek probiert einen auf – und verschwindet komplett darin.",
      "At the exit a man sells cardboard knight’s helmets. Szymek tries one on – and disappears inside it completely."
+    ]
+   },
+   "listen": {
+    "t": [
+     "An der Burgkasse",
+     "At the castle ticket office"
+    ],
+    "who": [
+     [
+      "Kasjerka",
+      "f"
+     ],
+     [
+      "Turysta",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Dzień dobry, poproszę dwa bilety: jeden normalny i jeden ulgowy dla studenta.",
+      "Guten Tag, zwei Eintrittskarten bitte: eine normale und eine ermäßigte für einen Studenten.",
+      "Good day, two tickets please: one full price and one reduced for a student."
+     ],
+     [
+      0,
+      "Proszę. Zwiedzanie z przewodnikiem zaczyna się o jedenastej.",
+      "Bitte. Die Führung beginnt um elf.",
+      "Here you are. The guided tour starts at eleven."
+     ],
+     [
+      1,
+      "Jak długo trwa zwiedzanie?",
+      "Wie lange dauert die Besichtigung?",
+      "How long does the tour take?"
+     ],
+     [
+      0,
+      "Około trzech godzin. Zamek jest bardzo duży – to największy ceglany zamek na świecie.",
+      "Etwa drei Stunden. Die Burg ist sehr groß – es ist die größte Backsteinburg der Welt.",
+      "About three hours. The castle is very big – it’s the largest brick castle in the world."
+     ],
+     [
+      1,
+      "Kto go zbudował?",
+      "Wer hat sie gebaut?",
+      "Who built it?"
+     ],
+     [
+      0,
+      "Krzyżacy, w trzynastym wieku. Wejście jest tutaj, a wyjście po drugiej stronie.",
+      "Der Deutsche Orden, im dreizehnten Jahrhundert. Der Eingang ist hier, der Ausgang auf der anderen Seite.",
+      "The Teutonic Knights, in the thirteenth century. The entrance is here and the exit is on the other side."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Jakie bilety kupuje turysta?",
+      "o": [
+       "Dwa normalne.",
+       "Normalny i ulgowy.",
+       "Dwa ulgowe."
+      ],
+      "a": 1,
+      "tr": [
+       "Welche Karten kauft der Tourist?",
+       "Which tickets does the tourist buy?"
+      ]
+     },
+     {
+      "q": "Ile trwa zwiedzanie?",
+      "o": [
+       "Godzinę.",
+       "Cały dzień.",
+       "Około trzech godzin."
+      ],
+      "a": 2,
+      "tr": [
+       "Wie lange dauert die Besichtigung?",
+       "How long is the tour?"
+      ]
+     },
+     {
+      "q": "Kto zbudował zamek?",
+      "o": [
+       "Krzyżacy.",
+       "Polscy królowie.",
+       "Szwedzi."
+      ],
+      "a": 0,
+      "tr": [
+       "Wer hat die Burg gebaut?",
+       "Who built the castle?"
+      ]
+     }
     ]
    }
   },
@@ -4242,6 +5584,101 @@
      "Mit Rezept und Tee gehst du zurück. Szymek bringt dir eine Wärmflasche – sie ist größer als er.",
      "You head back with a prescription and some tea. Szymek brings you a hot-water bottle – it’s bigger than he is."
     ]
+   },
+   "listen": {
+    "t": [
+     "In der Apotheke",
+     "At the pharmacy"
+    ],
+    "who": [
+     [
+      "Farmaceutka",
+      "f"
+     ],
+     [
+      "Klient",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Dzień dobry. Od wczoraj mam katar i gorączkę. Co pani poleca?",
+      "Guten Tag. Seit gestern habe ich Schnupfen und Fieber. Was empfehlen Sie?",
+      "Good day. Since yesterday I’ve had a runny nose and a temperature. What do you recommend?"
+     ],
+     [
+      0,
+      "Ma pan receptę?",
+      "Haben Sie ein Rezept?",
+      "Do you have a prescription?"
+     ],
+     [
+      1,
+      "Nie, nie byłem u lekarza.",
+      "Nein, ich war nicht beim Arzt.",
+      "No, I haven’t been to the doctor."
+     ],
+     [
+      0,
+      "To polecam te tabletki na gorączkę i krople do nosa. Tabletki proszę brać trzy razy dziennie po jedzeniu.",
+      "Dann empfehle ich diese Tabletten gegen Fieber und Nasentropfen. Die Tabletten bitte dreimal täglich nach dem Essen nehmen.",
+      "Then I recommend these tablets for the temperature and nose drops. Take the tablets three times a day after meals."
+     ],
+     [
+      1,
+      "A jeśli za trzy dni nie będzie lepiej?",
+      "Und wenn es in drei Tagen nicht besser ist?",
+      "And if it isn’t better in three days?"
+     ],
+     [
+      0,
+      "Wtedy musi pan iść do przychodni.",
+      "Dann müssen Sie in die Praxis gehen.",
+      "Then you must go to the clinic."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Co dolega klientowi?",
+      "o": [
+       "Ból zęba.",
+       "Ból pleców.",
+       "Katar i gorączka."
+      ],
+      "a": 2,
+      "tr": [
+       "Was fehlt dem Kunden?",
+       "What is wrong with the customer?"
+      ]
+     },
+     {
+      "q": "Jak często trzeba brać tabletki?",
+      "o": [
+       "Trzy razy dziennie.",
+       "Raz dziennie.",
+       "Co godzinę."
+      ],
+      "a": 0,
+      "tr": [
+       "Wie oft muss man die Tabletten nehmen?",
+       "How often must he take the tablets?"
+      ]
+     },
+     {
+      "q": "Co ma zrobić, jeśli nie będzie lepiej?",
+      "o": [
+       "Wziąć więcej tabletek.",
+       "Iść do przychodni.",
+       "Nic nie robić."
+      ],
+      "a": 1,
+      "tr": [
+       "Was soll er tun, wenn es nicht besser wird?",
+       "What should he do if it doesn’t get better?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -4578,6 +6015,107 @@
     "outro": [
      "Pani Ewa gibt dir die Schlüssel. Auf dem Balkon sitzt schon jemand mit roter Mütze: Szymek hat sich mit eingemietet.",
      "Pani Ewa hands you the keys. Someone in a red hat is already sitting on the balcony: Szymek has moved in too."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Eine Wohnung ansehen",
+     "Viewing a flat"
+    ],
+    "who": [
+     [
+      "Agentka",
+      "f"
+     ],
+     [
+      "Klient",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Zapraszam. To mieszkanie ma trzy pokoje: salon, sypialnię i mały gabinet.",
+      "Bitte sehr. Diese Wohnung hat drei Zimmer: Wohnzimmer, Schlafzimmer und ein kleines Arbeitszimmer.",
+      "Come in. This flat has three rooms: a living room, a bedroom and a small study."
+     ],
+     [
+      1,
+      "A gdzie jest kuchnia?",
+      "Und wo ist die Küche?",
+      "And where is the kitchen?"
+     ],
+     [
+      0,
+      "Tutaj, obok przedpokoju. Jest nowa i bardzo jasna.",
+      "Hier, neben dem Flur. Sie ist neu und sehr hell.",
+      "Here, next to the hall. It’s new and very bright."
+     ],
+     [
+      1,
+      "Na którym piętrze jesteśmy?",
+      "Im wievielten Stock sind wir?",
+      "Which floor are we on?"
+     ],
+     [
+      0,
+      "Na czwartym. Niestety nie ma windy, ale jest duży balkon.",
+      "Im vierten. Leider gibt es keinen Aufzug, aber einen großen Balkon.",
+      "The fourth. Unfortunately there’s no lift, but there’s a big balcony."
+     ],
+     [
+      1,
+      "Balkon to plus. Ile wynosi czynsz?",
+      "Der Balkon ist ein Plus. Wie hoch ist die Miete?",
+      "The balcony is a plus. How much is the rent?"
+     ],
+     [
+      0,
+      "Dwa tysiące złotych miesięcznie plus opłaty.",
+      "Zweitausend Złoty im Monat plus Nebenkosten.",
+      "Two thousand złoty a month plus bills."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Ile pokoi ma mieszkanie?",
+      "o": [
+       "Dwa.",
+       "Trzy.",
+       "Cztery."
+      ],
+      "a": 1,
+      "tr": [
+       "Wie viele Zimmer hat die Wohnung?",
+       "How many rooms does the flat have?"
+      ]
+     },
+     {
+      "q": "Czego nie ma w budynku?",
+      "o": [
+       "Windy.",
+       "Balkonu.",
+       "Kuchni."
+      ],
+      "a": 0,
+      "tr": [
+       "Was gibt es im Gebäude nicht?",
+       "What is missing in the building?"
+      ]
+     },
+     {
+      "q": "Ile wynosi czynsz?",
+      "o": [
+       "Tysiąc złotych.",
+       "Trzy tysiące złotych.",
+       "Dwa tysiące złotych."
+      ],
+      "a": 2,
+      "tr": [
+       "Wie hoch ist die Miete?",
+       "How much is the rent?"
+      ]
+     }
     ]
    }
   },
@@ -4916,6 +6454,107 @@
      "Samstag, halb acht, vor dem Dom. Szymek ist schon da – er hat sogar Eintrittskarten gemalt.",
      "Saturday, half past seven, in front of the cathedral. Szymek is already there – he has even drawn tickets."
     ]
+   },
+   "listen": {
+    "t": [
+     "Ins Kino?",
+     "To the cinema?"
+    ],
+    "who": [
+     [
+      "Kasia",
+      "f"
+     ],
+     [
+      "Bartek",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Kasia, co robisz w weekend?",
+      "Kasia, was machst du am Wochenende?",
+      "Kasia, what are you doing at the weekend?"
+     ],
+     [
+      0,
+      "W sobotę będę u rodziców. A co?",
+      "Am Samstag bin ich bei meinen Eltern. Warum?",
+      "On Saturday I’ll be at my parents’. Why?"
+     ],
+     [
+      1,
+      "Chciałem cię zaprosić do kina. Może w niedzielę?",
+      "Ich wollte dich ins Kino einladen. Vielleicht am Sonntag?",
+      "I wanted to invite you to the cinema. Maybe on Sunday?"
+     ],
+     [
+      0,
+      "W niedzielę mogę. Na jaki film pójdziemy?",
+      "Am Sonntag kann ich. Welchen Film schauen wir?",
+      "I can on Sunday. What film shall we see?"
+     ],
+     [
+      1,
+      "Na nową polską komedię. Seans jest o osiemnastej.",
+      "Eine neue polnische Komödie. Die Vorstellung ist um achtzehn Uhr.",
+      "A new Polish comedy. The showing is at six p.m."
+     ],
+     [
+      0,
+      "Świetnie. Spotkamy się przed kinem piętnaście minut wcześniej?",
+      "Prima. Treffen wir uns fünfzehn Minuten vorher vor dem Kino?",
+      "Great. Shall we meet outside the cinema fifteen minutes earlier?"
+     ],
+     [
+      1,
+      "Jasne. Do zobaczenia!",
+      "Klar. Bis dann!",
+      "Sure. See you!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Gdzie będzie Kasia w sobotę?",
+      "o": [
+       "W pracy.",
+       "U rodziców.",
+       "W kinie."
+      ],
+      "a": 1,
+      "tr": [
+       "Wo ist Kasia am Samstag?",
+       "Where will Kasia be on Saturday?"
+      ]
+     },
+     {
+      "q": "Na jaki film pójdą?",
+      "o": [
+       "Na horror.",
+       "Na film dla dzieci.",
+       "Na polską komedię."
+      ],
+      "a": 2,
+      "tr": [
+       "Welchen Film sehen sie?",
+       "What film will they see?"
+      ]
+     },
+     {
+      "q": "O której się spotkają?",
+      "o": [
+       "O siedemnastej czterdzieści pięć.",
+       "O osiemnastej.",
+       "O dziewiętnastej."
+      ],
+      "a": 0,
+      "tr": [
+       "Um wie viel Uhr treffen sie sich?",
+       "What time will they meet?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -5252,6 +6891,107 @@
     "outro": [
      "Das Paket ist unterwegs. Szymek wollte sich mit hineinlegen, aber er war zu schwer: zwei Złoty extra.",
      "The parcel is on its way. Szymek wanted to climb in too, but he was too heavy: two złoty extra."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Auf der Post",
+     "At the post office"
+    ],
+    "who": [
+     [
+      "Urzędniczka",
+      "f"
+     ],
+     [
+      "Klient",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Dzień dobry. Chciałbym wysłać tę paczkę do Niemiec.",
+      "Guten Tag. Ich möchte dieses Paket nach Deutschland schicken.",
+      "Good day. I’d like to send this parcel to Germany."
+     ],
+     [
+      0,
+      "Proszę położyć paczkę na wadze. Dwa kilogramy. Priorytet czy ekonomiczna?",
+      "Legen Sie das Paket bitte auf die Waage. Zwei Kilo. Priorität oder Economy?",
+      "Please put the parcel on the scales. Two kilos. Priority or economy?"
+     ],
+     [
+      1,
+      "Priorytet, proszę. Kiedy dojdzie?",
+      "Priorität, bitte. Wann kommt es an?",
+      "Priority, please. When will it arrive?"
+     ],
+     [
+      0,
+      "Za trzy, cztery dni robocze. Proszę jeszcze napisać adres nadawcy.",
+      "In drei, vier Werktagen. Bitte schreiben Sie noch die Absenderadresse darauf.",
+      "In three or four working days. Please also write the sender’s address."
+     ],
+     [
+      1,
+      "A ile to kosztuje?",
+      "Und was kostet das?",
+      "And how much does it cost?"
+     ],
+     [
+      0,
+      "Osiemdziesiąt pięć złotych. Płaci pan kartą czy gotówką?",
+      "Fünfundachtzig Złoty. Zahlen Sie mit Karte oder bar?",
+      "Eighty-five złoty. Are you paying by card or cash?"
+     ],
+     [
+      1,
+      "Kartą.",
+      "Mit Karte.",
+      "By card."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Dokąd klient wysyła paczkę?",
+      "o": [
+       "Do Niemiec.",
+       "Do Austrii.",
+       "Do Krakowa."
+      ],
+      "a": 0,
+      "tr": [
+       "Wohin schickt der Kunde das Paket?",
+       "Where is the customer sending the parcel?"
+      ]
+     },
+     {
+      "q": "Ile waży paczka?",
+      "o": [
+       "Pół kilograma.",
+       "Pięć kilogramów.",
+       "Dwa kilogramy."
+      ],
+      "a": 2,
+      "tr": [
+       "Wie schwer ist das Paket?",
+       "How heavy is the parcel?"
+      ]
+     },
+     {
+      "q": "Jak płaci klient?",
+      "o": [
+       "Gotówką.",
+       "Kartą.",
+       "Przelewem."
+      ],
+      "a": 1,
+      "tr": [
+       "Wie bezahlt der Kunde?",
+       "How does the customer pay?"
+      ]
+     }
     ]
    }
   },
@@ -5590,6 +7330,95 @@
      "Da piept dein Handy: ein Foto von Ania aus den Bergen. Szymek tanzt vor Erleichterung auf dem Tisch.",
      "Then your phone beeps: a photo from Ania in the mountains. Szymek dances on the table with relief."
     ]
+   },
+   "listen": {
+    "t": [
+     "Über eine Serie",
+     "About a TV series"
+    ],
+    "who": [
+     [
+      "Ola",
+      "f"
+     ],
+     [
+      "Marcin",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Jak ci się podobał wczorajszy odcinek „Ojca Mateusza”?",
+      "Wie hat dir die gestrige Folge von „Pater Mateusz“ gefallen?",
+      "How did you like yesterday’s episode of “Father Mateusz”?"
+     ],
+     [
+      1,
+      "Moim zdaniem był trochę nudny. Od razu wiedziałem, kto jest mordercą.",
+      "Meiner Meinung nach war sie etwas langweilig. Ich wusste sofort, wer der Mörder ist.",
+      "In my opinion it was a bit boring. I knew straight away who the murderer was."
+     ],
+     [
+      0,
+      "Nie zgadzam się! Myślę, że był bardzo ciekawy. I Sandomierz wygląda w serialu pięknie.",
+      "Da bin ich anderer Meinung! Ich finde, sie war sehr spannend. Und Sandomierz sieht in der Serie wunderschön aus.",
+      "I disagree! I think it was very interesting. And Sandomierz looks beautiful in the series."
+     ],
+     [
+      1,
+      "To prawda, miasto jest piękne. Może w przyszłym miesiącu tam pojedziemy?",
+      "Stimmt, die Stadt ist schön. Vielleicht fahren wir nächsten Monat hin?",
+      "That’s true, the town is beautiful. Maybe we’ll go there next month?"
+     ],
+     [
+      0,
+      "Na pewno! Bardzo się cieszę.",
+      "Auf jeden Fall! Ich freue mich sehr.",
+      "Definitely! I’m really looking forward to it."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Co myśli Marcin o odcinku?",
+      "o": [
+       "Że był nudny.",
+       "Że był śmieszny.",
+       "Że był za długi."
+      ],
+      "a": 0,
+      "tr": [
+       "Was hält Marcin von der Folge?",
+       "What does Marcin think of the episode?"
+      ]
+     },
+     {
+      "q": "Czy Ola się z nim zgadza?",
+      "o": [
+       "Tak, całkowicie.",
+       "Nie ma zdania.",
+       "Nie, uważa, że był ciekawy."
+      ],
+      "a": 2,
+      "tr": [
+       "Ist Ola seiner Meinung?",
+       "Does Ola agree with him?"
+      ]
+     },
+     {
+      "q": "Co planują?",
+      "o": [
+       "Obejrzeć film w kinie.",
+       "Pojechać do Sandomierza.",
+       "Kupić nowy telewizor."
+      ],
+      "a": 1,
+      "tr": [
+       "Was planen sie?",
+       "What are they planning?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -5926,6 +7755,101 @@
     "outro": [
      "Eine Stunde später ist der Bergretter da. Szymek hat ihm den Weg gezeigt – mit seiner winzigen Taschenlampe.",
      "An hour later the rescuer arrives. Szymek showed him the way – with his tiny torch."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Notruf in den Bergen",
+     "Emergency call in the mountains"
+    ],
+    "who": [
+     [
+      "Ratownik",
+      "m"
+     ],
+     [
+      "Turystka",
+      "f"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "GOPR, słucham.",
+      "Bergwacht, ich höre.",
+      "Mountain rescue, go ahead."
+     ],
+     [
+      1,
+      "Dzień dobry, jestem na szlaku na Połoninę Wetlińską. Mój kolega spadł i boli go noga.",
+      "Guten Tag, ich bin auf dem Weg zur Połonina Wetlińska. Mein Freund ist gestürzt und hat Schmerzen im Bein.",
+      "Good day, I’m on the trail to Połonina Wetlińska. My friend has fallen and his leg hurts."
+     ],
+     [
+      0,
+      "Czy może chodzić?",
+      "Kann er gehen?",
+      "Can he walk?"
+     ],
+     [
+      1,
+      "Nie, nie może. Jesteśmy pół godziny od schroniska.",
+      "Nein, er kann nicht. Wir sind eine halbe Stunde von der Hütte entfernt.",
+      "No, he can’t. We’re half an hour from the mountain hut."
+     ],
+     [
+      0,
+      "Dobrze. Proszę zostać na szlaku i nie zostawiać kolegi. Za czterdzieści minut będziemy u was.",
+      "Gut. Bleiben Sie bitte auf dem Weg und lassen Sie Ihren Freund nicht allein. In vierzig Minuten sind wir bei Ihnen.",
+      "All right. Please stay on the trail and don’t leave your friend. We’ll be with you in forty minutes."
+     ],
+     [
+      1,
+      "Dziękuję. Mam czerwony plecak, łatwo nas zobaczyć.",
+      "Danke. Ich habe einen roten Rucksack, man sieht uns leicht.",
+      "Thank you. I have a red rucksack, we’re easy to spot."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Co się stało?",
+      "o": [
+       "Kolega zgubił mapę.",
+       "Kolega spadł i boli go noga.",
+       "Zaczął padać deszcz."
+      ],
+      "a": 1,
+      "tr": [
+       "Was ist passiert?",
+       "What happened?"
+      ]
+     },
+     {
+      "q": "Gdzie są turyści?",
+      "o": [
+       "Pół godziny od schroniska.",
+       "Na szczycie.",
+       "W dolinie przy potoku."
+      ],
+      "a": 0,
+      "tr": [
+       "Wo sind die Wanderer?",
+       "Where are the hikers?"
+      ]
+     },
+     {
+      "q": "Kiedy przyjdą ratownicy?",
+      "o": [
+       "Za dwie godziny.",
+       "Jutro rano.",
+       "Za czterdzieści minut."
+      ],
+      "a": 2,
+      "tr": [
+       "Wann kommt die Bergwacht?",
+       "When will the rescuers arrive?"
+      ]
+     }
     ]
    }
   },
@@ -6264,6 +8188,107 @@
      "Tisch reserviert! Szymek übt schon, wie man Pierogi isst, ohne in den Teller zu fallen.",
      "Table booked! Szymek is already practising eating pierogi without falling into the plate."
     ]
+   },
+   "listen": {
+    "t": [
+     "Ein Termin beim Friseur",
+     "A hairdresser’s appointment"
+    ],
+    "who": [
+     [
+      "Recepcjonistka",
+      "f"
+     ],
+     [
+      "Klient",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Salon „Elegancja”, słucham?",
+      "Salon „Elegancja“, hallo?",
+      "“Elegancja” salon, hello?"
+     ],
+     [
+      1,
+      "Dzień dobry, chciałbym umówić się na strzyżenie.",
+      "Guten Tag, ich möchte einen Termin zum Haareschneiden.",
+      "Good day, I’d like to book a haircut."
+     ],
+     [
+      0,
+      "Kiedy panu pasuje?",
+      "Wann passt es Ihnen?",
+      "When would suit you?"
+     ],
+     [
+      1,
+      "Najlepiej jutro po południu.",
+      "Am liebsten morgen Nachmittag.",
+      "Ideally tomorrow afternoon."
+     ],
+     [
+      0,
+      "Jutro niestety wszystko jest zajęte. Może w czwartek o szesnastej?",
+      "Morgen ist leider alles ausgebucht. Vielleicht am Donnerstag um sechzehn Uhr?",
+      "Unfortunately tomorrow is fully booked. Maybe Thursday at four p.m.?"
+     ],
+     [
+      1,
+      "W czwartek może być. Nazywam się Jan Kowalski.",
+      "Donnerstag geht. Ich heiße Jan Kowalski.",
+      "Thursday is fine. My name is Jan Kowalski."
+     ],
+     [
+      0,
+      "Zapisałam pana. W razie zmiany proszę zadzwonić.",
+      "Ich habe Sie eingetragen. Falls sich etwas ändert, rufen Sie bitte an.",
+      "I’ve booked you in. If anything changes, please call."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Po co dzwoni klient?",
+      "o": [
+       "Żeby zapytać o cenę.",
+       "Żeby zamówić pizzę.",
+       "Żeby umówić się na strzyżenie."
+      ],
+      "a": 2,
+      "tr": [
+       "Warum ruft der Kunde an?",
+       "Why is the customer calling?"
+      ]
+     },
+     {
+      "q": "Dlaczego nie może przyjść jutro?",
+      "o": [
+       "Bo wszystko jest zajęte.",
+       "Bo salon jest zamknięty.",
+       "Bo klient pracuje."
+      ],
+      "a": 0,
+      "tr": [
+       "Warum kann er morgen nicht kommen?",
+       "Why can’t he come tomorrow?"
+      ]
+     },
+     {
+      "q": "Kiedy jest wizyta?",
+      "o": [
+       "Jutro po południu.",
+       "W czwartek o szesnastej.",
+       "W piątek o szesnastej."
+      ],
+      "a": 1,
+      "tr": [
+       "Wann ist der Termin?",
+       "When is the appointment?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -6600,6 +8625,107 @@
     "outro": [
      "Zum Nachtisch bringt der Koch einen Umschlag: ‚Für den Gast von Ania.‘ Szymek hat inzwischen die Hälfte deiner Pierogi probiert.",
      "With dessert the cook brings an envelope: “For Ania’s guest.” Meanwhile Szymek has tasted half of your pierogi."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Im Restaurant",
+     "At the restaurant"
+    ],
+    "who": [
+     [
+      "Kelner",
+      "m"
+     ],
+     [
+      "Gościni",
+      "f"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dobry wieczór. Czy ma pani rezerwację?",
+      "Guten Abend. Haben Sie reserviert?",
+      "Good evening. Do you have a reservation?"
+     ],
+     [
+      1,
+      "Tak, stolik dla dwóch osób na nazwisko Nowak.",
+      "Ja, einen Tisch für zwei Personen auf den Namen Nowak.",
+      "Yes, a table for two under the name Nowak."
+     ],
+     [
+      0,
+      "Zapraszam. Oto karta dań. Dzisiaj polecam żurek i gołąbki.",
+      "Bitte sehr. Hier ist die Speisekarte. Heute empfehle ich Żurek und Kohlrouladen.",
+      "This way, please. Here is the menu. Today I recommend żurek and cabbage rolls."
+     ],
+     [
+      1,
+      "Na początek poproszę żurek, a na danie główne schabowy z ziemniakami.",
+      "Zuerst bitte einen Żurek und als Hauptgericht ein Schnitzel mit Kartoffeln.",
+      "To start I’ll have the żurek, and for the main course the pork cutlet with potatoes."
+     ],
+     [
+      0,
+      "Coś do picia?",
+      "Etwas zu trinken?",
+      "Anything to drink?"
+     ],
+     [
+      1,
+      "Wodę gazowaną. A na deser szarlotkę.",
+      "Ein Sprudelwasser. Und zum Nachtisch Apfelkuchen.",
+      "Sparkling water. And apple pie for dessert."
+     ],
+     [
+      0,
+      "Dobrze. Zaraz podam.",
+      "Gut. Kommt sofort.",
+      "Very good. Coming right up."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Dla ilu osób jest rezerwacja?",
+      "o": [
+       "Dla dwóch.",
+       "Dla czterech.",
+       "Dla jednej."
+      ],
+      "a": 0,
+      "tr": [
+       "Für wie viele Personen ist reserviert?",
+       "How many people is the reservation for?"
+      ]
+     },
+     {
+      "q": "Co gościni zamawia na danie główne?",
+      "o": [
+       "Gołąbki.",
+       "Schabowy z ziemniakami.",
+       "Pierogi."
+      ],
+      "a": 1,
+      "tr": [
+       "Was bestellt sie als Hauptgericht?",
+       "What does she order as a main course?"
+      ]
+     },
+     {
+      "q": "Co zamawia na deser?",
+      "o": [
+       "Lody.",
+       "Sernik.",
+       "Szarlotkę."
+      ],
+      "a": 2,
+      "tr": [
+       "Was bestellt sie zum Nachtisch?",
+       "What does she order for dessert?"
+      ]
+     }
     ]
    }
   },
@@ -6938,6 +9064,107 @@
      "Nach dem dritten Stück Torte zeigt dir Tante Basia ein Foto: Ania, gestern, mit Rucksack vor der Schneekoppe.",
      "After the third piece of cake, aunt Basia shows you a photo: Ania, yesterday, with a backpack in front of Śnieżka."
     ]
+   },
+   "listen": {
+    "t": [
+     "Vor Heiligabend",
+     "Before Christmas Eve"
+    ],
+    "who": [
+     [
+      "Mama",
+      "f"
+     ],
+     [
+      "Kuba",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Kuba, pomożesz mi? Jutro Wigilia, a jeszcze nic nie jest gotowe.",
+      "Kuba, hilfst du mir? Morgen ist Heiligabend, und noch nichts ist fertig.",
+      "Kuba, will you help me? Tomorrow is Christmas Eve and nothing is ready yet."
+     ],
+     [
+      1,
+      "Jasne, mamo. Co mam zrobić?",
+      "Klar, Mama. Was soll ich machen?",
+      "Sure, Mum. What should I do?"
+     ],
+     [
+      0,
+      "Ubierz choinkę i nakryj do stołu. Pamiętaj o dodatkowym nakryciu.",
+      "Schmück den Weihnachtsbaum und deck den Tisch. Denk an das zusätzliche Gedeck.",
+      "Decorate the Christmas tree and set the table. Remember the extra place setting."
+     ],
+     [
+      1,
+      "Dla kogo jest to nakrycie?",
+      "Für wen ist dieses Gedeck?",
+      "Who is that place for?"
+     ],
+     [
+      0,
+      "Taka jest tradycja – dla niespodziewanego gościa. Będzie też dwanaście potraw, jak zawsze.",
+      "Das ist Tradition – für einen unerwarteten Gast. Es gibt auch zwölf Gerichte, wie immer.",
+      "That’s the tradition – for an unexpected guest. There will also be twelve dishes, as always."
+     ],
+     [
+      1,
+      "Super! A kiedy otwieramy prezenty?",
+      "Super! Und wann machen wir die Geschenke auf?",
+      "Great! And when do we open the presents?"
+     ],
+     [
+      0,
+      "Po kolacji. A kolacja zaczyna się, kiedy na niebie pojawi się pierwsza gwiazdka.",
+      "Nach dem Abendessen. Und das Essen beginnt, wenn der erste Stern am Himmel erscheint.",
+      "After dinner. And dinner starts when the first star appears in the sky."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Co Kuba ma zrobić?",
+      "o": [
+       "Kupić karpia.",
+       "Ubrać choinkę i nakryć do stołu.",
+       "Upiec ciasto."
+      ],
+      "a": 1,
+      "tr": [
+       "Was soll Kuba machen?",
+       "What should Kuba do?"
+      ]
+     },
+     {
+      "q": "Dla kogo jest dodatkowe nakrycie?",
+      "o": [
+       "Dla babci.",
+       "Dla kota.",
+       "Dla niespodziewanego gościa."
+      ],
+      "a": 2,
+      "tr": [
+       "Für wen ist das zusätzliche Gedeck?",
+       "Who is the extra place for?"
+      ]
+     },
+     {
+      "q": "Ile będzie potraw?",
+      "o": [
+       "Dwanaście.",
+       "Siedem.",
+       "Dwadzieścia."
+      ],
+      "a": 0,
+      "tr": [
+       "Wie viele Gerichte gibt es?",
+       "How many dishes will there be?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -7274,6 +9501,101 @@
     "outro": [
      "Du liegst im Stockbett und hörst, wie Szymek im Schlaf leise Polnisch murmelt. Morgen um vier geht es los.",
      "You lie in the bunk bed and hear Szymek murmuring Polish in his sleep. Tomorrow at four you set off."
+    ]
+   },
+   "listen": {
+    "t": [
+     "Im Fitnessstudio",
+     "At the gym"
+    ],
+    "who": [
+     [
+      "Magda",
+      "f"
+     ],
+     [
+      "Tomek",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Cześć! Często tu przychodzisz?",
+      "Hallo! Kommst du oft hierher?",
+      "Hi! Do you come here often?"
+     ],
+     [
+      0,
+      "Dwa razy w tygodniu. A zimą jeżdżę też na nartach w Karpaczu.",
+      "Zweimal pro Woche. Und im Winter fahre ich auch in Karpacz Ski.",
+      "Twice a week. And in winter I also go skiing in Karpacz."
+     ],
+     [
+      1,
+      "Super! Ja wolę biegać. W zeszłym roku przebiegłem pierwszy maraton.",
+      "Super! Ich laufe lieber. Letztes Jahr bin ich meinen ersten Marathon gelaufen.",
+      "Great! I prefer running. Last year I ran my first marathon."
+     ],
+     [
+      0,
+      "Gratuluję! Ile czasu biegłeś?",
+      "Glückwunsch! Wie lange bist du gelaufen?",
+      "Congratulations! How long did it take you?"
+     ],
+     [
+      1,
+      "Cztery godziny i dziesięć minut. A ty uprawiasz jeszcze jakiś sport?",
+      "Vier Stunden und zehn Minuten. Und machst du noch einen anderen Sport?",
+      "Four hours and ten minutes. And do you do any other sport?"
+     ],
+     [
+      0,
+      "Gram w siatkówkę. Może przyjdziesz kiedyś na mecz?",
+      "Ich spiele Volleyball. Kommst du mal zu einem Spiel?",
+      "I play volleyball. Maybe you’ll come to a match some time?"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Jak często Magda chodzi na siłownię?",
+      "o": [
+       "Codziennie.",
+       "Dwa razy w tygodniu.",
+       "Raz w miesiącu."
+      ],
+      "a": 1,
+      "tr": [
+       "Wie oft geht Magda ins Fitnessstudio?",
+       "How often does Magda go to the gym?"
+      ]
+     },
+     {
+      "q": "Co zrobił Tomek w zeszłym roku?",
+      "o": [
+       "Przebiegł maraton.",
+       "Jeździł na nartach.",
+       "Grał w meczu."
+      ],
+      "a": 0,
+      "tr": [
+       "Was hat Tomek letztes Jahr gemacht?",
+       "What did Tomek do last year?"
+      ]
+     },
+     {
+      "q": "W co gra Magda?",
+      "o": [
+       "W piłkę nożną.",
+       "W tenisa.",
+       "W siatkówkę."
+      ],
+      "a": 2,
+      "tr": [
+       "Was spielt Magda?",
+       "What does Magda play?"
+      ]
+     }
     ]
    }
   },
@@ -32813,6 +35135,16 @@
   }
  ],
  "news": [
+  {
+   "v": "3.12",
+   "date": "2026-11-14",
+   "de": [
+    "Jetzt in allen 36 Orten: ein Gespräch zum Anhören. In Szlak 1 kurz und einfach (Hotel, Markt, Café, Arzt …), in Szlak 2 mit Vergangenheit und Zukunft (Urlaub, Apotheke, Wohnung, Notruf in den Bergen …). Zu finden in jeder Stadt unter „Gespräch hören“."
+   ],
+   "en": [
+    "Now in all 36 places: a conversation to listen to. Short and simple in Szlak 1 (hotel, market, café, doctor …), with past and future in Szlak 2 (holidays, pharmacy, flat, mountain emergency call …). Find it in every town under “Listen to a conversation”."
+   ]
+  },
   {
    "v": "3.11",
    "date": "2026-11-14",

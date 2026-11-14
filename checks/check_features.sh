@@ -115,6 +115,7 @@ chk "3.10 KI-Korrektur von Texten" "mode: 'write'"
 chk "3.10 KI auf B1-Niveau" "cefr: sc.lv"
 chk "3.11 Hördialoge mit zwei Stimmen" "function renderDialog"
 chk "3.11 Weg zu B1" "function b1Box"
+chk "3.12 Hördialoge Szlak 1 und 2 (nachgeladen)" "data-dialogi.json"
 [ -f sw.js ] && echo "  [OK] sw.js vorhanden" || { echo "  [!!] sw.js fehlt"; fail=1; }
 [ -f manifest.json ] && echo "  [OK] manifest.json vorhanden" || { echo "  [!!] manifest.json fehlt"; fail=1; }
 [ $fail -eq 0 ] && echo PASS || echo FAIL

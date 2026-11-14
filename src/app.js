@@ -23,6 +23,13 @@
   var S3_URL = 'data-szlak.json', s3Wait = null;
   /* 3.10: Schreibwerkstatt aus data-pisanie.json */
   var PI_URL = 'data-pisanie.json', piWait = null, piOff = false;
+  /* 3.12: Hördialoge Szlak 1/2 aus data-dialogi.json (Orte tragen nur "dl"); DLM wird bei jedem loadData eingesetzt */
+  var DL_URL = 'data-dialogi.json', dlWait = null, DLM = null;
+  function needDlg(cb, quiet) {
+    if (DLM || !RAW.dlgLazy) return cb();
+    if (!dlWait) dlWait = fetch(DL_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { DLM = j; loadData(); }, function (e) { dlWait = null; throw e; });
+    dlWait.then(cb, function () { if (!quiet) toast(t('lazy_fail')); });
+  }
   function needWrite(cb, quiet) {
     if (RAW.write || !RAW.writeLazy) return cb();
     if (!piWait) piWait = fetch(PI_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { RAW.write = j; delete RAW.writeLazy; loadData(); }, function (e) { piWait = null; throw e; });
@@ -44,7 +51,7 @@
     if (!polWait) polWait = fetch(POL_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { RAW.polacy = j; loadData(); }, function (e) { polWait = null; throw e; });
     polWait.then(cb, function () { if (!quiet) toast(t('lazy_fail')); });
   }
-  function loadData() { ALTG = {}; WALT = {}; D = gwalk(RAW, S.gender === 'f' ? 'f' : 'm'); U = D.units; }
+  function loadData() { ALTG = {}; WALT = {}; if (DLM) RAW.units.forEach(function (u) { if (DLM[u.id] && !u.listen) u.listen = DLM[u.id]; }); D = gwalk(RAW, S.gender === 'f' ? 'f' : 'm'); U = D.units; }
   /* Antwort prüfen; die andere Sprecherform gilt immer auch als richtig */
   function chk(input, target, opts) {
     var r = C.checkAnswer(input, target, opts); if (r.ok) return r;
@@ -849,7 +856,7 @@
     if (due && alt !== 'review') items.push(b('review', null, esc(t('more_review')) + ' · ' + due));
     if (preOk && alt !== 'pre') items.push(b('learn', pre, esc(t('more_pre').replace('{c}', U[pre].city))));
     if (u.read && !(S.read && S.read[u.id] != null)) items.push(b('read', cu, '📖 ' + esc(t('rd_tile'))));
-    if (u.listen && !(S.dlg && S.dlg[u.id] != null)) items.push(b('dialog', cu, '🎧 ' + esc(t('dl_tile'))));
+    if ((u.listen || u.dl) && !(S.dlg && S.dlg[u.id] != null)) items.push(b('dialog', cu, '🎧 ' + esc(t('dl_tile'))));
     if (!(S.scenes && S.scenes[u.id])) items.push(b('scene', cu, esc(t('scene'))));
     items.push(b('chat', cu, '💬 ' + esc(t('chat'))));
     items.push(b('writeall', null, '✍️ ' + esc(t('writeall'))));
@@ -910,7 +917,7 @@
       var fresh0 = !list.some(function (x) { return S.cards[x.id]; }) && !S.boss[u.id] && !(S.scenes && S.scenes[u.id]) && !(S.read && S.read[u.id] != null);
       html += (fresh0 ? '<details class="card more-tiles"><summary class="small" style="cursor:pointer;font-weight:700">' + esc(t('city_all_ex')) + '</summary>' : '') + '<section class="tiles">' +
         tileBtn('learn', t('learn'), t('learn_d'), nx('learn')) + tileBtn('scene', t('scene'), t('scene_d'), S.scenes[u.id] ? '<span class="badge good">✓</span>' : nx('scene')) +
-        (u.listen ? tileBtn('dialog', '🎧 ' + t('dl_tile'), t('dl_tile_d'), S.dlg && S.dlg[u.id] != null ? '<span class="badge good num">' + S.dlg[u.id] + '%</span>' : '<span class="badge next">🎧</span>') : '') +
+        (u.listen || u.dl ? tileBtn('dialog', '🎧 ' + t('dl_tile'), t('dl_tile_d'), S.dlg && S.dlg[u.id] != null ? '<span class="badge good num">' + S.dlg[u.id] + '%</span>' : '<span class="badge next">🎧</span>') : '') +
         (u.read ? tileBtn('read', t('rd_tile'), t('rd_tile_d'), S.read && S.read[u.id] != null ? '<span class="badge good num">' + S.read[u.id] + '%</span>' : '<span class="badge next">📖</span>') : '') +
         tileBtn('quiz', t('quiz'), t('quiz_d'), nx('quiz')) + tileBtn('listen', t('listen'), t('listen_d')) +
         tileBtn('type', t('type'), t('type_d')) + tileBtn('build', t('build'), t('build_d'), nx('build')) +
@@ -1082,12 +1089,13 @@
     function markLine(n) { document.querySelectorAll('.dl-line').forEach(function (e, j) { e.classList.toggle('on', j === n); }); }
   }
   function renderDialog(ui) {
-    var u = U[ui]; if (!u || !u.listen) return go('home');
+    var u = U[ui]; if (u && !u.listen && u.dl) return needDlg(function () { renderDialog(ui); });
+    if (!u || !u.listen) return go('home');
     var dl = u.listen, who = dl.who, best = S.dlg && S.dlg[u.id];
     needAV();
     if (!dlAns || dlAns.ui !== ui) dlAns = { ui: ui, pick: {}, done: false, order: dl.q.map(function (q) { return C.shuffle(q.o.map(function (o, k) { return k; }), R); }) };
     var html = '<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(u.city) + '</button>' +
-      '<span class="eyebrow">🎧 ' + esc(t('dl_tile')) + (u.beta && !(D.reviewed && D.reviewed[u.id]) ? ' · Beta' : '') + '</span><h1>' + esc(L(dl.t)) + '</h1>' +
+      '<span class="eyebrow">🎧 ' + esc(t('dl_tile')) + (D.reviewed && D.reviewed[u.id + ':dl'] ? ' · ✓ ' + esc(t('rev_ok')) : ' · Beta') + '</span><h1>' + esc(L(dl.t)) + '</h1>' +
       '<p class="small muted">' + esc(t('dl_intro').replace('{a}', who[0][0]).replace('{b}', who[1][0])) + '</p>' +
       '<div class="row"><button class="btn primary" id="dl-all">' + I.spk + esc(t('dl_play')) + '</button><label class="row small"><input type="checkbox" id="dl-slow"' + (S.slow ? ' checked' : '') + '> ' + esc(t('slow')) + '</label></div>' +
       '<details class="card" id="dl-txt"' + (dlShow || dlAns.done ? ' open' : '') + '><summary style="cursor:pointer;font-weight:700">' + esc(t('dl_show')) + '</summary><div class="stack dl-log" style="margin-top:10px">' + dl.lines.map(function (l, i) {
@@ -1126,7 +1134,7 @@
     us.forEach(function (u) { u.words.forEach(function (w, i) { words++; var c = S.cards[u.id + ':' + i]; if (c && c.box >= C.MASTERED_BOX) sure++; });
       if (S.boss[u.id] || S.skipped[u.id]) cities++; if (u.scene) { scN++; if (S.scenes && S.scenes[u.id]) sc++; } });
     var sum = function (o, keys) { return keys.reduce(function (a, k) { return a + Math.min(100, +(o && o[k]) || 0); }, 0); };
-    var lis = us.filter(function (u) { return u.listen; }).map(function (u) { return u.id; }), rds = us.filter(function (u) { return u.read; }).map(function (u) { return u.id; });
+    var lis = us.filter(function (u) { return u.listen || u.dl; }).map(function (u) { return u.id; }), rds = us.filter(function (u) { return u.read; }).map(function (u) { return u.id; });
     var wr = (D.write || []).map(function (w) { return w.id; }), wrN = RAW.writeN || wr.length || 10, wrSum = 0;
     Object.keys(S.write || {}).forEach(function (k) { wrSum += Math.min(100, +S.write[k].best || 0); });
     var rows = [
@@ -1154,7 +1162,7 @@
     if (kind === 'review') return startMode('review');
     if (kind === 'write') return go('write');
     if (kind === 'exam') return go('exam');
-    if (kind === 'dialog') { var d = pick(function (i) { return U[i].listen && !(S.dlg && S.dlg[U[i].id] != null); }); if (d == null) d = pick(function (i) { return U[i].listen; }); return d != null ? startMode('dialog', d) : toast(t('b1_later')); }
+    if (kind === 'dialog') { var d = pick(function (i) { return (U[i].listen || U[i].dl) && !(S.dlg && S.dlg[U[i].id] != null); }); if (d == null) d = pick(function (i) { return U[i].listen || U[i].dl; }); return d != null ? startMode('dialog', d) : toast(t('b1_later')); }
     if (kind === 'read') { var r = pick(function (i) { return U[i].read && !(S.read && S.read[U[i].id] != null); }); if (r == null) r = pick(function (i) { return U[i].read; }); return r != null ? startMode('read', r) : toast(t('b1_later')); }
     if (kind === 'scene') { var s2 = pick(function (i) { return U[i].scene && !(S.scenes && S.scenes[U[i].id]); }); return s2 != null ? startMode('scene', s2) : startMode('chat'); }
     go('home');
@@ -1430,7 +1438,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '3.11', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '3.12', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<textarea maxlength="1000" rows="3" aria-label="' + esc(t('rep')) + '" placeholder="' + esc(t('rep_ph')) + '"></textarea>' +
@@ -3205,7 +3213,7 @@
      ================================================================ */
   var REVIEW = /[?&]review\b/.test(location.search), RVK = 'polski_szlak_review', RV = null, rvSec = 'new', rvCur = null, rvBad = false;
   var RVX = { title: 'Sprawdzanie treści', intro: 'Dziękujemy za pomoc! Sprawdź, czy polskie zdania są poprawne i naturalne, a tłumaczenia pasują. Formy w nawiasach {…|…} pokazujemy jako wersję męską i żeńską.', name: 'Twoje imię (opcjonalnie)', all: 'Wszystko', units_done: 'Sprawdzone w całości', newer: 'Najpierw: Szlak 2, 3 i pakiety', ok: '✓ Poprawne', bad: '✗ Do poprawy', skip: 'Pomiń', how: 'Jak powinno być? Co jest nie tak?', send: 'Wyślij uwagę', done: 'Gotowe! Wszystko w tej części sprawdzone.', prog: 'sprawdzone', sent: 'Wysłano', pend: 'czeka na wysłanie', flush: 'Wyślij teraz', export: 'Wyniki jako tekst (kopia zapasowa)', copy: 'Kopiuj', fail: 'Brak połączenia – wyniki są zapisane i zostaną wysłane później.', back: 'Do aplikacji', listen: 'Odsłuchaj', undo: 'Cofnij ostatnie',
-    secs: { rd: 'Książka (Szlak 3)', dl: 'Dialogi (Szlak 3)', pi: 'Pisanie (wzory)', w: 'Słówka', s: 'Zdania', sc: 'Scenki', l: 'List i pocztówki', m: 'Misje', c: 'Przypadki', a: 'Aspekt', v: 'Czasowniki', t: 'Łamańce językowe', k: 'Krasnale', p: 'Dla Polaków' } };
+    secs: { rd: 'Książka (Szlak 3)', dl: 'Dialogi', pi: 'Pisanie (wzory)', w: 'Słówka', s: 'Zdania', sc: 'Scenki', l: 'List i pocztówki', m: 'Misje', c: 'Przypadki', a: 'Aspekt', v: 'Czasowniki', t: 'Łamańce językowe', k: 'Krasnale', p: 'Dla Polaków' } };
   /* 3.7 Prüfstand vom Server (alle Prüfer, nur Schlüssel + Vorname): auf jedem Gerät sichtbar, was schon geprüft ist */
   var RVS = null, rvsTried = false;
   function rvDone(k) { return !!(RV.res[k] || (RVS && RVS[k])); }
@@ -3217,7 +3225,7 @@
   }
   /* Ganze Orte, die vollständig geprüft sind (eigene Ergebnisse + Server), mit Namen der Prüfer */
   function rvUnitsDone(all) {
-    var by = {}; all.forEach(function (x) { var m = /^(?:w|s|sc|r|rq|dl|dq):([a-z]{3})/.exec(x.k); if (!m) return; var u = by[m[1]] = by[m[1]] || { n: 0, d: 0, who: {} }; u.n++;
+    var by = {}; all.forEach(function (x) { var m = /^(?:w|s|sc|r|rq):([a-z]{3})/.exec(x.k); if (!m) return; var u = by[m[1]] = by[m[1]] || { n: 0, d: 0, who: {} }; u.n++;
       if (rvDone(x.k)) { u.d++; var w = RV.res[x.k] ? (RV.name || '').split(' ')[0] : (RVS && RVS[x.k] && RVS[x.k].who); if (w) u.who[w] = 1; } });
     return Object.keys(by).filter(function (id) { return by[id].d === by[id].n; }).map(function (id) { var u = unitById(id); return (u ? u.city : id) + ' ✓' + (Object.keys(by[id].who).length ? ' (' + Object.keys(by[id].who).join(', ') + ')' : ''); });
   }
@@ -3314,7 +3322,7 @@
   if (REVIEW) document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && RV && RV.pend.length) rvFlush().catch(function () {}); });
 
   function boot() {
-    if (REVIEW) { needS3(function () { renderReview(); }); needWrite(function () { renderReview(); }, true); renderReview(); if (!RAW.polacy && RAW.polacyLazy) needPolacy(function () { renderReview(); }); return; }
+    if (REVIEW) { needS3(function () { renderReview(); }); needWrite(function () { renderReview(); }, true); needDlg(function () { renderReview(); }, true); renderReview(); if (!RAW.polacy && RAW.polacyLazy) needPolacy(function () { renderReview(); }); return; }
     startSafety(); sbFromHash(); if (S.vsrc) needAV(); else setTimeout(function () { needAV(); }, 3000); /* 3.9: Muttersprachler-Aufnahmen auch ohne App-Stimme */
     /* Erst zeichnen, wenn Szlak 2/3 da sind (aus dem Cache: Millisekunden) – spätestens nach 1,2 s; kommt es später, Startseite neu zeichnen */
     var first = false;

@@ -410,7 +410,7 @@ with sync_playwright() as p:
     (ok if tp.evaluate("() => window.PSApp.state().dlg.jel") == 100 and tp.evaluate("() => document.getElementById('dl-txt').open") else bad)('Hördialog: 100 %, danach Text offen')
     tp.evaluate("() => window.PSApp.go('me')"); tp.wait_for_selector('#b1')
     b1 = tp.inner_text('#b1')
-    (ok if 'Weg zu B1' in b1 and '1 / 12' in b1 and '24 / 36' in b1 else bad)('Ich: „Weg zu B1“ mit Hören 1/12 und 24/36 Orten: %s' % b1.replace(chr(10), ' | ')[:200])
+    (ok if 'Weg zu B1' in b1 and '1 / 36' in b1 and '24 / 36' in b1 else bad)('Ich: „Weg zu B1“ mit Hören 1/36 und 24/36 Orten: %s' % b1.replace(chr(10), ' | ')[:200])
     tp.click('#b1 [data-b1="write"]'); tp.wait_for_selector('[data-pi]')
     ok('B1-Übersicht: Zeile führt zur Schreibwerkstatt')
     # Spielstand mitten in Szlak 2: Szlak 3 bleibt zu
@@ -482,6 +482,18 @@ with sync_playwright() as p:
     np_.evaluate("() => window.PSApp.go('me')"); np_.wait_for_selector('#vs-src')
     (ok if re.search('echter Stimme|native speaker from Krak', np_.inner_text('#voice')) else bad)('Einstellungen nennen die Muttersprachler-Aufnahmen')
     nx.close()
+
+    # ---------- 3.12 Hördialog in Szlak 1 (nachgeladen aus data-dialogi.json) ----------
+    dx = b.new_context(); dp = dx.new_page(); dp.on('pageerror', lambda e: errors.append(str(e)))
+    dp.add_init_script("window.__pl = []; HTMLMediaElement.prototype.play = function () { window.__pl.push(this.src); setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); };")
+    dp.goto(URL); dp.wait_for_selector('#ob-go'); dp.click('#ob-why [data-v="travel"]'); dp.click('#ob-goal [data-v="3"]'); dp.click('#ob-go'); dp.wait_for_selector('.city-head')
+    (ok if dp.evaluate("() => !window.PSApp.data().units[0].listen && window.PSApp.data().units[0].dl === 1") else bad)('Szlak 1: Dialog noch nicht geladen (nur Merkmal)')
+    dp.locator('details.more-tiles summary').click(); dp.click('[data-mode="dialog"]'); dp.wait_for_selector('.dl-line', state='attached')
+    (ok if dp.locator('.dl-line').count() == 6 and dp.inner_text('h1') in ('Im Hotel', 'At the hotel') and 'beta' in dp.inner_text('main').lower() else bad)('Warszawa: Dialog „Im Hotel“ nachgeladen, 6 Zeilen, Beta: %s' % [dp.locator('.dl-line').count(), dp.inner_text('h1'), 'Beta' in dp.inner_text('main')])
+    dp.wait_for_timeout(400); dp.click('#dl-all'); dp.wait_for_timeout(500)
+    pl = dp.evaluate("() => window.__pl")
+    (ok if len(pl) == 6 and '/audio/darkman/' in pl[0] and '/audio/gosia/' in pl[1] else bad)('Rezeptionist = Darek, Touristin = Gosia')
+    dx.close()
 
     # ---------- 3.5 Weiterlernen statt warten, „sicher“ erklärt ----------
     wx = b.new_context(); wp = wx.new_page(); wp.on('pageerror', lambda e: errors.append(str(e)))
