@@ -187,6 +187,8 @@
       dr_title: 'Tagesrunde · 5 Minuten', dr_go: 'Los', dr_done: 'Tagesrunde erledigt', dr_start: 'Jeden Tag eine kurze Runde – fällige Wörter, Hören, Schreiben, ein Satz.', dr_streak: '{n} Tage in Folge', dr_more: 'Weiter so! Ein Tag Pause pro Woche bricht die Serie nicht.', dr_same: 'Heute schon gezählt – morgen geht es weiter.',
       sz_share: 'Als Bild teilen', sz_share_txt: 'Ich habe Szlak {r} in Polski Szlak geschafft!', sz_saved: 'Bild gespeichert', sz_share_fail: 'Das Bild konnte nicht erstellt werden.',
       pi_title: 'Schreibwerkstatt', pi_tile_d: 'E-Mails, Nachrichten, Meinungen – wie in der B1-Prüfung', pi_intro: 'Echte Texte schreiben: erst selbst, dann mit der Musterlösung vergleichen. Mit Konto korrigiert die KI deinen Text und erklärt jeden Fehler.', pi_points: 'Das gehört hinein:', pi_min: 'Ziel: {n} Wörter', pi_check: 'Fertig – prüfen', pi_last: 'Letzten Text laden', pi_self: 'Deine Prüfung', pi_ai: 'Von der KI korrigieren lassen', pi_ai_d: 'Zählt wie eine Nachricht im KI-Gespräch (Tageslimit).', pi_ai_busy: 'Die KI liest deinen Text …', pi_ai_login: 'Mit Konto (Ich → Geräte-Abgleich) korrigiert die KI deinen Text und erklärt die Fehler.', pi_ai_old: 'Die KI-Korrektur wird gerade eingerichtet – bald verfügbar. Bis dahin: Musterlösung vergleichen.', pi_ai_err: 'Die KI ist gerade nicht erreichbar. Versuch es später noch einmal.', pi_score: 'Bewertung der KI', pi_errs: 'Fehler und Erklärung', pi_noerr: 'Keine Fehler gefunden – stark!', pi_corr: 'Korrigierte Fassung', pi_model: 'Musterlösung', pi_tr: 'Übersetzung', pi_again: 'Neu schreiben', pi_list: 'Alle Aufgaben', pi_best: 'Bestes', pi_listen: 'Vorlesen',
+      dl_tile: 'Gespräch hören', dl_tile_d: 'Zwei Stimmen, ein Alltagsgespräch, drei Fragen', dl_intro: 'Hör zu, wie {a} und {b} sprechen – erst ohne Text. Dann beantworte die Fragen. Den Text kannst du jederzeit aufklappen.', dl_play: 'Gespräch anhören', dl_show: 'Text anzeigen', dl_perfect: 'Alles verstanden – super Ohren!', dl_ok: 'Gut! Hör dir die Stelle noch einmal mit Text an.',
+      b1_title: 'Weg zu B1', b1_d: 'Alles zusammen: Wörter, Orte, Hören, Lesen, Schreiben, Sprechen und die Probeprüfung. Tippe auf eine Zeile, um dort weiterzumachen.', b1_words: 'Wörter sicher', b1_cities: 'Orte geschafft', b1_listen: 'Hören (Gespräche)', b1_read: 'Lesen (Buchkapitel)', b1_write: 'Schreiben (Werkstatt)', b1_speak: 'Sprechen (Szenen)', b1_exam: 'Probeprüfung (bestes)', b1_later: 'Kommt in Szlak 3 – erst die Orte davor schaffen.', b1_tip_words: 'Tipp: Wiederholen macht Wörter sicher – ein paar Minuten am Tag reichen.', b1_tip_cities: 'Tipp: Die nächste Stadt bringt neue Wörter und Situationen.', b1_tip_listen: 'Tipp: Ein Gespräch hören dauert nur drei Minuten – mit Kopfhörern am besten.', b1_tip_read: 'Tipp: Ein Buchkapitel am Abend trainiert das Lesen nebenbei.', b1_tip_write: 'Tipp: Eine kurze E-Mail in der Schreibwerkstatt bringt am meisten für die Prüfung.', b1_tip_speak: 'Tipp: Szenen laut mitsprechen – oder im KI-Gespräch frei reden.',
       vc_diag: 'Ton-Test mit Diagnose'
     },
     en: {
@@ -319,6 +321,8 @@
       dr_title: 'Daily round · 5 minutes', dr_go: 'Go', dr_done: 'Daily round done', dr_start: 'A short round every day – due words, listening, typing, a sentence.', dr_streak: '{n} days in a row', dr_more: 'Keep it up! One day off per week doesn’t break the streak.', dr_same: 'Already counted today – back tomorrow.',
       sz_share: 'Share as image', sz_share_txt: 'I completed Szlak {r} in Polski Szlak!', sz_saved: 'Image saved', sz_share_fail: 'The image could not be created.',
       pi_title: 'Writing workshop', pi_tile_d: 'Emails, messages, opinions – like in the B1 exam', pi_intro: 'Write real texts: first on your own, then compare with the model answer. With an account, the AI corrects your text and explains every mistake.', pi_points: 'What to include:', pi_min: 'Target: {n} words', pi_check: 'Done – check', pi_last: 'Load last text', pi_self: 'Your check', pi_ai: 'Have the AI correct it', pi_ai_d: 'Counts like one message in the AI chat (daily limit).', pi_ai_busy: 'The AI is reading your text …', pi_ai_login: 'With an account (Me → Device sync), the AI corrects your text and explains the mistakes.', pi_ai_old: 'AI correction is being set up – coming soon. Until then: compare with the model answer.', pi_ai_err: 'The AI can’t be reached right now. Please try again later.', pi_score: 'AI rating', pi_errs: 'Mistakes and explanation', pi_noerr: 'No mistakes found – great!', pi_corr: 'Corrected version', pi_model: 'Model answer', pi_tr: 'Translation', pi_again: 'Write again', pi_list: 'All tasks', pi_best: 'Best', pi_listen: 'Read aloud',
+      dl_tile: 'Listen to a conversation', dl_tile_d: 'Two voices, an everyday conversation, three questions', dl_intro: 'Listen to {a} and {b} talking – first without the text. Then answer the questions. You can open the text at any time.', dl_play: 'Play conversation', dl_show: 'Show text', dl_perfect: 'You understood everything – great ears!', dl_ok: 'Good! Listen to that part again with the text.',
+      b1_title: 'Road to B1', b1_d: 'Everything together: words, places, listening, reading, writing, speaking and the practice exam. Tap a row to continue there.', b1_words: 'Words solid', b1_cities: 'Places completed', b1_listen: 'Listening (conversations)', b1_read: 'Reading (book chapters)', b1_write: 'Writing (workshop)', b1_speak: 'Speaking (scenes)', b1_exam: 'Practice exam (best)', b1_later: 'Comes in Szlak 3 – complete the places before it first.', b1_tip_words: 'Tip: reviewing makes words solid – a few minutes a day are enough.', b1_tip_cities: 'Tip: the next town brings new words and situations.', b1_tip_listen: 'Tip: a conversation only takes three minutes – best with headphones.', b1_tip_read: 'Tip: a book chapter in the evening trains reading on the side.', b1_tip_write: 'Tip: a short email in the writing workshop helps most for the exam.', b1_tip_speak: 'Tip: say the scenes out loud – or talk freely in the AI chat.',
       vc_diag: 'Sound test with diagnostics'
     }
   };
@@ -601,6 +605,7 @@
     if (tab === 'polacy') return RAW.polacy ? renderPolacy() : needPolacy(function () { renderPolacy(); });
     if (tab === 'letter') return renderLetter(arg);
     if (tab === 'read') return renderRead(arg);
+    if (tab === 'dialog') return renderDialog(arg);
     if (tab === 'cert') return renderCert(arg);
     if (tab === 'exam') return renderExam();
     if (tab === 'write') return RAW.writeLazy ? needWrite(function () { if (tab === 'write') renderWrite(arg); }) : renderWrite(arg);
@@ -844,6 +849,7 @@
     if (due && alt !== 'review') items.push(b('review', null, esc(t('more_review')) + ' · ' + due));
     if (preOk && alt !== 'pre') items.push(b('learn', pre, esc(t('more_pre').replace('{c}', U[pre].city))));
     if (u.read && !(S.read && S.read[u.id] != null)) items.push(b('read', cu, '📖 ' + esc(t('rd_tile'))));
+    if (u.listen && !(S.dlg && S.dlg[u.id] != null)) items.push(b('dialog', cu, '🎧 ' + esc(t('dl_tile'))));
     if (!(S.scenes && S.scenes[u.id])) items.push(b('scene', cu, esc(t('scene'))));
     items.push(b('chat', cu, '💬 ' + esc(t('chat'))));
     items.push(b('writeall', null, '✍️ ' + esc(t('writeall'))));
@@ -904,6 +910,7 @@
       var fresh0 = !list.some(function (x) { return S.cards[x.id]; }) && !S.boss[u.id] && !(S.scenes && S.scenes[u.id]) && !(S.read && S.read[u.id] != null);
       html += (fresh0 ? '<details class="card more-tiles"><summary class="small" style="cursor:pointer;font-weight:700">' + esc(t('city_all_ex')) + '</summary>' : '') + '<section class="tiles">' +
         tileBtn('learn', t('learn'), t('learn_d'), nx('learn')) + tileBtn('scene', t('scene'), t('scene_d'), S.scenes[u.id] ? '<span class="badge good">✓</span>' : nx('scene')) +
+        (u.listen ? tileBtn('dialog', '🎧 ' + t('dl_tile'), t('dl_tile_d'), S.dlg && S.dlg[u.id] != null ? '<span class="badge good num">' + S.dlg[u.id] + '%</span>' : '<span class="badge next">🎧</span>') : '') +
         (u.read ? tileBtn('read', t('rd_tile'), t('rd_tile_d'), S.read && S.read[u.id] != null ? '<span class="badge good num">' + S.read[u.id] + '%</span>' : '<span class="badge next">📖</span>') : '') +
         tileBtn('quiz', t('quiz'), t('quiz_d'), nx('quiz')) + tileBtn('listen', t('listen'), t('listen_d')) +
         tileBtn('type', t('type'), t('type_d')) + tileBtn('build', t('build'), t('build_d'), nx('build')) +
@@ -1063,6 +1070,96 @@
     var tc = document.getElementById('rd-chat'); if (tc) tc.onclick = function () { rdAns = null; startMode('chat', ui); };
     ['exam-open2'].forEach(function (id) { var b = document.getElementById(id); if (b) b.onclick = function () { go('exam'); }; });
   }
+
+  /* ---------- 3.11 Hördialoge (Słuchanie): Gespräch mit zwei Stimmen, Text erst auf Wunsch, drei Fragen ----------
+     Mit Tondateien: weibliche Rollen Gosia, männliche Darek (auch ohne gewählte App-Stimme); sonst Gerätestimme in einem Stück. */
+  var dlAns = null, dlShow = false;
+  function dlSrc(l, who) { var k = audioKey(l[1]); return AV && AV.keys[k] ? 'audio/' + (who[l[0]][1] === 'f' ? 'gosia' : 'darkman') + '/' + k + '.mp3' : null; }
+  function dlPlay(ls, who, from, only) {
+    var list = ls.slice(from || 0, only ? (from || 0) + 1 : ls.length);
+    if (!list.every(function (l) { return dlSrc(l, who); })) return ttsSpeak(list.map(function (l) { return l[1]; }).join(' '));
+    var i = 0; (function next() { if (i >= list.length) return markLine(-1); var l = list[i++]; markLine(ls.indexOf(l)); playClip(dlSrc(l, who), !!S.slow, next, function () { ttsSpeak(list.slice(i - 1).map(function (x) { return x[1]; }).join(' ')); }); })();
+    function markLine(n) { document.querySelectorAll('.dl-line').forEach(function (e, j) { e.classList.toggle('on', j === n); }); }
+  }
+  function renderDialog(ui) {
+    var u = U[ui]; if (!u || !u.listen) return go('home');
+    var dl = u.listen, who = dl.who, best = S.dlg && S.dlg[u.id];
+    needAV();
+    if (!dlAns || dlAns.ui !== ui) dlAns = { ui: ui, pick: {}, done: false, order: dl.q.map(function (q) { return C.shuffle(q.o.map(function (o, k) { return k; }), R); }) };
+    var html = '<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(u.city) + '</button>' +
+      '<span class="eyebrow">🎧 ' + esc(t('dl_tile')) + (u.beta && !(D.reviewed && D.reviewed[u.id]) ? ' · Beta' : '') + '</span><h1>' + esc(L(dl.t)) + '</h1>' +
+      '<p class="small muted">' + esc(t('dl_intro').replace('{a}', who[0][0]).replace('{b}', who[1][0])) + '</p>' +
+      '<div class="row"><button class="btn primary" id="dl-all">' + I.spk + esc(t('dl_play')) + '</button><label class="row small"><input type="checkbox" id="dl-slow"' + (S.slow ? ' checked' : '') + '> ' + esc(t('slow')) + '</label></div>' +
+      '<details class="card" id="dl-txt"' + (dlShow || dlAns.done ? ' open' : '') + '><summary style="cursor:pointer;font-weight:700">' + esc(t('dl_show')) + '</summary><div class="stack dl-log" style="margin-top:10px">' + dl.lines.map(function (l, i) {
+        return '<div class="dl-line ' + (who[l[0]][1] === 'f' ? 'f' : 'm') + '"><b class="small">' + esc(who[l[0]][0]) + '</b><button class="rd-pl" data-i="' + i + '" lang="pl">' + esc(l[1]) + '</button><span class="small muted">' + esc(S.base === 'en' ? l[3] : l[2]) + '</span></div>';
+      }).join('') + '</div></details>' +
+      '<section class="card stack"><h2>' + esc(t('rd_q')) + '</h2>' + dl.q.map(function (q, qi) {
+        var pk = dlAns.pick[qi];
+        return '<fieldset class="rd-q stack"><legend><b lang="pl">' + esc(q.q) + '</b> <span class="small muted">(' + esc(L(q.tr)) + ')</span></legend>' + dlAns.order[qi].map(function (k) {
+          var cls = dlAns.done ? (k === q.a ? ' right' : pk === k ? ' wrong' : '') : (pk === k ? ' sel' : '');
+          return '<button class="opt' + cls + '" data-q="' + qi + '" data-k="' + k + '" lang="pl"' + (dlAns.done ? ' disabled' : '') + '>' + esc(q.o[k]) + '</button>';
+        }).join('') + '</fieldset>';
+      }).join('') +
+      (dlAns.done ? '<div class="banner pop"><strong class="num">' + dlAns.score + ' %</strong> · ' + esc(dlAns.score === 100 ? t('dl_perfect') : t('dl_ok')) + '</div><div class="row"><button class="btn" id="dl-again">' + esc(t('again')) + '</button><button class="btn primary" id="dl-chat">💬 ' + esc(t('rd_talk')) + '</button></div>'
+        : '<button class="btn primary" id="dl-check" style="justify-self:start"' + (Object.keys(dlAns.pick).length < dl.q.length ? ' disabled' : '') + '>' + esc(t('check')) + '</button>') +
+      (best != null ? '<p class="small muted num">' + esc(t('best')) + ': ' + best + ' %</p>' : '') + '</section>';
+    shell(html);
+    document.getElementById('back').onclick = function () { stopAll(); dlAns = null; tab = 'city'; render(ui); window.scrollTo(0, 0); };
+    document.getElementById('dl-all').onclick = function () { needAV(function () { dlPlay(dl.lines, who, 0); }); if (!AV) dlPlay(dl.lines, who, 0); };
+    document.getElementById('dl-slow').onchange = function (e) { S.slow = e.target.checked; save(); };
+    document.getElementById('dl-txt').ontoggle = function (e) { dlShow = e.target.open; };
+    document.querySelectorAll('.dl-line .rd-pl').forEach(function (b) { b.onclick = function () { dlPlay(dl.lines, who, +b.getAttribute('data-i'), true); }; });
+    document.querySelectorAll('.rd-q .opt').forEach(function (b) { b.onclick = function () { dlAns.pick[+b.getAttribute('data-q')] = +b.getAttribute('data-k'); renderDialog(ui); }; });
+    var ck = document.getElementById('dl-check'); if (ck) ck.onclick = function () {
+      var ok = dl.q.filter(function (q, qi) { return dlAns.pick[qi] === q.a; }).length, sc = Math.round(ok / dl.q.length * 100), first = !(S.dlg && S.dlg[u.id] != null);
+      dlAns.done = true; dlAns.score = sc; S.dlg = S.dlg || {}; S.dlg[u.id] = Math.max(S.dlg[u.id] || 0, sc);
+      var xp = first ? 10 + ok * 10 : ok * 3; addXp(xp); markActive(); save(); renderDialog(ui); toast('+' + xp + ' XP');
+    };
+    var ag = document.getElementById('dl-again'); if (ag) ag.onclick = function () { dlAns = null; renderDialog(ui); };
+    var tc = document.getElementById('dl-chat'); if (tc) tc.onclick = function () { stopAll(); dlAns = null; startMode('chat', ui); };
+  }
+
+  /* ---------- 3.11 „Weg zu B1“: alle Fertigkeiten auf einen Blick (nur aus vorhandenen Daten, nichts Neues gespeichert) ---------- */
+  function b1Stats() {
+    if (RAW.unitsLazy) return null;
+    var us = U.filter(function (u) { return !u.pack; }), words = 0, sure = 0, cities = 0, sc = 0, scN = 0;
+    us.forEach(function (u) { u.words.forEach(function (w, i) { words++; var c = S.cards[u.id + ':' + i]; if (c && c.box >= C.MASTERED_BOX) sure++; });
+      if (S.boss[u.id] || S.skipped[u.id]) cities++; if (u.scene) { scN++; if (S.scenes && S.scenes[u.id]) sc++; } });
+    var sum = function (o, keys) { return keys.reduce(function (a, k) { return a + Math.min(100, +(o && o[k]) || 0); }, 0); };
+    var lis = us.filter(function (u) { return u.listen; }).map(function (u) { return u.id; }), rds = us.filter(function (u) { return u.read; }).map(function (u) { return u.id; });
+    var wr = (D.write || []).map(function (w) { return w.id; }), wrN = RAW.writeN || wr.length || 10, wrSum = 0;
+    Object.keys(S.write || {}).forEach(function (k) { wrSum += Math.min(100, +S.write[k].best || 0); });
+    var rows = [
+      ['words', '🧠', sure / Math.max(1, words), sure + ' / ' + words, 'review'],
+      ['cities', '🗺', cities / Math.max(1, us.length), cities + ' / ' + us.length, 'home'],
+      ['listen', '🎧', sum(S.dlg, lis) / Math.max(1, lis.length * 100), Object.keys(S.dlg || {}).length + ' / ' + lis.length, 'dialog'],
+      ['read', '📖', sum(S.read, rds) / Math.max(1, rds.length * 100), Object.keys(S.read || {}).length + ' / ' + rds.length, 'read'],
+      ['write', '📝', wrSum / (wrN * 100), Object.keys(S.write || {}).length + ' / ' + wrN, 'write'],
+      ['speak', '💬', sc / Math.max(1, scN), sc + ' / ' + scN, 'scene'],
+      ['exam', '🎓', ((S.exam && S.exam.best) || 0) / 100, (S.exam && S.exam.best ? S.exam.best + ' %' : '–'), 'exam']];
+    var tot = Math.round(rows.reduce(function (a, r) { return a + Math.min(1, r[2]); }, 0) / rows.length * 100);
+    return { rows: rows, tot: tot };
+  }
+  function b1Box() {
+    var st = b1Stats(); if (!st) return '';
+    return '<section class="card stack b1-box" id="b1"><div class="row" style="justify-content:space-between;align-items:baseline"><h2>' + esc(t('b1_title')) + '</h2><b class="num">' + st.tot + ' %</b></div>' +
+      '<p class="small muted">' + esc(t('b1_d')) + '</p>' + st.rows.map(function (r) {
+        var p = Math.round(Math.min(1, r[2]) * 100);
+        return '<button class="b1-row" data-b1="' + r[4] + '"><span class="row small" style="justify-content:space-between"><span>' + r[1] + ' ' + esc(t('b1_' + r[0])) + '</span><span class="num muted">' + esc(r[3]) + '</span></span><span class="bar"><i style="width:' + p + '%"></i></span></button>';
+      }).join('') + '<p class="small muted">' + esc(t('b1_tip_' + st.rows.slice(0, 6).sort(function (a, b) { return a[2] - b[2]; })[0][0])) + '</p></section>';
+  }
+  function b1Next(kind) {
+    var us = routeIdx().filter(function (i) { return i <= S.unlocked || S.free; });
+    var pick = function (f) { var c = us.filter(f); return c.length ? c[0] : null; };
+    if (kind === 'review') return startMode('review');
+    if (kind === 'write') return go('write');
+    if (kind === 'exam') return go('exam');
+    if (kind === 'dialog') { var d = pick(function (i) { return U[i].listen && !(S.dlg && S.dlg[U[i].id] != null); }); if (d == null) d = pick(function (i) { return U[i].listen; }); return d != null ? startMode('dialog', d) : toast(t('b1_later')); }
+    if (kind === 'read') { var r = pick(function (i) { return U[i].read && !(S.read && S.read[U[i].id] != null); }); if (r == null) r = pick(function (i) { return U[i].read; }); return r != null ? startMode('read', r) : toast(t('b1_later')); }
+    if (kind === 'scene') { var s2 = pick(function (i) { return U[i].scene && !(S.scenes && S.scenes[U[i].id]); }); return s2 != null ? startMode('scene', s2) : startMode('chat'); }
+    go('home');
+  }
+  function bindB1() { document.querySelectorAll('[data-b1]').forEach(function (b) { b.onclick = function () { b1Next(b.getAttribute('data-b1')); }; }); }
   function unitById(id) { for (var i = 0; i < U.length; i++) if (U[i].id === id) return U[i]; return null; }
   function letterCard(w) {
     var dy = w === 'diary', lines = letterLines(w), n = C.letterRead(lines, S).filter(Boolean).length, tot = lines.length, isNew = n > (S[seenKey(w)] || 0);
@@ -1172,7 +1269,7 @@
       var ex = S.exam || {};
       html += '<section class="card stack"><p>' + esc(t('ex_intro')) + '</p><ul class="small ex-list">' + EX_PARTS.map(function (k) { return '<li><b>' + esc(t('ex_p_' + k)) + '</b> – ' + esc(t('ex_pd_' + k)) + '</li>'; }).join('') + '</ul>' +
         '<p class="small muted">' + esc(t('ex_note')) + '</p>' + (ex.best ? '<p class="small num">' + esc(t('best')) + ': ' + ex.best + ' %' + (ex.passed ? ' · ✓ ' + esc(t('ex_passed_once')) : '') + ' · ' + esc(t('ex_tries')) + ': ' + (ex.n || 0) + '</p>' : '') +
-        '<button class="btn primary" id="ex-go" style="justify-self:start">' + esc(t('ex_go')) + ' →</button></section>';
+        '<button class="btn primary" id="ex-go" style="justify-self:start">' + esc(t('ex_go')) + ' →</button></section>' + b1Box();
     } else if (part === 'listen' || part === 'gram') {
       var list = part === 'listen' ? EX.ls : EX.gr, q = list[EX.i];
       html += prog + '<section class="card stack"><span class="eyebrow">' + esc(t('ex_p_' + part)) + ' · <span class="num">' + (EX.i + 1) + '/' + list.length + '</span></span>' +
@@ -1214,7 +1311,7 @@
         '<p class="small">' + esc(ok ? t('ex_pass_d') : t('ex_tip_' + EX_PARTS.filter(function (k) { return EX.sc[k] != null; }).sort(function (a, b) { return EX.sc[a] - EX.sc[b]; })[0])) + '</p>' +
         '<p class="small muted">' + esc(t('ex_disclaimer')) + '</p><div class="row"><button class="btn primary" id="ex-again">' + esc(t('again')) + '</button><button class="btn" id="ex-home">' + esc(t('home')) + '</button></div></section>';
     }
-    shell(html);
+    shell(html); bindB1();
     document.getElementById('back').onclick = function () { go('practice'); };
     var b;
     if ((b = document.getElementById('ex-go'))) b.onclick = function () { EX.step = 1; EX.i = 0; EX.pick = null; renderExam(); setTimeout(function () { if (EX.ls[0]) speak(EX.ls[0].pl); }, 300); };
@@ -1333,7 +1430,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '3.10', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '3.11', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<textarea maxlength="1000" rows="3" aria-label="' + esc(t('rep')) + '" placeholder="' + esc(t('rep_ph')) + '"></textarea>' +
@@ -1466,7 +1563,7 @@
     var html = '<h1>' + esc(t('nav_me')) + '</h1>' +
       '<section class="card stack"><div class="row" style="justify-content:space-between"><b>' + esc(t('level')) + ' ' + lv.level + '</b><span class="small muted num">' + lv.into + ' / ' + lv.need + ' ' + t('xp') + '</span></div><div class="bar amber"><i style="width:' + (lv.into / lv.need * 100) + '%"></i></div>' +
       '<div class="stats3"><div class="stat"><b class="num">' + masteredCount() + '</b><span class="small muted">' + esc(t('mastered')) + '</span></div><div class="stat"><b class="num">' + C.totalDays(S.active) + '</b><span class="small muted">' + esc(t('total_days')) + '</span></div><div class="stat"><b class="num">' + C.weekStreak(S.active, S.goal, today()) + '</b><span class="small muted">' + esc(t('wk_streak')) + '</span></div></div></section>' +
-      candoBox() + installBox() + syncBox() +
+      candoBox() + b1Box() + installBox() + syncBox() +
       '<section class="card stack"><h2>' + esc(t('settings')) + '</h2>' +
       '<div class="stack"><b>' + esc(t('base_lang')) + '</b><div class="seg" id="s-base">' + segBtn('de', 'Deutsch', S.base === 'de') + segBtn('en', 'English', S.base === 'en') + '</div></div>' +
       '<div class="stack"><b>' + esc(t('goal')) + '</b><div class="seg" id="s-goal">' + [2, 3, 4, 5, 7].map(function (n) { return segBtn(String(n), String(n), S.goal === n); }).join('') + '</div></div>' +
@@ -1487,7 +1584,7 @@
       '<section class="card stack"><h2>' + esc(t('news')) + '</h2><p class="small muted">' + esc(t('news_ver')) + ' ' + esc(APP_VER) + '</p><button class="btn" id="news-open" style="justify-self:start">' + esc(t('news_all')) + ' →</button></section>' +
       '<section class="card stack"><h2>' + esc(t('rv_me')) + '</h2><p class="small">' + esc(t('rv_me_d')) + '</p><button class="btn" id="rv-link" style="justify-self:start">' + esc(t('rv_me_btn')) + '</button></section>' +
       '<section class="card stack"><h2>' + esc(t('about')) + '</h2><p class="small">' + esc(t('about_d')) + '</p><p class="small"><a href="impressum.html">' + esc(t('legal')) + '</a> · <a href="datenschutz.html">' + esc(t('privacy')) + '</a></p><button class="btn ghost" id="tour-again" style="justify-self:start;padding-left:0">' + esc(t('tour_again')) + '</button><p class="small muted">' + esc(t('rep_d')) + '</p>' + reportHtml('rep-me') + '<button class="btn" id="reset" style="justify-self:start;color:var(--bad)">' + esc(resetArmed ? t('reset_q') : t('reset')) + '</button></section>';
-    shell(html);
+    shell(html); bindB1();
     bindSeg('s-base', function (v) { S.base = v; save(); renderMe(); });
     bindSeg('s-goal', function (v) { S.goal = +v; save(); renderMe(); });
     bindSeg('s-len', function (v) { S.len = +v; save(); renderMe(); });
@@ -2011,6 +2108,7 @@
     }
     if (mode === 'scene') return runScene(ui);
     if (mode === 'read') { tab = 'read'; view = null; polUI = false; return renderRead(ui); }
+    if (mode === 'dialog') { tab = 'dialog'; view = null; polUI = false; return renderDialog(ui); }
     if (mode === 'boss') {
       var bc = diff().boss, ss = C.shuffle(u.sentences, R);
       qs = mixedFor(list, list, bc.n - 4).concat(ss.slice(0, 2).map(function (s) { return S.diff === 'easy' ? qBuild(s) : qTranslate(s); })).concat(ss.slice(2, 4).map(function (s) { return qCloze(s, list); }));
@@ -3107,7 +3205,7 @@
      ================================================================ */
   var REVIEW = /[?&]review\b/.test(location.search), RVK = 'polski_szlak_review', RV = null, rvSec = 'new', rvCur = null, rvBad = false;
   var RVX = { title: 'Sprawdzanie treści', intro: 'Dziękujemy za pomoc! Sprawdź, czy polskie zdania są poprawne i naturalne, a tłumaczenia pasują. Formy w nawiasach {…|…} pokazujemy jako wersję męską i żeńską.', name: 'Twoje imię (opcjonalnie)', all: 'Wszystko', units_done: 'Sprawdzone w całości', newer: 'Najpierw: Szlak 2, 3 i pakiety', ok: '✓ Poprawne', bad: '✗ Do poprawy', skip: 'Pomiń', how: 'Jak powinno być? Co jest nie tak?', send: 'Wyślij uwagę', done: 'Gotowe! Wszystko w tej części sprawdzone.', prog: 'sprawdzone', sent: 'Wysłano', pend: 'czeka na wysłanie', flush: 'Wyślij teraz', export: 'Wyniki jako tekst (kopia zapasowa)', copy: 'Kopiuj', fail: 'Brak połączenia – wyniki są zapisane i zostaną wysłane później.', back: 'Do aplikacji', listen: 'Odsłuchaj', undo: 'Cofnij ostatnie',
-    secs: { rd: 'Książka (Szlak 3)', pi: 'Pisanie (wzory)', w: 'Słówka', s: 'Zdania', sc: 'Scenki', l: 'List i pocztówki', m: 'Misje', c: 'Przypadki', a: 'Aspekt', v: 'Czasowniki', t: 'Łamańce językowe', k: 'Krasnale', p: 'Dla Polaków' } };
+    secs: { rd: 'Książka (Szlak 3)', dl: 'Dialogi (Szlak 3)', pi: 'Pisanie (wzory)', w: 'Słówka', s: 'Zdania', sc: 'Scenki', l: 'List i pocztówki', m: 'Misje', c: 'Przypadki', a: 'Aspekt', v: 'Czasowniki', t: 'Łamańce językowe', k: 'Krasnale', p: 'Dla Polaków' } };
   /* 3.7 Prüfstand vom Server (alle Prüfer, nur Schlüssel + Vorname): auf jedem Gerät sichtbar, was schon geprüft ist */
   var RVS = null, rvsTried = false;
   function rvDone(k) { return !!(RV.res[k] || (RVS && RVS[k])); }
@@ -3119,7 +3217,7 @@
   }
   /* Ganze Orte, die vollständig geprüft sind (eigene Ergebnisse + Server), mit Namen der Prüfer */
   function rvUnitsDone(all) {
-    var by = {}; all.forEach(function (x) { var m = /^(?:w|s|sc|r|rq):([a-z]{3})/.exec(x.k); if (!m) return; var u = by[m[1]] = by[m[1]] || { n: 0, d: 0, who: {} }; u.n++;
+    var by = {}; all.forEach(function (x) { var m = /^(?:w|s|sc|r|rq|dl|dq):([a-z]{3})/.exec(x.k); if (!m) return; var u = by[m[1]] = by[m[1]] || { n: 0, d: 0, who: {} }; u.n++;
       if (rvDone(x.k)) { u.d++; var w = RV.res[x.k] ? (RV.name || '').split(' ')[0] : (RVS && RVS[x.k] && RVS[x.k].who); if (w) u.who[w] = 1; } });
     return Object.keys(by).filter(function (id) { return by[id].d === by[id].n; }).map(function (id) { var u = unitById(id); return (u ? u.city : id) + ' ✓' + (Object.keys(by[id].who).length ? ' (' + Object.keys(by[id].who).join(', ') + ')' : ''); });
   }
@@ -3136,6 +3234,10 @@
       if (u.read) {
         u.read.lines.forEach(function (l, i) { add('r:' + u.id + ':' + i, 'rd', l.pl, l.tr[0], l.tr[1], u.city + ' · ' + L(u.read.t)); });
         u.read.q.forEach(function (q, i) { add('rq:' + u.id + ':' + i, 'rd', q.q + '  →  ' + q.o.join(' / '), q.tr[0], q.tr[1], u.city + ' · ✓ ' + q.o[q.a]); });
+      }
+      if (u.listen) {
+        u.listen.lines.forEach(function (l, i) { add('dl:' + u.id + ':' + i, 'dl', l[1], l[2], l[3], u.city + ' · ' + u.listen.who[l[0]][0]); });
+        u.listen.q.forEach(function (q, i) { add('dq:' + u.id + ':' + i, 'dl', q.q + '  →  ' + q.o.join(' / '), q.tr[0], q.tr[1], u.city + ' · ✓ ' + q.o[q.a]); });
       }
       if (u.scene) u.scene.steps.forEach(function (st, si) {
         add('sc:' + u.id + ':' + si + ':n', 'sc', st.npc[0], st.npc[1], st.npc[2], u.city + ' · NPC');

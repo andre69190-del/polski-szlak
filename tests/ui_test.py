@@ -397,6 +397,22 @@ with sync_playwright() as p:
     (ok if st[0] == 100 and st[1] == 5040 else bad)('Verständnisfragen: 100 %%, +40 XP: %s' % st)
     tp.click('#back'); tp.wait_for_selector('.city-head')
     (ok if 'Beta' in tp.inner_text('.city-head') and tp.locator('[data-mode="read"] .badge').inner_text() == '100%' else bad)('Stadt: Beta-Hinweis und Kapitel-Ergebnis')
+    # 3.11 Hördialog: zwei Stimmen nach Rolle, Text zunächst zu, Fragen
+    tp.click('[data-mode="dialog"]'); tp.wait_for_selector('.dl-line', state='attached')
+    (ok if tp.locator('.dl-line').count() == 8 and not tp.evaluate("() => document.getElementById('dl-txt').open") else bad)('Hördialog: 8 Zeilen, Text zunächst eingeklappt')
+    tp.evaluate("() => { window.__pl = []; HTMLMediaElement.prototype.play = function () { window.__pl.push(this.src); setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); }; }")
+    tp.wait_for_timeout(400); tp.click('#dl-all'); tp.wait_for_timeout(600)
+    pl = tp.evaluate("() => window.__pl")
+    (ok if len(pl) == 8 and '/audio/gosia/' in pl[0] and '/audio/darkman/' in pl[1] else bad)('Gespräch mit zwei Stimmen (Agata = Gosia, Marek = Darek): %s' % [x.split('/audio/')[-1][:8] for x in pl[:2]])
+    for qi in range(3):
+        tp.evaluate("(qi) => { const u = window.PSApp.data().units.find(x => x.id === 'jel'); const a = u.listen.q[qi].a; document.querySelector('.rd-q .opt[data-q=\"' + qi + '\"][data-k=\"' + a + '\"]').click(); }", qi)
+    tp.click('#dl-check'); tp.wait_for_selector('.banner')
+    (ok if tp.evaluate("() => window.PSApp.state().dlg.jel") == 100 and tp.evaluate("() => document.getElementById('dl-txt').open") else bad)('Hördialog: 100 %, danach Text offen')
+    tp.evaluate("() => window.PSApp.go('me')"); tp.wait_for_selector('#b1')
+    b1 = tp.inner_text('#b1')
+    (ok if 'Weg zu B1' in b1 and '1 / 12' in b1 and '24 / 36' in b1 else bad)('Ich: „Weg zu B1“ mit Hören 1/12 und 24/36 Orten: %s' % b1.replace(chr(10), ' | ')[:200])
+    tp.click('#b1 [data-b1="write"]'); tp.wait_for_selector('[data-pi]')
+    ok('B1-Übersicht: Zeile führt zur Schreibwerkstatt')
     # Spielstand mitten in Szlak 2: Szlak 3 bleibt zu
     tp.evaluate("() => { const s = window.PSApp.state(); s.unlocked = 15; s.boss = { waw: 80 }; localStorage.setItem('polski_szlak_v1', JSON.stringify(s)); }"); tp.reload(); tp.wait_for_selector('.map')
     (ok if tp.evaluate("() => window.PSApp.state().unlocked") == 15 and tp.locator('#book-open').count() == 0 else bad)('Mitten in Szlak 2: Szlak 3 noch zu, kein Buch')
@@ -420,6 +436,8 @@ with sync_playwright() as p:
     tp.goto(URL + '?review'); tp.wait_for_selector('#rv-sec')
     tp.wait_for_function("() => document.querySelector('#rv-sec') && /Książka/.test(document.querySelector('#rv-sec').innerText)")
     ok('Prüfmodus: Abschnitt „Książka (Szlak 3)“')
+    tp.wait_for_function("() => /Dialogi/.test(document.querySelector('#rv-sec').innerText) && /Pisanie/.test(document.querySelector('#rv-sec').innerText)")
+    ok('Prüfmodus: Abschnitte „Dialogi“ und „Pisanie“')
     tx.close()
 
     # ---------- 3.4 App-Stimmen Gosia / Darek (Tondateien) ----------

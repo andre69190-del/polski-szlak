@@ -35,9 +35,16 @@ for u in D['units']:
             add(st['npc'][0]); [add(o[0]) for o in st['opts']]
     rd = u.get('read')
     if rd: [add(l['pl']) for l in rd['lines']]
+    ls = u.get('listen')
+    if ls: [add(l[1]) for l in ls['lines']]   # 3.11 Hördialoge (beide Stimmen, die App wählt nach Rolle)
 for k in ('letter', 'diary'):
     for l in (D.get(k) or {}).get('lines', []): add(l['pl'])
 for m in (D.get('missions') or {}).values(): add(m['pl'])
+for w in D.get('write', []):   # 3.10 Schreibwerkstatt: Musterlösung satzweise (wie die App vorliest)
+    for g in (1, 2):
+        m = GM.sub(lambda x: x.group(g), w['model'])
+        for part in re.sub(r'([.!?])\s+', r'\1\n', m).split('\n'):
+            add(part)
 for x in D.get('twisters', []): add(x[0])
 for c in D.get('cases', []) + D.get('aspects', []): add(c['s'].replace('___', c['a']))
 out, seen = {}, set()

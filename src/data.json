@@ -7781,6 +7781,113 @@
       "a": 0
      }
     ]
+   },
+   "listen": {
+    "t": [
+     "Ein Anruf vom Hotel",
+     "A call from the hotel"
+    ],
+    "who": [
+     [
+      "Agata",
+      "f"
+     ],
+     [
+      "Marek",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dzień dobry, mówi Agata Nowak z hotelu „Pod Śnieżką”. Czy rozmawiam z panem Markiem Wiśniewskim?",
+      "Guten Tag, hier spricht Agata Nowak vom Hotel „Pod Śnieżką“. Spreche ich mit Herrn Marek Wiśniewski?",
+      "Good day, this is Agata Nowak from the “Pod Śnieżką” hotel. Am I speaking to Mr Marek Wiśniewski?"
+     ],
+     [
+      1,
+      "Tak, dzień dobry. W czym mogę pomóc?",
+      "Ja, guten Tag. Wie kann ich helfen?",
+      "Yes, good day. How can I help?"
+     ],
+     [
+      0,
+      "Dostaliśmy pana CV i list motywacyjny. Chcielibyśmy zaprosić pana na rozmowę kwalifikacyjną.",
+      "Wir haben Ihren Lebenslauf und Ihr Anschreiben bekommen. Wir möchten Sie zu einem Vorstellungsgespräch einladen.",
+      "We received your CV and cover letter. We would like to invite you to an interview."
+     ],
+     [
+      1,
+      "Bardzo się cieszę! Kiedy miałaby się odbyć ta rozmowa?",
+      "Das freut mich sehr! Wann soll das Gespräch stattfinden?",
+      "I’m very pleased! When would the interview be?"
+     ],
+     [
+      0,
+      "Czy pasuje panu czwartek o dziesiątej? Proszę zabrać dowód osobisty i świadectwa pracy.",
+      "Passt Ihnen Donnerstag um zehn? Bitte bringen Sie Ihren Ausweis und Ihre Arbeitszeugnisse mit.",
+      "Does Thursday at ten suit you? Please bring your ID card and your employment references."
+     ],
+     [
+      1,
+      "Czwartek mi nie pasuje, bo jestem wtedy u lekarza. Czy mógłbym przyjść w piątek?",
+      "Donnerstag passt mir nicht, weil ich da beim Arzt bin. Könnte ich am Freitag kommen?",
+      "Thursday doesn’t suit me because I’m at the doctor’s then. Could I come on Friday?"
+     ],
+     [
+      0,
+      "Oczywiście. W piątek o jedenastej, w recepcji na parterze.",
+      "Natürlich. Am Freitag um elf, an der Rezeption im Erdgeschoss.",
+      "Of course. On Friday at eleven, at the reception on the ground floor."
+     ],
+     [
+      1,
+      "Świetnie. Dziękuję bardzo i do zobaczenia w piątek!",
+      "Prima. Vielen Dank und bis Freitag!",
+      "Great. Thank you very much and see you on Friday!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Kto dzwoni do Marka?",
+      "o": [
+       "Pani z hotelu.",
+       "Lekarz.",
+       "Kolega z pracy."
+      ],
+      "a": 0,
+      "tr": [
+       "Wer ruft Marek an?",
+       "Who is calling Marek?"
+      ]
+     },
+     {
+      "q": "Kiedy będzie rozmowa kwalifikacyjna?",
+      "o": [
+       "W czwartek o dziesiątej.",
+       "W piątek o jedenastej.",
+       "W piątek o dziesiątej."
+      ],
+      "a": 1,
+      "tr": [
+       "Wann ist das Vorstellungsgespräch?",
+       "When is the interview?"
+      ]
+     },
+     {
+      "q": "Co Marek ma zabrać?",
+      "o": [
+       "Dowód osobisty i świadectwa pracy.",
+       "Zdjęcie i paszport.",
+       "Nic."
+      ],
+      "a": 0,
+      "tr": [
+       "Was soll Marek mitbringen?",
+       "What should Marek bring?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -8279,6 +8386,113 @@
        "do Gdańska"
       ],
       "a": 0
+     }
+    ]
+   },
+   "listen": {
+    "t": [
+     "Am Bahnhof Kłodzko",
+     "At Kłodzko station"
+    ],
+    "who": [
+     [
+      "Kasjerka",
+      "f"
+     ],
+     [
+      "Podróżny",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Pociąg do Wrocławia Głównego jest opóźniony o około czterdzieści minut. Przepraszamy za utrudnienia.",
+      "Der Zug nach Wrocław Główny hat etwa vierzig Minuten Verspätung. Wir bitten um Entschuldigung.",
+      "The train to Wrocław Główny is delayed by about forty minutes. We apologise for the inconvenience."
+     ],
+     [
+      1,
+      "Przepraszam panią, mam we Wrocławiu przesiadkę na pociąg do Poznania. Zdążę?",
+      "Entschuldigung, ich muss in Wrocław in den Zug nach Poznań umsteigen. Schaffe ich das?",
+      "Excuse me, I have to change to the train to Poznań in Wrocław. Will I make it?"
+     ],
+     [
+      0,
+      "Niestety raczej nie. Ale następny pociąg do Poznania jest o osiemnastej dwadzieścia.",
+      "Leider eher nicht. Aber der nächste Zug nach Poznań fährt um achtzehn Uhr zwanzig.",
+      "Unfortunately probably not. But the next train to Poznań is at six twenty p.m."
+     ],
+     [
+      1,
+      "A czy mój bilet będzie ważny w tym pociągu?",
+      "Und ist meine Fahrkarte in diesem Zug gültig?",
+      "And will my ticket be valid on that train?"
+     ],
+     [
+      0,
+      "Tak, przy opóźnieniu może pan pojechać następnym pociągiem tego samego przewoźnika.",
+      "Ja, bei Verspätung können Sie den nächsten Zug derselben Bahngesellschaft nehmen.",
+      "Yes, with a delay you can take the next train of the same operator."
+     ],
+     [
+      1,
+      "Dobrze. A gdzie mogę zostawić bagaż na godzinę?",
+      "Gut. Und wo kann ich mein Gepäck für eine Stunde lassen?",
+      "Good. And where can I leave my luggage for an hour?"
+     ],
+     [
+      0,
+      "Przechowalnia bagażu jest na peronie pierwszym, obok kawiarni.",
+      "Die Gepäckaufbewahrung ist auf Bahnsteig eins, neben dem Café.",
+      "Left luggage is on platform one, next to the café."
+     ],
+     [
+      1,
+      "Dziękuję za pomoc!",
+      "Danke für die Hilfe!",
+      "Thanks for your help!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "O ile minut pociąg jest opóźniony?",
+      "o": [
+       "O dziesięć minut.",
+       "O około czterdzieści minut.",
+       "O dwie godziny."
+      ],
+      "a": 1,
+      "tr": [
+       "Wie viele Minuten hat der Zug Verspätung?",
+       "How many minutes is the train delayed?"
+      ]
+     },
+     {
+      "q": "O której jest następny pociąg do Poznania?",
+      "o": [
+       "O osiemnastej dwadzieścia.",
+       "O osiemnastej.",
+       "O dwudziestej."
+      ],
+      "a": 0,
+      "tr": [
+       "Um wie viel Uhr fährt der nächste Zug nach Poznań?",
+       "What time is the next train to Poznań?"
+      ]
+     },
+     {
+      "q": "Gdzie jest przechowalnia bagażu?",
+      "o": [
+       "W kasie.",
+       "Przed dworcem.",
+       "Na peronie pierwszym."
+      ],
+      "a": 2,
+      "tr": [
+       "Wo ist die Gepäckaufbewahrung?",
+       "Where is left luggage?"
+      ]
      }
     ]
    }
@@ -8781,6 +8995,113 @@
       "a": 0
      }
     ]
+   },
+   "listen": {
+    "t": [
+     "Streit mit Paweł",
+     "A row with Paweł"
+    ],
+    "who": [
+     [
+      "Ola",
+      "f"
+     ],
+     [
+      "Kuba",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      1,
+      "Cześć, Ola! Coś się stało? Wyglądasz na smutną.",
+      "Hallo Ola! Ist was passiert? Du siehst traurig aus.",
+      "Hi Ola! Has something happened? You look sad."
+     ],
+     [
+      0,
+      "Pokłóciłam się wczoraj z Pawłem. Znowu zapomniał o naszej rocznicy.",
+      "Ich habe mich gestern mit Paweł gestritten. Er hat wieder unseren Jahrestag vergessen.",
+      "I had a row with Paweł yesterday. He forgot our anniversary again."
+     ],
+     [
+      1,
+      "Oj, to przykre. Rozmawialiście już o tym?",
+      "Oh, das ist ärgerlich. Habt ihr schon darüber geredet?",
+      "Oh, that’s a shame. Have you talked about it yet?"
+     ],
+     [
+      0,
+      "Jeszcze nie. Nie odbiera telefonu, a ja nie chcę pisać pierwsza.",
+      "Noch nicht. Er geht nicht ans Telefon, und ich will nicht als Erste schreiben.",
+      "Not yet. He isn’t answering his phone and I don’t want to write first."
+     ],
+     [
+      1,
+      "Wiesz, Paweł ma teraz dużo pracy. Może po prostu zadzwoń i powiedz, co czujesz.",
+      "Weißt du, Paweł hat gerade viel Arbeit. Ruf ihn doch einfach an und sag, was du fühlst.",
+      "You know, Paweł has a lot of work right now. Maybe just call him and say how you feel."
+     ],
+     [
+      0,
+      "Masz rację. Kocham go, ale czasem jest strasznie roztargniony.",
+      "Du hast recht. Ich liebe ihn, aber manchmal ist er schrecklich zerstreut.",
+      "You’re right. I love him, but sometimes he’s terribly absent-minded."
+     ],
+     [
+      1,
+      "To zaproś go dziś na kolację. Na spokojnie wszystko sobie wyjaśnicie.",
+      "Dann lade ihn heute zum Abendessen ein. In Ruhe klärt ihr alles.",
+      "Then invite him to dinner tonight. You’ll sort everything out calmly."
+     ],
+     [
+      0,
+      "Dobry pomysł. Dzięki, Kuba, jesteś prawdziwym przyjacielem!",
+      "Gute Idee. Danke, Kuba, du bist ein echter Freund!",
+      "Good idea. Thanks, Kuba, you’re a real friend!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Dlaczego Ola jest smutna?",
+      "o": [
+       "Straciła pracę.",
+       "Pokłóciła się z Pawłem.",
+       "Jest chora."
+      ],
+      "a": 1,
+      "tr": [
+       "Warum ist Ola traurig?",
+       "Why is Ola sad?"
+      ]
+     },
+     {
+      "q": "O czym zapomniał Paweł?",
+      "o": [
+       "O rocznicy.",
+       "O urodzinach Oli.",
+       "O kolacji."
+      ],
+      "a": 0,
+      "tr": [
+       "Was hat Paweł vergessen?",
+       "What did Paweł forget?"
+      ]
+     },
+     {
+      "q": "Co radzi Kuba?",
+      "o": [
+       "Napisać długi list.",
+       "Rozstać się z Pawłem.",
+       "Zadzwonić i porozmawiać."
+      ],
+      "a": 2,
+      "tr": [
+       "Was rät Kuba?",
+       "What does Kuba advise?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -9279,6 +9600,113 @@
        "do Krakowa"
       ],
       "a": 0
+     }
+    ]
+   },
+   "listen": {
+    "t": [
+     "Vor der Kathedrale",
+     "In front of the cathedral"
+    ],
+    "who": [
+     [
+      "Przewodnik",
+      "m"
+     ],
+     [
+      "Turystka",
+      "f"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Witam państwa w Gnieźnie, pierwszej stolicy Polski. Za mną widzicie katedrę.",
+      "Willkommen in Gniezno, der ersten Hauptstadt Polens. Hinter mir sehen Sie die Kathedrale.",
+      "Welcome to Gniezno, Poland’s first capital. Behind me you can see the cathedral."
+     ],
+     [
+      1,
+      "Dlaczego miasto nazywa się właśnie Gniezno?",
+      "Warum heißt die Stadt eigentlich Gniezno?",
+      "Why is the town called Gniezno?"
+     ],
+     [
+      0,
+      "Według legendy książę Lech zobaczył tu na drzewie gniazdo białego orła.",
+      "Der Legende nach sah Fürst Lech hier auf einem Baum das Nest eines weißen Adlers.",
+      "According to legend, Prince Lech saw a white eagle’s nest in a tree here."
+     ],
+     [
+      0,
+      "Orzeł rozłożył skrzydła na tle czerwonego nieba. Dlatego w godle Polski jest biały orzeł na czerwonym tle.",
+      "Der Adler breitete seine Flügel vor dem roten Himmel aus. Deshalb zeigt das polnische Wappen einen weißen Adler auf rotem Grund.",
+      "The eagle spread its wings against the red sky. That is why Poland’s emblem has a white eagle on a red background."
+     ],
+     [
+      1,
+      "Piękna historia! A co jest najcenniejsze w katedrze?",
+      "Schöne Geschichte! Und was ist das Wertvollste in der Kathedrale?",
+      "A beautiful story! And what is the most precious thing in the cathedral?"
+     ],
+     [
+      0,
+      "Drzwi Gnieźnieńskie z dwunastego wieku. Na osiemnastu scenach pokazują życie świętego Wojciecha.",
+      "Die Gnesener Bronzetür aus dem zwölften Jahrhundert. In achtzehn Szenen zeigt sie das Leben des heiligen Adalbert.",
+      "The Gniezno Doors from the twelfth century. In eighteen scenes they show the life of Saint Adalbert."
+     ],
+     [
+      1,
+      "Czy można je zobaczyć z bliska?",
+      "Kann man sie aus der Nähe sehen?",
+      "Can you see them up close?"
+     ],
+     [
+      0,
+      "Tak, ale tylko z przewodnikiem. Zapraszam, wejdziemy razem.",
+      "Ja, aber nur mit Führung. Kommen Sie, wir gehen zusammen hinein.",
+      "Yes, but only with a guide. Come along, we’ll go in together."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Co zobaczył książę Lech?",
+      "o": [
+       "Czerwony zamek.",
+       "Gniazdo białego orła.",
+       "Wielką rzekę."
+      ],
+      "a": 1,
+      "tr": [
+       "Was sah Fürst Lech?",
+       "What did Prince Lech see?"
+      ]
+     },
+     {
+      "q": "Z którego wieku są Drzwi Gnieźnieńskie?",
+      "o": [
+       "Z dwunastego.",
+       "Z dziesiątego.",
+       "Z osiemnastego."
+      ],
+      "a": 0,
+      "tr": [
+       "Aus welchem Jahrhundert stammt die Tür?",
+       "Which century are the doors from?"
+      ]
+     },
+     {
+      "q": "Co pokazują drzwi?",
+      "o": [
+       "Historię Lecha.",
+       "Mapę Polski.",
+       "Życie świętego Wojciecha."
+      ],
+      "a": 2,
+      "tr": [
+       "Was zeigt die Tür?",
+       "What do the doors show?"
+      ]
      }
     ]
    }
@@ -9781,6 +10209,113 @@
       "a": 0
      }
     ]
+   },
+   "listen": {
+    "t": [
+     "Die Waschmaschine",
+     "The washing machine"
+    ],
+    "who": [
+     [
+      "Karolina",
+      "f"
+     ],
+     [
+      "Pan Zieliński",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dzień dobry, panie Zieliński. Tu Karolina z mieszkania na Gdańskiej.",
+      "Guten Tag, Herr Zieliński. Hier ist Karolina aus der Wohnung in der Gdańska.",
+      "Good day, Mr Zieliński. This is Karolina from the flat on Gdańska Street."
+     ],
+     [
+      1,
+      "Dzień dobry! Coś się stało?",
+      "Guten Tag! Ist etwas passiert?",
+      "Good day! Has something happened?"
+     ],
+     [
+      0,
+      "Od wczoraj nie działa pralka. Woda nie wypływa i w łazience wszystko jest mokre.",
+      "Seit gestern geht die Waschmaschine nicht. Das Wasser läuft nicht ab, und im Bad ist alles nass.",
+      "The washing machine hasn’t worked since yesterday. The water won’t drain and everything in the bathroom is wet."
+     ],
+     [
+      1,
+      "Rozumiem. Jutro rano przyjdzie hydraulik. Czy będzie pani w domu?",
+      "Verstehe. Morgen früh kommt ein Klempner. Sind Sie zu Hause?",
+      "I see. A plumber will come tomorrow morning. Will you be at home?"
+     ],
+     [
+      0,
+      "Do dziewiątej tak, potem idę do pracy. Może zostawię klucz u sąsiadki?",
+      "Bis neun ja, dann gehe ich zur Arbeit. Vielleicht lasse ich den Schlüssel bei der Nachbarin?",
+      "Until nine, yes, then I go to work. Maybe I’ll leave the key with my neighbour?"
+     ],
+     [
+      1,
+      "Dobrze, to dobry pomysł. I jeszcze jedno: rachunek za prąd jest wyższy niż zwykle.",
+      "Gut, das ist eine gute Idee. Und noch etwas: Die Stromrechnung ist höher als sonst.",
+      "Fine, that’s a good idea. And one more thing: the electricity bill is higher than usual."
+     ],
+     [
+      0,
+      "Wiem, zimą więcej grzejemy. Zapłacę go do końca miesiąca.",
+      "Ich weiß, im Winter heizen wir mehr. Ich bezahle sie bis Ende des Monats.",
+      "I know, we heat more in winter. I’ll pay it by the end of the month."
+     ],
+     [
+      1,
+      "W porządku. Dziękuję i miłego dnia!",
+      "In Ordnung. Danke und einen schönen Tag!",
+      "All right. Thank you and have a nice day!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Co nie działa w mieszkaniu?",
+      "o": [
+       "Lodówka.",
+       "Ogrzewanie.",
+       "Pralka."
+      ],
+      "a": 2,
+      "tr": [
+       "Was funktioniert in der Wohnung nicht?",
+       "What isn’t working in the flat?"
+      ]
+     },
+     {
+      "q": "Kiedy przyjdzie hydraulik?",
+      "o": [
+       "Jutro rano.",
+       "Dziś wieczorem.",
+       "W poniedziałek."
+      ],
+      "a": 0,
+      "tr": [
+       "Wann kommt der Klempner?",
+       "When will the plumber come?"
+      ]
+     },
+     {
+      "q": "Gdzie Karolina zostawi klucz?",
+      "o": [
+       "U właściciela.",
+       "U sąsiadki.",
+       "Pod wycieraczką."
+      ],
+      "a": 1,
+      "tr": [
+       "Wo lässt Karolina den Schlüssel?",
+       "Where will Karolina leave the key?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -10279,6 +10814,113 @@
        "pracował w hotelu"
       ],
       "a": 0
+     }
+    ]
+   },
+   "listen": {
+    "t": [
+     "Auf der Wanderdüne",
+     "On the moving dune"
+    ],
+    "who": [
+     [
+      "Strażnik",
+      "m"
+     ],
+     [
+      "Turystka",
+      "f"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Witamy w Słowińskim Parku Narodowym. Proszę nie schodzić ze szlaku.",
+      "Willkommen im Slowinzischen Nationalpark. Bitte verlassen Sie den Weg nicht.",
+      "Welcome to Słowiński National Park. Please don’t leave the trail."
+     ],
+     [
+      1,
+      "Czy to prawda, że te wydmy się ruszają?",
+      "Stimmt es, dass sich diese Dünen bewegen?",
+      "Is it true that these dunes move?"
+     ],
+     [
+      0,
+      "Tak. Najwyższa wydma, Łącka Góra, przesuwa się o kilka metrów rocznie.",
+      "Ja. Die höchste Düne, die Łącka Góra, wandert jedes Jahr ein paar Meter.",
+      "Yes. The highest dune, Łącka Góra, moves a few metres a year."
+     ],
+     [
+      1,
+      "Niesamowite! Tutaj jest chyba goręcej niż na plaży.",
+      "Unglaublich! Hier ist es wohl heißer als am Strand.",
+      "Amazing! It’s probably hotter here than on the beach."
+     ],
+     [
+      0,
+      "Zgadza się. Piasek nagrzewa się szybciej niż woda, dlatego zawsze trzeba mieć coś do picia.",
+      "Stimmt. Sand erwärmt sich schneller als Wasser, deshalb sollte man immer etwas zu trinken dabeihaben.",
+      "That’s right. Sand heats up faster than water, so you should always have something to drink."
+     ],
+     [
+      1,
+      "A czy można tu zobaczyć jakieś zwierzęta?",
+      "Und kann man hier Tiere sehen?",
+      "And can you see any animals here?"
+     ],
+     [
+      0,
+      "Rano często widać ptaki, a czasem nawet lisy. Ale najlepiej zachowywać się cicho.",
+      "Morgens sieht man oft Vögel und manchmal sogar Füchse. Aber am besten ist man leise.",
+      "In the morning you often see birds and sometimes even foxes. But it’s best to keep quiet."
+     ],
+     [
+      1,
+      "Dziękuję! To idziemy na szczyt.",
+      "Danke! Dann gehen wir auf den Gipfel.",
+      "Thank you! Then we’ll go up to the top."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Gdzie są rozmówcy?",
+      "o": [
+       "W Zakopanem.",
+       "W Słowińskim Parku Narodowym.",
+       "W Gdańsku."
+      ],
+      "a": 1,
+      "tr": [
+       "Wo sind die Gesprächspartner?",
+       "Where are the speakers?"
+      ]
+     },
+     {
+      "q": "Dlaczego trzeba mieć coś do picia?",
+      "o": [
+       "Bo na wydmach jest gorąco.",
+       "Bo nie ma tam sklepu.",
+       "Bo woda jest tania."
+      ],
+      "a": 0,
+      "tr": [
+       "Warum sollte man etwas zu trinken haben?",
+       "Why should you have something to drink?"
+      ]
+     },
+     {
+      "q": "Jakie zwierzęta można tam zobaczyć?",
+      "o": [
+       "Niedźwiedzie.",
+       "Foki.",
+       "Ptaki i czasem lisy."
+      ],
+      "a": 2,
+      "tr": [
+       "Welche Tiere kann man dort sehen?",
+       "What animals can you see there?"
+      ]
      }
     ]
    }
@@ -10781,6 +11423,107 @@
       "a": 0
      }
     ]
+   },
+   "listen": {
+    "t": [
+     "Wetter im Radio",
+     "Weather on the radio"
+    ],
+    "who": [
+     [
+      "Prezenterka",
+      "f"
+     ],
+     [
+      "Synoptyk",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "A teraz prognoza pogody. Panie Tomaszu, jaka będzie jutro pogoda nad morzem?",
+      "Und jetzt der Wetterbericht. Herr Tomasz, wie wird das Wetter morgen an der Küste?",
+      "And now the weather forecast. Mr Tomasz, what will the weather be like at the seaside tomorrow?"
+     ],
+     [
+      1,
+      "Niestety pochmurno i deszczowo. Temperatura w dzień nie przekroczy czternastu stopni.",
+      "Leider bewölkt und regnerisch. Die Temperatur steigt tagsüber nicht über vierzehn Grad.",
+      "Unfortunately cloudy and rainy. Daytime temperatures will not exceed fourteen degrees."
+     ],
+     [
+      0,
+      "Słyszałam, że ma też mocno wiać.",
+      "Ich habe gehört, dass es auch stark wehen soll.",
+      "I heard it’s going to be very windy too."
+     ],
+     [
+      1,
+      "Tak. Na Helu i na całym wybrzeżu obowiązuje ostrzeżenie przed silnym wiatrem. Na morzu możliwy jest sztorm.",
+      "Ja. Auf Hel und an der ganzen Küste gilt eine Warnung vor starkem Wind. Auf dem Meer ist Sturm möglich.",
+      "Yes. There is a strong wind warning on Hel and along the whole coast. A storm is possible at sea."
+     ],
+     [
+      0,
+      "Co radzi pan żeglarzom i turystom?",
+      "Was raten Sie Seglern und Touristen?",
+      "What do you advise sailors and tourists?"
+     ],
+     [
+      1,
+      "Lepiej nie wypływać w morze i nie spacerować po molo. W niedzielę będzie już spokojniej i cieplej.",
+      "Besser nicht aufs Meer hinausfahren und nicht auf der Seebrücke spazieren gehen. Am Sonntag wird es schon ruhiger und wärmer.",
+      "Better not to go out to sea or walk on the pier. On Sunday it will be calmer and warmer."
+     ],
+     [
+      0,
+      "Dziękuję. To była prognoza pogody, a teraz muzyka.",
+      "Danke. Das war der Wetterbericht, und jetzt Musik.",
+      "Thank you. That was the weather forecast, and now some music."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Jaka będzie jutro temperatura?",
+      "o": [
+       "Do czternastu stopni.",
+       "Dwadzieścia cztery stopnie.",
+       "Minus cztery stopnie."
+      ],
+      "a": 0,
+      "tr": [
+       "Wie wird morgen die Temperatur?",
+       "What will the temperature be tomorrow?"
+      ]
+     },
+     {
+      "q": "Przed czym jest ostrzeżenie?",
+      "o": [
+       "Przed upałem.",
+       "Przed silnym wiatrem.",
+       "Przed śniegiem."
+      ],
+      "a": 1,
+      "tr": [
+       "Wovor wird gewarnt?",
+       "What is the warning about?"
+      ]
+     },
+     {
+      "q": "Kiedy pogoda będzie lepsza?",
+      "o": [
+       "Jutro.",
+       "Za tydzień.",
+       "W niedzielę."
+      ],
+      "a": 2,
+      "tr": [
+       "Wann wird das Wetter besser?",
+       "When will the weather be better?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -11279,6 +12022,113 @@
        "do Haliny"
       ],
       "a": 0
+     }
+    ]
+   },
+   "listen": {
+    "t": [
+     "Termin beim Kardiologen",
+     "An appointment with the cardiologist"
+    ],
+    "who": [
+     [
+      "Rejestratorka",
+      "f"
+     ],
+     [
+      "Pacjent",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Przychodnia „Zdrowie”, dzień dobry. W czym mogę pomóc?",
+      "Praxis „Zdrowie“, guten Tag. Wie kann ich helfen?",
+      "“Zdrowie” clinic, good day. How can I help?"
+     ],
+     [
+      1,
+      "Dzień dobry, chciałbym umówić się do kardiologa na NFZ.",
+      "Guten Tag, ich möchte einen Termin beim Kardiologen über die Krankenkasse.",
+      "Good day, I’d like to make an appointment with a cardiologist on the NFZ."
+     ],
+     [
+      0,
+      "Czy ma pan skierowanie od lekarza rodzinnego?",
+      "Haben Sie eine Überweisung vom Hausarzt?",
+      "Do you have a referral from your GP?"
+     ],
+     [
+      1,
+      "Tak, dostałem je w zeszłym tygodniu.",
+      "Ja, die habe ich letzte Woche bekommen.",
+      "Yes, I got it last week."
+     ],
+     [
+      0,
+      "Najbliższy wolny termin na NFZ jest dopiero za trzy miesiące. Prywatnie może pan przyjść już w środę.",
+      "Der nächste freie Kassentermin ist erst in drei Monaten. Privat können Sie schon am Mittwoch kommen.",
+      "The next free NFZ appointment is only in three months. Privately you can come as early as Wednesday."
+     ],
+     [
+      1,
+      "Ile kosztuje wizyta prywatna?",
+      "Was kostet ein Privattermin?",
+      "How much does a private visit cost?"
+     ],
+     [
+      0,
+      "Dwieście pięćdziesiąt złotych. Proszę wziąć ze sobą wyniki badań.",
+      "Zweihundertfünfzig Złoty. Bitte bringen Sie Ihre Untersuchungsergebnisse mit.",
+      "Two hundred and fifty złoty. Please bring your test results."
+     ],
+     [
+      1,
+      "Dobrze, zapiszę się prywatnie na środę. Dziękuję!",
+      "Gut, ich melde mich privat für Mittwoch an. Danke!",
+      "All right, I’ll book a private appointment for Wednesday. Thank you!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Do jakiego lekarza chce iść pacjent?",
+      "o": [
+       "Do dermatologa.",
+       "Do kardiologa.",
+       "Do okulisty."
+      ],
+      "a": 1,
+      "tr": [
+       "Zu welchem Arzt will der Patient?",
+       "Which doctor does the patient want to see?"
+      ]
+     },
+     {
+      "q": "Kiedy jest wolny termin na NFZ?",
+      "o": [
+       "Za trzy miesiące.",
+       "W środę.",
+       "Jutro."
+      ],
+      "a": 0,
+      "tr": [
+       "Wann gibt es einen freien Kassentermin?",
+       "When is there a free NFZ appointment?"
+      ]
+     },
+     {
+      "q": "Co wybiera pacjent?",
+      "o": [
+       "Termin na NFZ.",
+       "Nic nie wybiera.",
+       "Prywatną wizytę w środę."
+      ],
+      "a": 2,
+      "tr": [
+       "Wofür entscheidet sich der Patient?",
+       "What does the patient choose?"
+      ]
      }
     ]
    }
@@ -11781,6 +12631,119 @@
       "a": 0
      }
     ]
+   },
+   "listen": {
+    "t": [
+     "Im Bürgeramt",
+     "At the registry office"
+    ],
+    "who": [
+     [
+      "Urzędniczka",
+      "f"
+     ],
+     [
+      "Klient",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dzień dobry, proszę usiąść. W jakiej sprawie pan przychodzi?",
+      "Guten Tag, setzen Sie sich bitte. In welcher Angelegenheit kommen Sie?",
+      "Good day, please take a seat. What brings you here?"
+     ],
+     [
+      1,
+      "Dzień dobry. Chciałbym się zameldować i dostać numer PESEL.",
+      "Guten Tag. Ich möchte mich anmelden und eine PESEL-Nummer bekommen.",
+      "Good day. I’d like to register my address and get a PESEL number."
+     ],
+     [
+      0,
+      "Dobrze. Potrzebuję paszportu i umowy najmu mieszkania.",
+      "Gut. Ich brauche Ihren Pass und den Mietvertrag.",
+      "All right. I need your passport and your tenancy agreement."
+     ],
+     [
+      1,
+      "Proszę bardzo, oto paszport i umowa.",
+      "Bitte sehr, hier sind Pass und Vertrag.",
+      "Here you are, the passport and the agreement."
+     ],
+     [
+      0,
+      "Dziękuję. Proszę jeszcze wypełnić ten wniosek i podpisać tutaj, na dole.",
+      "Danke. Bitte füllen Sie noch diesen Antrag aus und unterschreiben Sie hier unten.",
+      "Thank you. Please also fill in this form and sign here at the bottom."
+     ],
+     [
+      1,
+      "Czy mogę wypełnić go po angielsku?",
+      "Darf ich ihn auf Englisch ausfüllen?",
+      "May I fill it in in English?"
+     ],
+     [
+      0,
+      "Niestety nie, wniosek musi być po polsku. Ale chętnie panu pomogę.",
+      "Leider nein, der Antrag muss auf Polnisch sein. Aber ich helfe Ihnen gern.",
+      "Unfortunately not, the form has to be in Polish. But I’m happy to help you."
+     ],
+     [
+      1,
+      "Bardzo dziękuję. Kiedy dostanę numer PESEL?",
+      "Vielen Dank. Wann bekomme ich die PESEL-Nummer?",
+      "Thank you very much. When will I get the PESEL number?"
+     ],
+     [
+      0,
+      "Zwykle od razu, najpóźniej w ciągu kilku dni.",
+      "Meistens sofort, spätestens innerhalb weniger Tage.",
+      "Usually straight away, within a few days at the latest."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Po co klient przyszedł do urzędu?",
+      "o": [
+       "Żeby zapłacić rachunek.",
+       "Żeby się zameldować i dostać PESEL.",
+       "Żeby kupić bilet."
+      ],
+      "a": 1,
+      "tr": [
+       "Warum ist der Kunde im Amt?",
+       "Why has the client come to the office?"
+      ]
+     },
+     {
+      "q": "Jakie dokumenty są potrzebne?",
+      "o": [
+       "Paszport i umowa najmu.",
+       "Prawo jazdy.",
+       "CV i zdjęcie."
+      ],
+      "a": 0,
+      "tr": [
+       "Welche Dokumente braucht man?",
+       "Which documents are needed?"
+      ]
+     },
+     {
+      "q": "W jakim języku trzeba wypełnić wniosek?",
+      "o": [
+       "Po angielsku.",
+       "Po niemiecku.",
+       "Po polsku."
+      ],
+      "a": 2,
+      "tr": [
+       "In welcher Sprache muss man den Antrag ausfüllen?",
+       "In which language must the form be filled in?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -12279,6 +13242,107 @@
        "w szpitalu"
       ],
       "a": 0
+     }
+    ]
+   },
+   "listen": {
+    "t": [
+     "In der Galerie",
+     "In the gallery"
+    ],
+    "who": [
+     [
+      "Zosia",
+      "f"
+     ],
+     [
+      "Piotr",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Popatrz na ten obraz! Co o nim sądzisz?",
+      "Schau dir dieses Bild an! Was hältst du davon?",
+      "Look at this painting! What do you think of it?"
+     ],
+     [
+      1,
+      "Szczerze mówiąc, nie bardzo mi się podoba. Jest zbyt ciemny.",
+      "Ehrlich gesagt gefällt es mir nicht besonders. Es ist zu dunkel.",
+      "To be honest, I don’t really like it. It’s too dark."
+     ],
+     [
+      0,
+      "A mnie się wydaje, że jest bardzo nastrojowy. Te kolory przypominają mi Wisłę jesienią.",
+      "Ich finde, es hat viel Stimmung. Diese Farben erinnern mich an die Weichsel im Herbst.",
+      "I think it’s very atmospheric. These colours remind me of the Vistula in autumn."
+     ],
+     [
+      1,
+      "Może masz rację. Ale wolę obrazy, które są bardziej kolorowe, jak ten obok.",
+      "Vielleicht hast du recht. Aber ich mag lieber farbigere Bilder, wie das daneben.",
+      "Maybe you’re right. But I prefer more colourful paintings, like the one next to it."
+     ],
+     [
+      0,
+      "Ten z czerwonymi dachami? Jest ładny, ale moim zdaniem trochę za prosty.",
+      "Das mit den roten Dächern? Es ist hübsch, aber meiner Meinung nach etwas zu einfach.",
+      "The one with the red roofs? It’s nice, but in my opinion a bit too simple."
+     ],
+     [
+      1,
+      "Widzisz, o gustach się nie dyskutuje!",
+      "Siehst du, über Geschmack lässt sich nicht streiten!",
+      "You see, there’s no accounting for taste!"
+     ],
+     [
+      0,
+      "To prawda. Chodź, kupimy pocztówki z tej wystawy i pójdziemy na kawę.",
+      "Stimmt. Komm, wir kaufen Postkarten von dieser Ausstellung und gehen einen Kaffee trinken.",
+      "True. Come on, let’s buy postcards from this exhibition and go for a coffee."
+     ]
+    ],
+    "q": [
+     {
+      "q": "Dlaczego Piotrowi nie podoba się pierwszy obraz?",
+      "o": [
+       "Jest za mały.",
+       "Jest zbyt ciemny.",
+       "Jest za drogi."
+      ],
+      "a": 1,
+      "tr": [
+       "Warum gefällt Piotr das erste Bild nicht?",
+       "Why doesn’t Piotr like the first painting?"
+      ]
+     },
+     {
+      "q": "Co przypomina Zosi pierwszy obraz?",
+      "o": [
+       "Wisłę jesienią.",
+       "Morze latem.",
+       "Góry zimą."
+      ],
+      "a": 0,
+      "tr": [
+       "Woran erinnert Zosia das erste Bild?",
+       "What does the first painting remind Zosia of?"
+      ]
+     },
+     {
+      "q": "Co zrobią na końcu?",
+      "o": [
+       "Kupią obraz.",
+       "Pójdą do domu.",
+       "Kupią pocztówki i pójdą na kawę."
+      ],
+      "a": 2,
+      "tr": [
+       "Was machen sie am Ende?",
+       "What will they do at the end?"
+      ]
      }
     ]
    }
@@ -12781,6 +13845,107 @@
       "a": 0
      }
     ]
+   },
+   "listen": {
+    "t": [
+     "Opas Traum",
+     "Grandpa’s dream"
+    ],
+    "who": [
+     [
+      "Julka",
+      "f"
+     ],
+     [
+      "Dziadek",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Dziadku, o czym marzyłeś, kiedy byłeś młody?",
+      "Opa, wovon hast du geträumt, als du jung warst?",
+      "Grandpa, what did you dream of when you were young?"
+     ],
+     [
+      1,
+      "Chciałem zostać pilotem. Gdybym miał wtedy pieniądze, poszedłbym do szkoły lotniczej.",
+      "Ich wollte Pilot werden. Wenn ich damals Geld gehabt hätte, wäre ich auf die Flugschule gegangen.",
+      "I wanted to be a pilot. If I’d had the money back then, I would have gone to flying school."
+     ],
+     [
+      0,
+      "A dlaczego nie poszedłeś?",
+      "Und warum bist du nicht gegangen?",
+      "And why didn’t you go?"
+     ],
+     [
+      1,
+      "Musiałem pracować w gospodarstwie rodziców. Ale nie żałuję, bo poznałem twoją babcię.",
+      "Ich musste auf dem Hof meiner Eltern arbeiten. Aber ich bereue es nicht, denn ich habe deine Oma kennengelernt.",
+      "I had to work on my parents’ farm. But I don’t regret it, because I met your grandma."
+     ],
+     [
+      0,
+      "A ja chciałabym podróżować po świecie. Gdybym mogła, pojechałabym najpierw do Japonii.",
+      "Und ich würde gern die Welt bereisen. Wenn ich könnte, würde ich zuerst nach Japan fahren.",
+      "And I’d like to travel the world. If I could, I’d go to Japan first."
+     ],
+     [
+      1,
+      "To dlaczego nie zaczniesz oszczędzać? Marzenia trzeba realizować.",
+      "Warum fängst du dann nicht an zu sparen? Träume muss man verwirklichen.",
+      "Then why don’t you start saving? Dreams are there to be fulfilled."
+     ],
+     [
+      0,
+      "Masz rację, dziadku. Od jutra odkładam część kieszonkowego!",
+      "Du hast recht, Opa. Ab morgen lege ich einen Teil meines Taschengelds zurück!",
+      "You’re right, Grandpa. From tomorrow I’ll put some of my pocket money aside!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Kim chciał zostać dziadek?",
+      "o": [
+       "Lekarzem.",
+       "Nauczycielem.",
+       "Pilotem."
+      ],
+      "a": 2,
+      "tr": [
+       "Was wollte der Opa werden?",
+       "What did Grandpa want to be?"
+      ]
+     },
+     {
+      "q": "Dlaczego nie poszedł do szkoły lotniczej?",
+      "o": [
+       "Musiał pracować w gospodarstwie.",
+       "Był chory.",
+       "Nie lubił się uczyć."
+      ],
+      "a": 0,
+      "tr": [
+       "Warum ging er nicht auf die Flugschule?",
+       "Why didn’t he go to flying school?"
+      ]
+     },
+     {
+      "q": "Dokąd chciałaby najpierw pojechać Julka?",
+      "o": [
+       "Do Ameryki.",
+       "Do Japonii.",
+       "Do Włoch."
+      ],
+      "a": 1,
+      "tr": [
+       "Wohin möchte Julka zuerst fahren?",
+       "Where would Julka like to go first?"
+      ]
+     }
+    ]
    }
   },
   {
@@ -13279,6 +14444,113 @@
        "konduktorką"
       ],
       "a": 0
+     }
+    ]
+   },
+   "listen": {
+    "t": [
+     "In der Salzkapelle",
+     "In the salt chapel"
+    ],
+    "who": [
+     [
+      "Przewodniczka",
+      "f"
+     ],
+     [
+      "Turysta",
+      "m"
+     ]
+    ],
+    "lines": [
+     [
+      0,
+      "Jesteśmy ponad sto metrów pod ziemią. Witam w Kaplicy Świętej Kingi!",
+      "Wir sind über hundert Meter unter der Erde. Willkommen in der Kapelle der heiligen Kinga!",
+      "We are more than a hundred metres underground. Welcome to the Chapel of Saint Kinga!"
+     ],
+     [
+      1,
+      "Czy to wszystko jest naprawdę z soli? Nawet żyrandole?",
+      "Ist das wirklich alles aus Salz? Sogar die Kronleuchter?",
+      "Is all of this really made of salt? Even the chandeliers?"
+     ],
+     [
+      0,
+      "Tak, wszystko wyrzeźbili górnicy. Pracowali tu po godzinach przez ponad sześćdziesiąt lat.",
+      "Ja, alles haben Bergleute geschnitzt. Sie haben hier über sechzig Jahre lang nach Feierabend gearbeitet.",
+      "Yes, miners carved everything. They worked here after their shifts for over sixty years."
+     ],
+     [
+      1,
+      "Niesamowite! Czy mogę polizać ścianę?",
+      "Unglaublich! Darf ich an der Wand lecken?",
+      "Incredible! Can I lick the wall?"
+     ],
+     [
+      0,
+      "Lepiej nie, ze względów higienicznych. Ale w sklepie na dole kupi pan sól z kopalni.",
+      "Lieber nicht, aus hygienischen Gründen. Aber im Laden unten können Sie Salz aus dem Bergwerk kaufen.",
+      "Better not, for hygiene reasons. But you can buy salt from the mine in the shop downstairs."
+     ],
+     [
+      1,
+      "A jak długo trwa cała trasa?",
+      "Und wie lange dauert die ganze Tour?",
+      "And how long does the whole route take?"
+     ],
+     [
+      0,
+      "Około trzech godzin. Na końcu wyjedziemy na górę windą górniczą.",
+      "Etwa drei Stunden. Am Ende fahren wir mit dem Förderkorb nach oben.",
+      "About three hours. At the end we’ll go up in the miners’ lift."
+     ],
+     [
+      1,
+      "Świetnie, to idziemy dalej!",
+      "Super, dann gehen wir weiter!",
+      "Great, let’s carry on!"
+     ]
+    ],
+    "q": [
+     {
+      "q": "Jak głęboko są turyści?",
+      "o": [
+       "Dziesięć metrów pod ziemią.",
+       "Ponad sto metrów pod ziemią.",
+       "Tysiąc metrów pod ziemią."
+      ],
+      "a": 1,
+      "tr": [
+       "Wie tief sind die Touristen?",
+       "How deep are the tourists?"
+      ]
+     },
+     {
+      "q": "Kto wyrzeźbił kaplicę?",
+      "o": [
+       "Górnicy.",
+       "Artyści z Krakowa.",
+       "Turyści."
+      ],
+      "a": 0,
+      "tr": [
+       "Wer hat die Kapelle geschnitzt?",
+       "Who carved the chapel?"
+      ]
+     },
+     {
+      "q": "Jak turyści wrócą na górę?",
+      "o": [
+       "Schodami.",
+       "Pociągiem.",
+       "Windą górniczą."
+      ],
+      "a": 2,
+      "tr": [
+       "Wie kommen die Touristen wieder nach oben?",
+       "How will the tourists get back up?"
+      ]
      }
     ]
    }
@@ -31541,6 +32813,20 @@
   }
  ],
  "news": [
+  {
+   "v": "3.11",
+   "date": "2026-11-14",
+   "de": [
+    "Neu in Szlak 3: In jedem Ort gibt es ein Gespräch zum Anhören – zwei Stimmen, eine Alltagssituation (Vorstellungsgespräch, Bahnhof, Arzt, Amt …) und drei Fragen. Erst ohne Text hören, dann vergleichen.",
+    "„Weg zu B1“ (unter Ich und bei der Probeprüfung): Wörter, Orte, Hören, Lesen, Schreiben, Sprechen und Prüfung auf einen Blick – ein Tipp auf eine Zeile führt direkt zur passenden Übung.",
+    "Die Musterlösungen der Schreibwerkstatt werden jetzt mit den App-Stimmen vorgelesen."
+   ],
+   "en": [
+    "New in Szlak 3: every town has a conversation to listen to – two voices, an everyday situation (job interview, station, doctor, registry office …) and three questions. Listen without the text first, then compare.",
+    "“Road to B1” (under Me and in the practice exam): words, places, listening, reading, writing, speaking and the exam at a glance – tap a row to go straight to the right exercise.",
+    "The writing workshop’s model answers are now read aloud with the app voices."
+   ]
+  },
   {
    "v": "3.10",
    "date": "2026-11-14",

@@ -1,5 +1,12 @@
 # Polski Szlak – Änderungsprotokoll
 
+## 3.11 · 14.11.2026 · Hördialoge und „Weg zu B1“
+
+- **Hördialoge** (`renderDialog`, Kachel „🎧 Gespräch hören“ in den 12 Orten von Szlak 3, auch unter „Mehr für heute“): je Ort ein Gespräch mit zwei Rollen (7–9 Zeilen) und drei Fragen. Inhalte in `content/sluchanie/dialogs.py` → `units[].listen` (nachgeladen mit Szlak 2/3). Weibliche Rollen mit Gosia, männliche mit Darek (Tondateien, unabhängig von der gewählten App-Stimme); ohne Dateien Gerätestimme. Text zunächst eingeklappt, Zeilen einzeln anhörbar, Ergebnis in `S.dlg` (mergeSave: Maximum). Prüfmodus: Abschnitt „Dialogi (Szlak 3)“, zählt für „Ort vollständig geprüft“.
+- **Weg zu B1** (`b1Box`, unter Ich und auf der Startseite der Probeprüfung): Wörter sicher, Orte, Hören, Lesen, Schreiben, Sprechen (Szenen), Probeprüfung; Gesamtwert; Tipp zur schwächsten Fertigkeit; Zeilen führen zur passenden Übung. Nur aus vorhandenen Daten berechnet.
+- **Tondateien:** 175 neue Texte (Dialoge, Musterlösungen satzweise) mit Gosia und Darek erzeugt (`tools/audio_corpus.py` erweitert) – insgesamt 2578 je Stimme.
+- Service Worker Cache v3-11.
+
 ## 3.10 · 14.11.2026 · Schreibwerkstatt mit KI-Korrektur
 
 - **Schreibwerkstatt** (Üben → „📝 Schreibwerkstatt“, `renderWrite`): 10 Aufgaben (5× A2, 5× B1) mit je drei Inhaltspunkten, Mindestlänge, Musterlösung (DE/EN-Übersetzung, vorlesen). Ablauf: schreiben → eigene Prüfung (Anrede, Bitte/Frage, Gruß, Zeitformen/Verknüpfungen, Länge) + Inhaltspunkte abhaken → Musterlösung. Ergebnis in `S.write[id]` (bestes, Versuche, letzter Text); `mergeSave` übernimmt das bessere Ergebnis (Test in core.test.js).
