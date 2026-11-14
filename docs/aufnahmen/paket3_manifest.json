@@ -1,0 +1,1812 @@
+[
+ {
+  "id": "sop",
+  "city": "Sopot",
+  "rows": [
+   {
+    "n": 1,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Cześć! Kiedy przyjechałeś?",
+    "key": "7b0279bf"
+   },
+   {
+    "n": 2,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Cześć! Kiedy przyjechałaś?",
+    "key": "482dc79b"
+   },
+   {
+    "n": 3,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Przyjechałem wczoraj wieczorem.",
+    "key": "b215d338"
+   },
+   {
+    "n": 4,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Przyjechałam wczoraj wieczorem.",
+    "key": "eaf259bc"
+   },
+   {
+    "n": 5,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "I jak było w Gdańsku?",
+    "key": "044881ef"
+   },
+   {
+    "n": 6,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Było super! Widziałem Stare Miasto.",
+    "key": "96b44afb"
+   },
+   {
+    "n": 7,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Było super! Widziałam Stare Miasto.",
+    "key": "de869947"
+   },
+   {
+    "n": 8,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Idziemy na koniec molo? Stamtąd widać zachód słońca.",
+    "key": "df5e2987"
+   },
+   {
+    "n": 9,
+    "who": "Antwort",
+    "form": "",
+    "text": "Chętnie! Tylko kupię lody.",
+    "key": "f33069a1"
+   },
+   {
+    "n": 10,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Uwaga, mewa! Ukradła ci lody!",
+    "key": "e2fc620c"
+   },
+   {
+    "n": 11,
+    "who": "Antwort",
+    "form": "",
+    "text": "Nie! Moje lody!",
+    "key": "3543090e"
+   }
+  ]
+ },
+ {
+  "id": "mal",
+  "city": "Malbork",
+  "rows": [
+   {
+    "n": 12,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dzień dobry. Jaki bilet?",
+    "key": "cf344293"
+   },
+   {
+    "n": 13,
+    "who": "Antwort",
+    "form": "",
+    "text": "Jeden normalny i jeden ulgowy, proszę.",
+    "key": "69f8a5b0"
+   },
+   {
+    "n": 14,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Razem osiemdziesiąt złotych. Z przewodnikiem?",
+    "key": "9bf232b6"
+   },
+   {
+    "n": 15,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak, z przewodnikiem. O której jest wycieczka?",
+    "key": "48c67b5a"
+   },
+   {
+    "n": 16,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Proszę za mną. Tutaj nie wolno robić zdjęć.",
+    "key": "19f9b13f"
+   },
+   {
+    "n": 17,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Przepraszam, nie wiedziałem.",
+    "key": "bc7895bd"
+   },
+   {
+    "n": 18,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Przepraszam, nie wiedziałam.",
+    "key": "10c545e9"
+   },
+   {
+    "n": 19,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "I jak się podobało?",
+    "key": "666485da"
+   },
+   {
+    "n": 20,
+    "who": "Antwort",
+    "form": "",
+    "text": "Bardzo! Najpierw zamek, potem muzeum – wszystko było ciekawe.",
+    "key": "a117b7a0"
+   }
+  ]
+ },
+ {
+  "id": "giz",
+  "city": "Giżycko",
+  "rows": [
+   {
+    "n": 21,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dzień dobry. W czym mogę pomóc?",
+    "key": "efd5c9fa"
+   },
+   {
+    "n": 22,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Dzień dobry, chciałbym zapisać się do lekarza.",
+    "key": "ba6f3072"
+   },
+   {
+    "n": 23,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Dzień dobry, chciałabym zapisać się do lekarza.",
+    "key": "3865aa7d"
+   },
+   {
+    "n": 24,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Co panu dolega?",
+    "key": "3f6d0138"
+   },
+   {
+    "n": 25,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Co pani dolega?",
+    "key": "af8c421c"
+   },
+   {
+    "n": 26,
+    "who": "Antwort",
+    "form": "",
+    "text": "Od wczoraj mam gorączkę i boli mnie gardło.",
+    "key": "0c9076c2"
+   },
+   {
+    "n": 27,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Proszę otworzyć usta i powiedzieć: a.",
+    "key": "34c8d6cd"
+   },
+   {
+    "n": 28,
+    "who": "Antwort",
+    "form": "",
+    "text": "Aaa …",
+    "key": "3445d362"
+   },
+   {
+    "n": 29,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "To przeziębienie. Wypiszę receptę. Proszę dużo pić i odpoczywać.",
+    "key": "c90ed713"
+   },
+   {
+    "n": 30,
+    "who": "Antwort",
+    "form": "",
+    "text": "Dziękuję. Gdzie jest najbliższa apteka?",
+    "key": "fbe2bbc4"
+   }
+  ]
+ },
+ {
+  "id": "ols",
+  "city": "Olsztyn",
+  "rows": [
+   {
+    "n": 31,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Dzień dobry! Pan w sprawie mieszkania?",
+    "key": "bbb6404c"
+   },
+   {
+    "n": 32,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Dzień dobry! Pani w sprawie mieszkania?",
+    "key": "16a89d51"
+   },
+   {
+    "n": 33,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak, dzień dobry. Czy mogę je zobaczyć?",
+    "key": "ed9218e0"
+   },
+   {
+    "n": 34,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Proszę. Tu jest salon, a tam kuchnia.",
+    "key": "50fcf9c2"
+   },
+   {
+    "n": 35,
+    "who": "Antwort",
+    "form": "",
+    "text": "Jest bardzo jasno! Czy mieszkanie jest umeblowane?",
+    "key": "d56fa86f"
+   },
+   {
+    "n": 36,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Tak, jest łóżko, szafa i kanapa. Pralka jest w łazience.",
+    "key": "a4f18691"
+   },
+   {
+    "n": 37,
+    "who": "Antwort",
+    "form": "",
+    "text": "Świetnie. Ile wynosi czynsz?",
+    "key": "8a92d4c0"
+   },
+   {
+    "n": 38,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Tysiąc osiemset złotych plus media.",
+    "key": "2c7d2ef0"
+   },
+   {
+    "n": 39,
+    "who": "Antwort",
+    "form": "",
+    "text": "Dobrze, biorę je!",
+    "key": "70dcbb70"
+   }
+  ]
+ },
+ {
+  "id": "plo",
+  "city": "Płock",
+  "rows": [
+   {
+    "n": 40,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Hej! Co robisz w sobotę?",
+    "key": "3cfdc4b4"
+   },
+   {
+    "n": 41,
+    "who": "Antwort",
+    "form": "",
+    "text": "Jeszcze nie wiem. Masz jakiś pomysł?",
+    "key": "b5c806ab"
+   },
+   {
+    "n": 42,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Nad Wisłą jest koncert. Pójdziemy?",
+    "key": "7cf95af6"
+   },
+   {
+    "n": 43,
+    "who": "Antwort",
+    "form": "",
+    "text": "Świetny pomysł! O której?",
+    "key": "aa1d81ec"
+   },
+   {
+    "n": 44,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "O ósmej. Gdzie się spotkamy?",
+    "key": "66cfa7bf"
+   },
+   {
+    "n": 45,
+    "who": "Antwort",
+    "form": "",
+    "text": "Może przed katedrą o wpół do ósmej?",
+    "key": "4a16fcf8"
+   },
+   {
+    "n": 46,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dobra! Tylko się nie spóźnij!",
+    "key": "a7e8e25c"
+   },
+   {
+    "n": 47,
+    "who": "Antwort",
+    "form": "",
+    "text": "Nie spóźnię się. Do soboty!",
+    "key": "9a0c16e8"
+   }
+  ]
+ },
+ {
+  "id": "cze",
+  "city": "Częstochowa",
+  "rows": [
+   {
+    "n": 48,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Numerek czterdzieści dwa! W czym mogę pomóc?",
+    "key": "eb4f17a7"
+   },
+   {
+    "n": 49,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Dzień dobry, chciałbym wysłać paczkę do Niemiec.",
+    "key": "3903a3cf"
+   },
+   {
+    "n": 50,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Dzień dobry, chciałabym wysłać paczkę do Niemiec.",
+    "key": "4d0bf5f8"
+   },
+   {
+    "n": 51,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Zwykła czy priorytetowa?",
+    "key": "bab565dd"
+   },
+   {
+    "n": 52,
+    "who": "Antwort",
+    "form": "",
+    "text": "Priorytetowa, proszę. Ile to kosztuje?",
+    "key": "871f3e54"
+   },
+   {
+    "n": 53,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Pięćdziesiąt sześć złotych. Proszę wypełnić formularz: adres odbiorcy i nadawcy.",
+    "key": "78f55670"
+   },
+   {
+    "n": 54,
+    "who": "Antwort",
+    "form": "",
+    "text": "Dobrze. Gdzie mam podpisać?",
+    "key": "fa18830f"
+   },
+   {
+    "n": 55,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Tutaj, na dole. Płaci pan gotówką czy kartą?",
+    "key": "ed1c5334"
+   },
+   {
+    "n": 56,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Tutaj, na dole. Płaci pani gotówką czy kartą?",
+    "key": "651d9061"
+   },
+   {
+    "n": 57,
+    "who": "Antwort",
+    "form": "",
+    "text": "Kartą, proszę.",
+    "key": "67dceeab"
+   }
+  ]
+ },
+ {
+  "id": "san",
+  "city": "Sandomierz",
+  "rows": [
+   {
+    "n": 58,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "I jak? Podoba ci się Sandomierz?",
+    "key": "9ac3ebaa"
+   },
+   {
+    "n": 59,
+    "who": "Antwort",
+    "form": "",
+    "text": "Bardzo! Moim zdaniem to najpiękniejsze miasteczko w Polsce.",
+    "key": "20ee6b3c"
+   },
+   {
+    "n": 60,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Naprawdę? Wydaje mi się, że Kraków jest ładniejszy.",
+    "key": "2ea6da9e"
+   },
+   {
+    "n": 61,
+    "who": "Antwort",
+    "form": "",
+    "text": "Nie zgadzam się! Tu jest spokojniej i bardziej romantycznie.",
+    "key": "171649c9"
+   },
+   {
+    "n": 62,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "No dobrze, masz rację. Ale czemu jesteś taki smutny?",
+    "key": "4a3fc27a"
+   },
+   {
+    "n": 63,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "No dobrze, masz rację. Ale czemu jesteś taka smutna?",
+    "key": "d894d06a"
+   },
+   {
+    "n": 64,
+    "who": "Antwort",
+    "form": "",
+    "text": "Martwię się, bo Ania nie odpisuje.",
+    "key": "e33fda70"
+   },
+   {
+    "n": 65,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Spokojnie, na pewno wszystko jest w porządku.",
+    "key": "94e64402"
+   },
+   {
+    "n": 66,
+    "who": "Antwort",
+    "form": "",
+    "text": "Mam nadzieję. Dzięki, Kasia!",
+    "key": "b3b3771a"
+   }
+  ]
+ },
+ {
+  "id": "bie",
+  "city": "Ustrzyki Górne",
+  "rows": [
+   {
+    "n": 67,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dzień dobry! Dokąd idziesz?",
+    "key": "dec07914"
+   },
+   {
+    "n": 68,
+    "who": "Antwort",
+    "form": "",
+    "text": "Do schroniska. Jak daleko to jest?",
+    "key": "a324e3cf"
+   },
+   {
+    "n": 69,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Jeszcze dwie godziny czerwonym szlakiem. Ale uwaga, idzie burza.",
+    "key": "3f1812a2"
+   },
+   {
+    "n": 70,
+    "who": "Antwort",
+    "form": "",
+    "text": "Dziękuję! To pójdę szybciej.",
+    "key": "aefa7597"
+   },
+   {
+    "n": 71,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Halo, GOPR. Co się stało?",
+    "key": "46c7fa1e"
+   },
+   {
+    "n": 72,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Skręciłem nogę i nie mogę iść dalej.",
+    "key": "078878f9"
+   },
+   {
+    "n": 73,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Skręciłam nogę i nie mogę iść dalej.",
+    "key": "3b31265d"
+   },
+   {
+    "n": 74,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Gdzie pan jest?",
+    "key": "d35c4366"
+   },
+   {
+    "n": 75,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Gdzie pani jest?",
+    "key": "a7d7e6a3"
+   },
+   {
+    "n": 76,
+    "who": "Antwort",
+    "form": "",
+    "text": "Na czerwonym szlaku, blisko potoku. Jest mgła.",
+    "key": "354e8c3b"
+   }
+  ]
+ },
+ {
+  "id": "prz",
+  "city": "Przemyśl",
+  "rows": [
+   {
+    "n": 77,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Restauracja Pod Ratuszem, słucham.",
+    "key": "937fd41d"
+   },
+   {
+    "n": 78,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Dzień dobry, chciałbym zarezerwować stolik na piątek.",
+    "key": "719bd616"
+   },
+   {
+    "n": 79,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Dzień dobry, chciałabym zarezerwować stolik na piątek.",
+    "key": "5b3e2e6f"
+   },
+   {
+    "n": 80,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Na którą godzinę i dla ilu osób?",
+    "key": "80d07c7b"
+   },
+   {
+    "n": 81,
+    "who": "Antwort",
+    "form": "",
+    "text": "Na siódmą, dla dwóch osób.",
+    "key": "6db86612"
+   },
+   {
+    "n": 82,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Przepraszam, rozłączyło się. Może pan powtórzyć?",
+    "key": "6280a6bc"
+   },
+   {
+    "n": 83,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Przepraszam, rozłączyło się. Może pani powtórzyć?",
+    "key": "5334ec35"
+   },
+   {
+    "n": 84,
+    "who": "Antwort",
+    "form": "",
+    "text": "Oczywiście: piątek, siódma, dwie osoby.",
+    "key": "8f2a7200"
+   },
+   {
+    "n": 85,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dobrze. Na jakie nazwisko?",
+    "key": "5378cc1b"
+   },
+   {
+    "n": 86,
+    "who": "Antwort",
+    "form": "",
+    "text": "Na nazwisko Nowak. Dziękuję, do widzenia!",
+    "key": "3c774b58"
+   }
+  ]
+ },
+ {
+  "id": "tar",
+  "city": "Tarnów",
+  "rows": [
+   {
+    "n": 87,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Dobry wieczór. Ma pan rezerwację?",
+    "key": "d00a71d0"
+   },
+   {
+    "n": 88,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Dobry wieczór. Ma pani rezerwację?",
+    "key": "e78301b1"
+   },
+   {
+    "n": 89,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak, na nazwisko Nowak, na siódmą.",
+    "key": "f9739b86"
+   },
+   {
+    "n": 90,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Proszę, oto karta dań. Co podać?",
+    "key": "41da2458"
+   },
+   {
+    "n": 91,
+    "who": "Antwort",
+    "form": "",
+    "text": "Na przystawkę żurek, a potem pierogi ruskie.",
+    "key": "159d131f"
+   },
+   {
+    "n": 92,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Pierogi z cebulką? Są trochę słone.",
+    "key": "a40ee37a"
+   },
+   {
+    "n": 93,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak, poproszę. Nie szkodzi.",
+    "key": "25c09ec3"
+   },
+   {
+    "n": 94,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Smakowało?",
+    "key": "74edb812"
+   },
+   {
+    "n": 95,
+    "who": "Antwort",
+    "form": "",
+    "text": "Bardzo! Poproszę rachunek. Reszty nie trzeba.",
+    "key": "93d14c24"
+   }
+  ]
+ },
+ {
+  "id": "opo",
+  "city": "Opole",
+  "rows": [
+   {
+    "n": 96,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Witaj! Dzisiaj są moje imieniny!",
+    "key": "6b70011b"
+   },
+   {
+    "n": 97,
+    "who": "Antwort",
+    "form": "",
+    "text": "Wszystkiego najlepszego! To dla pani, mały prezent.",
+    "key": "f6e44932"
+   },
+   {
+    "n": 98,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dziękuję! Jak obchodzicie imieniny w Niemczech?",
+    "key": "38dcc70a"
+   },
+   {
+    "n": 99,
+    "who": "Antwort",
+    "form": "",
+    "text": "U nas imieniny nie są popularne, raczej urodziny.",
+    "key": "41730d57"
+   },
+   {
+    "n": 100,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "A teraz wszyscy śpiewamy!",
+    "key": "e17a0f62"
+   },
+   {
+    "n": 101,
+    "who": "Antwort",
+    "form": "",
+    "text": "Sto lat, sto lat, niech żyje, żyje nam!",
+    "key": "cd37762d"
+   },
+   {
+    "n": 102,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Pięknie! Zostaniesz na tort?",
+    "key": "18ae773c"
+   },
+   {
+    "n": 103,
+    "who": "Antwort",
+    "form": "",
+    "text": "Chętnie! Uwielbiam polskie tradycje.",
+    "key": "3e43bfba"
+   }
+  ]
+ },
+ {
+  "id": "kar",
+  "city": "Karpacz",
+  "rows": [
+   {
+    "n": 104,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Cześć! Też idziesz jutro na Śnieżkę?",
+    "key": "be48acce"
+   },
+   {
+    "n": 105,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak, na wschód słońca. Ktoś tam na mnie czeka.",
+    "key": "3a5b7da9"
+   },
+   {
+    "n": 106,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Super! Co lubisz robić w wolnym czasie?",
+    "key": "064adc36"
+   },
+   {
+    "n": 107,
+    "who": "Antwort",
+    "form": "",
+    "text": "Biegam i jeżdżę na rowerze. A od roku uczę się polskiego!",
+    "key": "6d6e2c31"
+   },
+   {
+    "n": 108,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Mówisz już bardzo dobrze! Jak długo się uczysz?",
+    "key": "fa78bc71"
+   },
+   {
+    "n": 109,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Zacząłem rok temu. Na początku umiałem tylko powiedzieć dzień dobry.",
+    "key": "b5b6e301"
+   },
+   {
+    "n": 110,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Zaczęłam rok temu. Na początku umiałam tylko powiedzieć dzień dobry.",
+    "key": "7b2accc5"
+   },
+   {
+    "n": 111,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "To idź spać! Pobudka o czwartej!",
+    "key": "f62bbba1"
+   },
+   {
+    "n": 112,
+    "who": "Antwort",
+    "form": "",
+    "text": "Dobranoc! Do zobaczenia na szczycie!",
+    "key": "6fcce01b"
+   }
+  ]
+ },
+ {
+  "id": "jel",
+  "city": "Jelenia Góra",
+  "rows": [
+   {
+    "n": 113,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Dzień dobry, proszę usiąść. Dlaczego chce Pan pracować w naszym hotelu?",
+    "key": "e4ad060e"
+   },
+   {
+    "n": 114,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Dzień dobry, proszę usiąść. Dlaczego chce Pani pracować w naszym hotelu?",
+    "key": "95e9e03b"
+   },
+   {
+    "n": 115,
+    "who": "Antwort",
+    "form": "",
+    "text": "Lubię pracować z ludźmi i znam trzy języki.",
+    "key": "644294cf"
+   },
+   {
+    "n": 116,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Jakie ma Pan doświadczenie?",
+    "key": "30e43470"
+   },
+   {
+    "n": 117,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Jakie ma Pani doświadczenie?",
+    "key": "60d7f935"
+   },
+   {
+    "n": 118,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Pracowałem trzy lata w biurze podróży.",
+    "key": "7ec42802"
+   },
+   {
+    "n": 119,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Pracowałam trzy lata w biurze podróży.",
+    "key": "5caef28e"
+   },
+   {
+    "n": 120,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "A jaka jest Pana słaba strona?",
+    "key": "64e2fcae"
+   },
+   {
+    "n": 121,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "A jaka jest Pani słaba strona?",
+    "key": "99689336"
+   },
+   {
+    "n": 122,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Szczerze mówiąc, czasem jestem zbyt niecierpliwy.",
+    "key": "4d138c1b"
+   },
+   {
+    "n": 123,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Szczerze mówiąc, czasem jestem zbyt niecierpliwa.",
+    "key": "ad27aaf3"
+   },
+   {
+    "n": 124,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Dobrze. Od kiedy mógłby Pan zacząć?",
+    "key": "4cc9884a"
+   },
+   {
+    "n": 125,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Dobrze. Od kiedy mogłaby Pani zacząć?",
+    "key": "e7d9ae28"
+   },
+   {
+    "n": 126,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Mógłbym zacząć od przyszłego miesiąca.",
+    "key": "f3afcdb2"
+   },
+   {
+    "n": 127,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Mogłabym zacząć od przyszłego miesiąca.",
+    "key": "92ebc87d"
+   }
+  ]
+ },
+ {
+  "id": "klo",
+  "city": "Kłodzko",
+  "rows": [
+   {
+    "n": 128,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dzień dobry, słucham. W czym mogę pomóc?",
+    "key": "823be1bd"
+   },
+   {
+    "n": 129,
+    "who": "Antwort",
+    "form": "",
+    "text": "Mój bagaż nie dojechał. Co mam zrobić?",
+    "key": "a5a0d241"
+   },
+   {
+    "n": 130,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Proszę wypełnić ten formularz. Jak wygląda walizka?",
+    "key": "3a03079d"
+   },
+   {
+    "n": 131,
+    "who": "Antwort",
+    "form": "",
+    "text": "Jest duża, czerwona i ma czarne kółka.",
+    "key": "c9def254"
+   },
+   {
+    "n": 132,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Pociąg do Wałbrzycha jest odwołany. Jedzie autobus zastępczy.",
+    "key": "04238b78"
+   },
+   {
+    "n": 133,
+    "who": "Antwort",
+    "form": "",
+    "text": "O której odjeżdża autobus i skąd?",
+    "key": "1106c498"
+   },
+   {
+    "n": 134,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Za dwadzieścia minut, sprzed dworca. Przepraszamy za kłopot.",
+    "key": "414fcf63"
+   },
+   {
+    "n": 135,
+    "who": "Antwort",
+    "form": "",
+    "text": "Rozumiem. Czy mogę dostać potwierdzenie na piśmie?",
+    "key": "af7fe6a5"
+   }
+  ]
+ },
+ {
+  "id": "zie",
+  "city": "Zielona Góra",
+  "rows": [
+   {
+    "n": 136,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Cześć… Wiesz, rozstałam się z Markiem.",
+    "key": "4b3cc00f"
+   },
+   {
+    "n": 137,
+    "who": "Antwort",
+    "form": "",
+    "text": "Oj, przykro mi. Co się stało?",
+    "key": "8021813e"
+   },
+   {
+    "n": 138,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Ciągle się kłóciliśmy. On był strasznie zazdrosny.",
+    "key": "bcd07d7e"
+   },
+   {
+    "n": 139,
+    "who": "Antwort",
+    "form": "",
+    "text": "Rozumiem. Bez zaufania związek nie działa.",
+    "key": "37170469"
+   },
+   {
+    "n": 140,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "A ty? Jesteś w związku?",
+    "key": "97569987"
+   },
+   {
+    "n": 141,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak, od trzech lat. Ale też czasem się kłócimy.",
+    "key": "b36ca33e"
+   },
+   {
+    "n": 142,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Chodź, napijemy się wina i zatańczymy!",
+    "key": "f5ab4638"
+   },
+   {
+    "n": 143,
+    "who": "Antwort",
+    "form": "",
+    "text": "Dobry pomysł! Na zdrowie!",
+    "key": "a7e5f61e"
+   }
+  ]
+ },
+ {
+  "id": "gni",
+  "city": "Gniezno",
+  "rows": [
+   {
+    "n": 144,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Czy zna Pan legendę o Lechu, Czechu i Rusie?",
+    "key": "9660b6c1"
+   },
+   {
+    "n": 145,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Czy zna Pani legendę o Lechu, Czechu i Rusie?",
+    "key": "6eabd9e2"
+   },
+   {
+    "n": 146,
+    "who": "Antwort",
+    "form": "",
+    "text": "Nie, nie znam. Proszę opowiedzieć!",
+    "key": "6131f0e9"
+   },
+   {
+    "n": 147,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Lech zobaczył gniazdo i białego orła na tle czerwonego nieba.",
+    "key": "2d4d77b7"
+   },
+   {
+    "n": 148,
+    "who": "Antwort",
+    "form": "",
+    "text": "I dlatego biały orzeł jest w godle Polski?",
+    "key": "680a3c9c"
+   },
+   {
+    "n": 149,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Właśnie! A te brązowe drzwi mają prawie dziewięćset lat.",
+    "key": "111e43e7"
+   },
+   {
+    "n": 150,
+    "who": "Antwort",
+    "form": "",
+    "text": "Niesamowite! Co przedstawiają?",
+    "key": "5e180d83"
+   },
+   {
+    "n": 151,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Życie świętego Wojciecha. Ma Pan jeszcze jakieś pytanie?",
+    "key": "0bd389a0"
+   },
+   {
+    "n": 152,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Życie świętego Wojciecha. Ma Pani jeszcze jakieś pytanie?",
+    "key": "75975403"
+   },
+   {
+    "n": 153,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak, gdzie mogę kupić książkę o historii miasta?",
+    "key": "335803e6"
+   }
+  ]
+ },
+ {
+  "id": "byd",
+  "city": "Bydgoszcz",
+  "rows": [
+   {
+    "n": 154,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Słucham, Wiesław Kowalski.",
+    "key": "bf314a13"
+   },
+   {
+    "n": 155,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Dzień dobry, tu Pana lokator z Gdańskiej 12. Mam problem.",
+    "key": "dea38e0f"
+   },
+   {
+    "n": 156,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Dzień dobry, tu Pana lokatorka z Gdańskiej 12. Mam problem.",
+    "key": "7091076f"
+   },
+   {
+    "n": 157,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dzień dobry. Co się stało?",
+    "key": "afeeff06"
+   },
+   {
+    "n": 158,
+    "who": "Antwort",
+    "form": "",
+    "text": "Od wczoraj nie działa ogrzewanie i jest bardzo zimno.",
+    "key": "d7169944"
+   },
+   {
+    "n": 159,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Oj, to awaria. Hydraulik może przyjść w poniedziałek.",
+    "key": "4c49f007"
+   },
+   {
+    "n": 160,
+    "who": "Antwort",
+    "form": "",
+    "text": "To za późno. Czy mógłby Pan przysłać kogoś jutro?",
+    "key": "59f25b02"
+   },
+   {
+    "n": 161,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dobrze, zadzwonię do znajomego. Przyjdzie jutro o dziewiątej.",
+    "key": "d9880a8b"
+   },
+   {
+    "n": 162,
+    "who": "Antwort",
+    "form": "",
+    "text": "Dziękuję bardzo. Będę w domu.",
+    "key": "7fc6434a"
+   }
+  ]
+ },
+ {
+  "id": "leb",
+  "city": "Łeba",
+  "rows": [
+   {
+    "n": 163,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Przepraszam, tu nie wolno chodzić. Ta część parku jest chroniona.",
+    "key": "ec61ca45"
+   },
+   {
+    "n": 164,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Przepraszam, nie wiedziałem. Którędy mogę iść?",
+    "key": "c83a6299"
+   },
+   {
+    "n": 165,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Przepraszam, nie wiedziałam. Którędy mogę iść?",
+    "key": "6373133d"
+   },
+   {
+    "n": 166,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Szlakiem w prawo. Wydmy co roku przesuwają się o kilka metrów.",
+    "key": "3c0b6248"
+   },
+   {
+    "n": 167,
+    "who": "Antwort",
+    "form": "",
+    "text": "Naprawdę? Niesamowite! Która wydma jest najwyższa?",
+    "key": "f4c09997"
+   },
+   {
+    "n": 168,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Łącka, ma ponad czterdzieści metrów. Tylko proszę nie zostawiać śmieci.",
+    "key": "0015488b"
+   },
+   {
+    "n": 169,
+    "who": "Antwort",
+    "form": "",
+    "text": "Oczywiście. Zawsze zabieram plastik ze sobą.",
+    "key": "3238261b"
+   },
+   {
+    "n": 170,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Super. W sobotę sprzątamy plażę. Może chciałby Pan pomóc?",
+    "key": "36fdff18"
+   },
+   {
+    "n": 171,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Super. W sobotę sprzątamy plażę. Może chciałaby Pani pomóc?",
+    "key": "6ea3507a"
+   },
+   {
+    "n": 172,
+    "who": "Antwort",
+    "form": "",
+    "text": "Chętnie! O której się spotykamy?",
+    "key": "ab351475"
+   }
+  ]
+ },
+ {
+  "id": "hel",
+  "city": "Hel",
+  "rows": [
+   {
+    "n": 173,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Słyszał Pan prognozę? Idzie sztorm!",
+    "key": "f50b9e7a"
+   },
+   {
+    "n": 174,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Słyszała Pani prognozę? Idzie sztorm!",
+    "key": "013e1532"
+   },
+   {
+    "n": 175,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Nie, nie słyszałem. Co mówili?",
+    "key": "f8707e55"
+   },
+   {
+    "n": 176,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Nie, nie słyszałam. Co mówili?",
+    "key": "78b06d21"
+   },
+   {
+    "n": 177,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Silny wiatr i fale do trzech metrów. Statki dziś prawdopodobnie nie popłyną.",
+    "key": "f0fa9719"
+   },
+   {
+    "n": 178,
+    "who": "Antwort",
+    "form": "",
+    "text": "A kiedy pogoda ma się poprawić?",
+    "key": "4f61ce81"
+   },
+   {
+    "n": 179,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Według radia jutro rano będzie już spokojnie.",
+    "key": "316c8574"
+   },
+   {
+    "n": 180,
+    "who": "Antwort",
+    "form": "",
+    "text": "To zostanę tu na noc. Czy jest tu jakiś pensjonat?",
+    "key": "f9f85676"
+   },
+   {
+    "n": 181,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Pensjonat Mewa jest za rogiem. Powiem, że jest Pan ode mnie.",
+    "key": "494acabd"
+   },
+   {
+    "n": 182,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Pensjonat Mewa jest za rogiem. Powiem, że jest Pani ode mnie.",
+    "key": "a35fc7fe"
+   },
+   {
+    "n": 183,
+    "who": "Antwort",
+    "form": "",
+    "text": "Bardzo dziękuję, jest Pani bardzo miła!",
+    "key": "ceb7a1f8"
+   }
+  ]
+ },
+ {
+  "id": "elb",
+  "city": "Elbląg",
+  "rows": [
+   {
+    "n": 184,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dzień dobry. Na NFZ czy prywatnie?",
+    "key": "f0d6e43c"
+   },
+   {
+    "n": 185,
+    "who": "Antwort",
+    "form": "",
+    "text": "Na NFZ. Mam skierowanie do ortopedy.",
+    "key": "da9cb79b"
+   },
+   {
+    "n": 186,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Najbliższy wolny termin na NFZ jest za trzy miesiące.",
+    "key": "c72b19b0"
+   },
+   {
+    "n": 187,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak długo? A ile kosztuje wizyta prywatnie?",
+    "key": "a69acd13"
+   },
+   {
+    "n": 188,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Dwieście złotych. Prywatnie może Pan przyjść w czwartek.",
+    "key": "4d3f6325"
+   },
+   {
+    "n": 189,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Dwieście złotych. Prywatnie może Pani przyjść w czwartek.",
+    "key": "3c0e0da6"
+   },
+   {
+    "n": 190,
+    "who": "Antwort",
+    "form": "",
+    "text": "Dobrze, zapiszę się na czwartek. O której?",
+    "key": "9dbab533"
+   },
+   {
+    "n": 191,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "O szesnastej. Proszę zabrać zdjęcie RTG, jeśli Pan ma.",
+    "key": "8c4fcfa7"
+   },
+   {
+    "n": 192,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "O szesnastej. Proszę zabrać zdjęcie RTG, jeśli Pani ma.",
+    "key": "522ffdba"
+   },
+   {
+    "n": 193,
+    "who": "Antwort",
+    "form": "",
+    "text": "Mam, wezmę je ze sobą. Dziękuję!",
+    "key": "56ef0287"
+   }
+  ]
+ },
+ {
+  "id": "aug",
+  "city": "Augustów",
+  "rows": [
+   {
+    "n": 194,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dzień dobry. W jakiej sprawie?",
+    "key": "f7a0d97a"
+   },
+   {
+    "n": 195,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Dzień dobry, chciałbym się zameldować i dostać numer PESEL.",
+    "key": "5bdd4476"
+   },
+   {
+    "n": 196,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Dzień dobry, chciałabym się zameldować i dostać numer PESEL.",
+    "key": "3b0ed54f"
+   },
+   {
+    "n": 197,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Proszę wypełnić ten wniosek. Ma Pan umowę najmu?",
+    "key": "74aa6046"
+   },
+   {
+    "n": 198,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Proszę wypełnić ten wniosek. Ma Pani umowę najmu?",
+    "key": "af17cbad"
+   },
+   {
+    "n": 199,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak, mam oryginał i kopię.",
+    "key": "80999cb0"
+   },
+   {
+    "n": 200,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Dobrze. Brakuje jeszcze podpisu właściciela mieszkania.",
+    "key": "c3afd7d6"
+   },
+   {
+    "n": 201,
+    "who": "Antwort",
+    "form": "",
+    "text": "Rozumiem. Czy mogę przynieść go jutro?",
+    "key": "cb7dd51d"
+   },
+   {
+    "n": 202,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Oczywiście. Albo może Pan wszystko załatwić przez internet.",
+    "key": "c8ac1263"
+   },
+   {
+    "n": 203,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Oczywiście. Albo może Pani wszystko załatwić przez internet.",
+    "key": "18e67f00"
+   },
+   {
+    "n": 204,
+    "who": "Antwort",
+    "form": "",
+    "text": "Świetnie, dziękuję za pomoc!",
+    "key": "109cd3fe"
+   }
+  ]
+ },
+ {
+  "id": "kaz",
+  "city": "Kazimierz Dolny",
+  "rows": [
+   {
+    "n": 205,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Dobry wieczór! I jak, podoba się Panu wystawa?",
+    "key": "232aa1e9"
+   },
+   {
+    "n": 206,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Dobry wieczór! I jak, podoba się Pani wystawa?",
+    "key": "be27c45d"
+   },
+   {
+    "n": 207,
+    "who": "Antwort",
+    "form": "",
+    "text": "Bardzo! Te pejzaże są naprawdę poruszające.",
+    "key": "eb17065b"
+   },
+   {
+    "n": 208,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Dziękuję! Który obraz podoba się Panu najbardziej?",
+    "key": "05fd1345"
+   },
+   {
+    "n": 209,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Dziękuję! Który obraz podoba się Pani najbardziej?",
+    "key": "b3c5bb89"
+   },
+   {
+    "n": 210,
+    "who": "Antwort",
+    "form": "",
+    "text": "Ten z Wisłą o zachodzie słońca, bo ma piękne kolory.",
+    "key": "62d7d961"
+   },
+   {
+    "n": 211,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "To mój ulubiony. A interesuje się Pan sztuką?",
+    "key": "828f6ad5"
+   },
+   {
+    "n": 212,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "To mój ulubiony. A interesuje się Pani sztuką?",
+    "key": "63059882"
+   },
+   {
+    "n": 213,
+    "who": "Antwort",
+    "form": "",
+    "text": "Tak, w wolnym czasie trochę maluję i chodzę do galerii.",
+    "key": "469e9f86"
+   },
+   {
+    "n": 214,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "To może kupi Pan mały obraz na pamiątkę?",
+    "key": "f2867f62"
+   },
+   {
+    "n": 215,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "To może kupi Pani mały obraz na pamiątkę?",
+    "key": "26b2323f"
+   },
+   {
+    "n": 216,
+    "who": "Antwort",
+    "form": "",
+    "text": "Chętnie, ale najpierw zapytam o cenę.",
+    "key": "b00e089f"
+   }
+  ]
+ },
+ {
+  "id": "ojc",
+  "city": "Ojców",
+  "rows": [
+   {
+    "n": 217,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Gdybyś mógł mieszkać gdziekolwiek, gdzie byś mieszkał?",
+    "key": "7303117c"
+   },
+   {
+    "n": 218,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Gdybyś mogła mieszkać gdziekolwiek, gdzie byś mieszkała?",
+    "key": "b53acba0"
+   },
+   {
+    "n": 219,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Mieszkałbym tutaj, w małym domu z ogrodem.",
+    "key": "ed65e974"
+   },
+   {
+    "n": 220,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Mieszkałabym tutaj, w małym domu z ogrodem.",
+    "key": "ba0fbae5"
+   },
+   {
+    "n": 221,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Ja marzę o podróży dookoła świata. A jakie jest twoje największe marzenie?",
+    "key": "f471ce42"
+   },
+   {
+    "n": 222,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Chciałbym kiedyś mówić płynnie po polsku.",
+    "key": "2c09f879"
+   },
+   {
+    "n": 223,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Chciałabym kiedyś mówić płynnie po polsku.",
+    "key": "b1426a4a"
+   },
+   {
+    "n": 224,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Super! Co byś zrobił, gdybyś wygrał milion złotych?",
+    "key": "bed53ec3"
+   },
+   {
+    "n": 225,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Super! Co byś zrobiła, gdybyś wygrała milion złotych?",
+    "key": "6d7209e7"
+   },
+   {
+    "n": 226,
+    "who": "Antwort",
+    "form": "männlich",
+    "text": "Kupiłbym dom i pomógłbym rodzinie.",
+    "key": "a8b18fbd"
+   },
+   {
+    "n": 227,
+    "who": "Antwort",
+    "form": "weiblich",
+    "text": "Kupiłabym dom i pomogłabym rodzinie.",
+    "key": "4a0d6ea9"
+   },
+   {
+    "n": 228,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Ładnie. Słuchaj, chodźmy, przewodnik już czeka!",
+    "key": "b170748d"
+   },
+   {
+    "n": 229,
+    "who": "Antwort",
+    "form": "",
+    "text": "Chodźmy! Mam nadzieję, że zobaczymy nietoperze.",
+    "key": "cc35e9fb"
+   }
+  ]
+ },
+ {
+  "id": "wie",
+  "city": "Wieliczka",
+  "rows": [
+   {
+    "n": 230,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Czy wiedzą Państwo, z czego są te żyrandole?",
+    "key": "a6835ecf"
+   },
+   {
+    "n": 231,
+    "who": "Antwort",
+    "form": "",
+    "text": "Z soli? To niesamowite!",
+    "key": "0f87a312"
+   },
+   {
+    "n": 232,
+    "who": "Gegenüber",
+    "form": "männlich",
+    "text": "Tak, z soli. Zna Pan legendę o świętej Kindze?",
+    "key": "e5a07b38"
+   },
+   {
+    "n": 233,
+    "who": "Gegenüber",
+    "form": "weiblich",
+    "text": "Tak, z soli. Zna Pani legendę o świętej Kindze?",
+    "key": "272412cf"
+   },
+   {
+    "n": 234,
+    "who": "Antwort",
+    "form": "",
+    "text": "Trochę. To ta księżniczka, która zgubiła pierścień?",
+    "key": "e5f547f0"
+   },
+   {
+    "n": 235,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Właśnie! Wrzuciła go do kopalni na Węgrzech, a znaleziono go tutaj, w soli.",
+    "key": "40188e6d"
+   },
+   {
+    "n": 236,
+    "who": "Antwort",
+    "form": "",
+    "text": "I dlatego w Wieliczce odkryto sól?",
+    "key": "f23ff5ad"
+   },
+   {
+    "n": 237,
+    "who": "Gegenüber",
+    "form": "",
+    "text": "Według legendy tak. Dziękuję za uwagę, do zobaczenia na górze!",
+    "key": "f0d76978"
+   },
+   {
+    "n": 238,
+    "who": "Antwort",
+    "form": "",
+    "text": "Dziękujemy! To było najlepsze zwiedzanie w moim życiu.",
+    "key": "f5de2847"
+   }
+  ]
+ }
+]

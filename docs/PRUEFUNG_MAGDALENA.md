@@ -45,7 +45,7 @@ Zwei Aufgaben, beide freiwillig und in kleinen Portionen:
 
 | Paket | Inhalt | Umfang | Aufnahmezeit ca. |
 |---|---|---|---|
-| 1 | Szenen Szlak 1 (Warszawa bis Wrocław): die Sätze der Gesprächspartner und die richtigen Antworten | 107 Sätze | 15 Minuten |
+| 1 | Szenen Szlak 1 (Warszawa bis Wrocław): die Sätze der Gesprächspartner und die richtigen Antworten | 105 Sätze | 15 Minuten |
 | 2 | Buchkapitel „Klucz z Wieliczki“ (Szlak 3), 12 Kapitel × 9 Sätze | 108 Sätze | 15 Minuten |
 | 3 | Szenen Szlak 2 und 3 | ca. 200 Sätze | 30 Minuten |
 | 4 | optional: Beispielsätze der Städte | 360 Sätze | 45 Minuten |
@@ -55,7 +55,8 @@ Paket 2 erst einsprechen, wenn sie die Kapitel in Aufgabe A geprüft hat. Sonst 
 **So geht es (nur Handy, keine Technik nötig):**
 
 1. **Leselisten:** Claude erstellt pro Paket eine nummerierte Leseliste als Seite zum Ausdrucken oder zum Anzeigen auf einem zweiten Bildschirm. Darin steht ein Satz pro Zeile, Formen in Klammern sind bereits aufgelöst.
-   **Paket 1 liegt bereit:** `docs/aufnahmen/paket1_szenen_szlak1.pdf` (zum Ausdrucken) bzw. `.html` (zum Anzeigen). Neu erzeugen nach Textänderungen: `python3 tools/reading_list.py`. Die Datei `paket1_manifest.json` ordnet jeder Nummer den Audio-Schlüssel der App zu, damit die geschnittenen Sätze automatisch an der richtigen Stelle landen.
+   **Leselisten liegen bereit** in `docs/aufnahmen/`: `paket1_szenen_szlak1.pdf` (105 Sätze), `paket2_buch.pdf` (108), `paket3_szenen_szlak2_3.pdf` (238), jeweils auch als `.html` zum Anzeigen auf dem Tablet. Neu erzeugen nach Textänderungen: `python3 tools/reading_list.py`.
+   **Danach (Andre/Claude):** Sprachmemos in den Ordner `feedback/aufnahmen` legen; Claude schneidet sie mit `tools/audio_split.py` in Sätze. Die App spielt die echte Stimme dann automatisch vor Gosia/Darek und der Gerätestimme.
 2. **Ort:** ein ruhiger Raum ohne Hall, zum Beispiel das Schlafzimmer, weil Vorhänge und Bett den Schall schlucken. Fenster zu, Fernseher aus.
 3. **Handy:** etwa 20–30 cm vor den Mund, leicht seitlich, damit P- und B-Laute nicht ploppen. Am iPhone die App **„Sprachmemos“** nehmen. Unter Einstellungen → Sprachmemos → Audioqualität „Verlustfrei“ wählen, falls möglich.
 4. **Pro Stadt oder Kapitel eine Aufnahme:**

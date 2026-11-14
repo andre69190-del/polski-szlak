@@ -23,5 +23,6 @@ for v in VOICES:
         if i % 200 == 0: print(v, i, '/', len(todo), '%.0fs' % (time.time() - t0), flush=True)
     [f.result() for f in futs]; pool.shutdown()
 keys = sorted(k for k in corpus if all((ROOT / 'audio' / v / f'{k}.mp3').exists() for v in ['gosia', 'darkman']))
-(ROOT / 'audio' / 'voices.json').write_text(json.dumps({'v': 1, 'voices': ['gosia', 'darkman'], 'keys': keys}, separators=(',', ':')), encoding='utf-8')
+old = json.loads((ROOT / 'audio' / 'voices.json').read_text(encoding='utf-8')) if (ROOT / 'audio' / 'voices.json').exists() else {}
+(ROOT / 'audio' / 'voices.json').write_text(json.dumps({'v': 1, 'voices': ['gosia', 'darkman'], 'keys': keys, 'native': old.get('native', [])}, separators=(',', ':')), encoding='utf-8')
 print('OK', len(keys), 'Texte mit beiden Stimmen')

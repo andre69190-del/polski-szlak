@@ -109,6 +109,7 @@ chk "3.8 Wiederholungs-Check" "szcheck"
 chk "3.9 Tagesrunde" "dayround"
 chk "3.9 Serie mit freiem Tag" "streakAdd"
 chk "3.9 Urkunde als Bild" "function certPng"
+chk "3.9 Muttersprachler-Aufnahmen vorrangig" "audio/native/"
 [ -f sw.js ] && echo "  [OK] sw.js vorhanden" || { echo "  [!!] sw.js fehlt"; fail=1; }
 [ -f manifest.json ] && echo "  [OK] manifest.json vorhanden" || { echo "  [!!] manifest.json fehlt"; fail=1; }
 [ $fail -eq 0 ] && echo PASS || echo FAIL

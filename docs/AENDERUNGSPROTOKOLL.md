@@ -6,7 +6,8 @@
 - **Serie mit freiem Tag:** `core.streakAdd/streakNow/streakGap` – ein verpasster Tag pro Kalenderwoche bricht die Serie nicht (`fz` = Wochenschlüssel). Tests in core.test.js.
 - **Urkunde als Bild** (`certPng`): 1080×1350-PNG im Browser gezeichnet, Teilen über das Teilen-Menü des Handys, sonst Download. Nichts geht an einen Server.
 - **Erste 10 Minuten:** neue Stadt ohne Fortschritt zeigt nur „Weiter“, die übrigen Übungen eingeklappt („Alle Übungen dieser Stadt“); Joker erst ab 50 XP; Installations-Hinweis erst nach der ersten Runde; Willkommenstext nennt 36 Orte A1–B1.
-- **Leselisten für Aufnahmen:** `tools/reading_list.py` → `docs/aufnahmen/paket1_*` (107 Sätze, 16 Städte, Formen aufgelöst, Audio-Schlüssel im Manifest).
+- **Leselisten für Aufnahmen:** `tools/reading_list.py` → `docs/aufnahmen/paket1–3_*` (HTML, PDF, Manifest mit Audio-Schlüsseln): Paket 1 Szenen Szlak 1 (105 Sätze), Paket 2 Buch (108), Paket 3 Szenen Szlak 2+3 (238). Formen aufgelöst, doppelte Sätze nur einmal.
+- **Muttersprachler-Aufnahmen einbauen:** `tools/audio_split.py <paket> <stadt> <datei>` schneidet eine Sprachmemo an den Pausen (ffmpeg silencedetect), normalisiert die Lautstärke und legt `audio/native/<schlüssel>.mp3` an; `voices.json → native`. Die App spielt diese Aufnahmen vor App- und Gerätestimme ab (voices.json wird dafür 3 s nach dem Start auch ohne gewählte Stimme geladen). `audio_build.py` behält die Liste bei.
 - Service Worker Cache v3-9.
 
 ## 3.8 · 06.11.2026 · Szlak-Abschluss: Urkunde und Wiederholungs-Check

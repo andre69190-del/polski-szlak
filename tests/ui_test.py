@@ -6,7 +6,7 @@ Speichern in localStorage, Freischalten per Stadtprüfung und Dark Mode.
 Aufruf: python3 tests/ui_test.py [--shots]    (Screenshots nach tests/shots/)
 Voraussetzung: pip install playwright && python3 -m playwright install chromium
 """
-import os, sys, pathlib
+import os, sys, pathlib, json
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -416,6 +416,26 @@ with sync_playwright() as p:
     vp.locator('.li [data-say]').nth(1).click(); vp.wait_for_timeout(200)
     (ok if '/audio/darkman/' in vp.evaluate("() => window.__played")[-1] else bad)('Stimme Darek: Datei aus audio/darkman')
     vx.close()
+    # 3.9 Muttersprachler-Aufnahme hat Vorrang – auch ohne gewählte App-Stimme
+    nx = b.new_context(); np_ = nx.new_page(); np_.on('pageerror', lambda e: errors.append(str(e)))
+    np_.add_init_script("window.__played = []; HTMLMediaElement.prototype.play = function () { window.__played.push(this.src); setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); };")
+    np_.goto(URL); np_.wait_for_selector('#ob-go')
+    np_.click('#ob-why [data-v="travel"]'); np_.click('#ob-goal [data-v="3"]'); np_.click('#ob-go'); np_.wait_for_timeout(300)
+    np_.evaluate("() => window.PSApp.go('city', 0)"); np_.wait_for_selector('.li [data-say]')
+    txt = np_.locator('.li [data-say]').first.get_attribute('data-say')
+    import re as _re
+    def _fnv(t):
+        t = _re.sub(r'\s+', ' ', t.replace('…', '')).strip().lower(); h = 2166136261; bb = t.encode('utf-16-le')
+        for i in range(0, len(bb), 2): h ^= int.from_bytes(bb[i:i + 2], 'little'); h = (h * 16777619) & 0xFFFFFFFF
+        return '%08x' % h
+    nk = _fnv(txt)
+    np_.route('**/audio/voices.json', lambda r: r.fulfill(status=200, content_type='application/json', body=json.dumps({'v': 1, 'voices': ['gosia', 'darkman'], 'keys': [], 'native': [nk]})))
+    np_.reload(); np_.wait_for_timeout(3600)
+    np_.evaluate("() => window.PSApp.go('city', 0)"); np_.wait_for_selector('.li [data-say]')
+    np_.locator('.li [data-say]').first.click(); np_.wait_for_timeout(200)
+    pl = np_.evaluate("() => window.__played")
+    (ok if pl and pl[-1].endswith('/audio/native/' + nk + '.mp3') else bad)('Muttersprachler-Aufnahme vor Gerätestimme: %s' % pl[-1:])
+    nx.close()
 
     # ---------- 3.5 Weiterlernen statt warten, „sicher“ erklärt ----------
     wx = b.new_context(); wp = wx.new_page(); wp.on('pageerror', lambda e: errors.append(str(e)))

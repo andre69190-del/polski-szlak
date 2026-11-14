@@ -1,0 +1,830 @@
+[
+ {
+  "id": "jel",
+  "city": "Kapitel 1: Der Koffer auf dem Dachboden · Jelenia Góra",
+  "rows": [
+   {
+    "n": 1,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa ma dwadzieścia dziewięć lat i mieszka w Jeleniej Górze.",
+    "key": "ba82f444"
+   },
+   {
+    "n": 2,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W zeszłym miesiącu straciła pracę w hucie szkła.",
+    "key": "baef7062"
+   },
+   {
+    "n": 3,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Dzisiaj miała rozmowę kwalifikacyjną w hotelu i bardzo się denerwowała.",
+    "key": "f15bf69f"
+   },
+   {
+    "n": 4,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Wieczorem pojechała do babci, żeby trochę odpocząć.",
+    "key": "4d6680eb"
+   },
+   {
+    "n": 5,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Na strychu znalazła starą walizkę dziadka Józefa.",
+    "key": "97588ebc"
+   },
+   {
+    "n": 6,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W środku był mały klucz i list.",
+    "key": "02853a36"
+   },
+   {
+    "n": 7,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa przeczytała: „Ten klucz otwiera to, co najważniejsze. Zacznij w Kłodzku.”",
+    "key": "0412b6cf"
+   },
+   {
+    "n": 8,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Babcia uśmiechnęła się: „Dziadek zawsze lubił tajemnice.”",
+    "key": "e4a46d47"
+   },
+   {
+    "n": 9,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Następnego dnia Ewa kupiła bilet na pociąg.",
+    "key": "d6f58ee0"
+   }
+  ]
+ },
+ {
+  "id": "klo",
+  "city": "Kapitel 2: Der verspätete Zug · Kłodzko",
+  "rows": [
+   {
+    "n": 10,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Pociąg do Kłodzka miał półtorej godziny opóźnienia.",
+    "key": "434ec255"
+   },
+   {
+    "n": 11,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa siedziała na peronie i była coraz bardziej zła.",
+    "key": "0d3e50af"
+   },
+   {
+    "n": 12,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Obok niej usiadł młody konduktor, który miał akurat przerwę.",
+    "key": "4e26bc61"
+   },
+   {
+    "n": 13,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Nazywał się Tomek i opowiadał zabawne historie o pasażerach.",
+    "key": "cb9dfb57"
+   },
+   {
+    "n": 14,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W Kłodzku Ewa poszła prosto do twierdzy.",
+    "key": "cb092396"
+   },
+   {
+    "n": 15,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Stary przewodnik przeczytał list i zrobił wielkie oczy.",
+    "key": "8ea13b31"
+   },
+   {
+    "n": 16,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Józef Nowak? Znałem go! Pracował tu w 1968 roku.”",
+    "key": "daffe5b5"
+   },
+   {
+    "n": 17,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Przed wyjazdem zostawił coś u przyjaciółki w Zielonej Górze.”",
+    "key": "49ee7172"
+   },
+   {
+    "n": 18,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa zapisała adres, a Tomek dał jej swój numer telefonu.",
+    "key": "2938b615"
+   }
+  ]
+ },
+ {
+  "id": "zie",
+  "city": "Kapitel 3: Das Foto · Zielona Góra",
+  "rows": [
+   {
+    "n": 19,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W Zielonej Górze było właśnie winobranie i całe miasto świętowało.",
+    "key": "9126fcdf"
+   },
+   {
+    "n": 20,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa znalazła dom pani Haliny niedaleko rynku.",
+    "key": "2abc562b"
+   },
+   {
+    "n": 21,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Pani Halina miała osiemdziesiąt lat i bardzo wesołe oczy.",
+    "key": "ef5301c4"
+   },
+   {
+    "n": 22,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Twój dziadek był moim najlepszym przyjacielem” – powiedziała wzruszona.",
+    "key": "2216467a"
+   },
+   {
+    "n": 23,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Opowiedziała, że Józef był kiedyś zakochany w dziewczynie o imieniu Zofia.",
+    "key": "7ae95bf2"
+   },
+   {
+    "n": 24,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Pokłócili się przed jego wyjazdem i nigdy się nie pogodzili.",
+    "key": "92a02845"
+   },
+   {
+    "n": 25,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Potem pani Halina przyniosła starą fotografię.",
+    "key": "8bbe38c9"
+   },
+   {
+    "n": 26,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Na zdjęciu był młody Józef przed wielkimi drzwiami katedry.",
+    "key": "06517541"
+   },
+   {
+    "n": 27,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Na odwrocie ktoś napisał: „Gniezno. Drzwi pamiętają.”",
+    "key": "5a4be61c"
+   }
+  ]
+ },
+ {
+  "id": "gni",
+  "city": "Kapitel 4: Die Türen erinnern sich · Gniezno",
+  "rows": [
+   {
+    "n": 28,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa stała przed katedrą i patrzyła na brązowe drzwi.",
+    "key": "d8946457"
+   },
+   {
+    "n": 29,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Były dokładnie takie jak na starym zdjęciu dziadka.",
+    "key": "acae3339"
+   },
+   {
+    "n": 30,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Kiedy oglądała jedną ze scen, podszedł do niej starszy ksiądz.",
+    "key": "7ace9dc8"
+   },
+   {
+    "n": 31,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Szuka pani czegoś?” – zapytał spokojnie.",
+    "key": "c13c7ae8"
+   },
+   {
+    "n": 32,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa opowiedziała mu całą historię o kluczu i liście.",
+    "key": "2441dad1"
+   },
+   {
+    "n": 33,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ksiądz długo milczał, a potem przypomniał sobie młodego Józefa.",
+    "key": "fd9ba79d"
+   },
+   {
+    "n": 34,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Pomagał tu przy remoncie. Zostawił w archiwum kopertę.”",
+    "key": "99018ce3"
+   },
+   {
+    "n": 35,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W kopercie była tylko kartka z adresem: Bydgoszcz, ulica Gdańska 12.",
+    "key": "ddccc2a5"
+   },
+   {
+    "n": 36,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa poczuła, że dziadek prowadzi ją przez całą Polskę.",
+    "key": "5138e196"
+   }
+  ]
+ },
+ {
+  "id": "byd",
+  "city": "Kapitel 5: Die Wohnung in der Gdańska · Bydgoszcz",
+  "rows": [
+   {
+    "n": 37,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Pod numerem dwanaście stała stara kamienica z wysokimi oknami.",
+    "key": "f4aea11f"
+   },
+   {
+    "n": 38,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Właściciel, pan Wiesław, właśnie szukał nowego najemcy.",
+    "key": "fcc79bf9"
+   },
+   {
+    "n": 39,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa wynajęła pokój na tydzień, bo chciała zostać trochę dłużej.",
+    "key": "b9e4b887"
+   },
+   {
+    "n": 40,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Niestety w mieszkaniu ciągle coś się psuło: najpierw kran, potem ogrzewanie.",
+    "key": "93f81ba1"
+   },
+   {
+    "n": 41,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Pan Wiesław przyszedł z narzędziami i opowiedział, że kiedyś mieszkał tu pan Józef.",
+    "key": "6966b8cd"
+   },
+   {
+    "n": 42,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Zostawił w piwnicy skrzynkę. Nikt jej nie otworzył” – powiedział.",
+    "key": "0f8f5bb2"
+   },
+   {
+    "n": 43,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Klucz Ewy nie pasował, ale skrzynka nie była zamknięta.",
+    "key": "7b5e4a69"
+   },
+   {
+    "n": 44,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W środku leżała mapa wybrzeża z czerwonym kółkiem.",
+    "key": "1591f0ee"
+   },
+   {
+    "n": 45,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Kółko było przy małym mieście o nazwie Łeba.",
+    "key": "c431f4c8"
+   }
+  ]
+ },
+ {
+  "id": "leb",
+  "city": "Kapitel 6: Die wandernde Düne · Łeba",
+  "rows": [
+   {
+    "n": 46,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa przyjechała do Łeby autobusem, bo pociąg znowu był opóźniony.",
+    "key": "bc8c454e"
+   },
+   {
+    "n": 47,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Na mapie dziadka kółko było przy wydmach w parku narodowym.",
+    "key": "2a4c0a3c"
+   },
+   {
+    "n": 48,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Tam poznała Kubę, młodego strażnika parku, który kochał przyrodę.",
+    "key": "34795d40"
+   },
+   {
+    "n": 49,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Kuba wytłumaczył, że wydmy powoli wędrują i zasypują stary las.",
+    "key": "b43f24c5"
+   },
+   {
+    "n": 50,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Pięćdziesiąt lat temu przyjeżdżał tu wolontariusz z Bydgoszczy” – powiedział.",
+    "key": "01f756de"
+   },
+   {
+    "n": 51,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Sprzątał plażę i liczył ptaki. Mój dziadek bardzo go lubił.”",
+    "key": "bfe68c02"
+   },
+   {
+    "n": 52,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa pokazała zdjęcie i Kuba od razu rozpoznał Józefa.",
+    "key": "ea0eaece"
+   },
+   {
+    "n": 53,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„On zawsze mówił, że najważniejsze rzeczy widać najlepiej z latarni na Helu.”",
+    "key": "be293a78"
+   },
+   {
+    "n": 54,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa spojrzała na morze: następny przystanek był po drugiej stronie zatoki.",
+    "key": "a50e6171"
+   }
+  ]
+ },
+ {
+  "id": "hel",
+  "city": "Kapitel 7: Ewa im Radio · Hel",
+  "rows": [
+   {
+    "n": 55,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Na Helu było szaro i wietrznie, a w radiu ostrzegali przed sztormem.",
+    "key": "2a52ed3c"
+   },
+   {
+    "n": 56,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa weszła na latarnię morską i długo patrzyła na morze.",
+    "key": "15e86975"
+   },
+   {
+    "n": 57,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Na górze spotkała dziennikarkę lokalnego radia, która robiła reportaż.",
+    "key": "79f1c77f"
+   },
+   {
+    "n": 58,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Dziennikarka zapytała, co Ewa robi sama na Helu w październiku.",
+    "key": "8c423999"
+   },
+   {
+    "n": 59,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa opowiedziała o dziadku, o kluczu i o swojej podróży przez Polskę.",
+    "key": "03e860ba"
+   },
+   {
+    "n": 60,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Następnego dnia jej historia była w porannej audycji.",
+    "key": "b627e1e4"
+   },
+   {
+    "n": 61,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Po godzinie do radia zadzwoniła słuchaczka z Elbląga.",
+    "key": "f3582f8f"
+   },
+   {
+    "n": 62,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Nazywam się Barbara. Mam list od Józefa Nowaka. Czeka na kogoś od lat.”",
+    "key": "e6141e75"
+   },
+   {
+    "n": 63,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa od razu sprawdziła rozkład jazdy do Elbląga.",
+    "key": "5e16dfec"
+   }
+  ]
+ },
+ {
+  "id": "elb",
+  "city": "Kapitel 8: Der Brief aus Elbląg · Elbląg",
+  "rows": [
+   {
+    "n": 64,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Pani Barbara czekała na Ewę na dworcu w Elblągu.",
+    "key": "d4018cfb"
+   },
+   {
+    "n": 65,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Była pielęgniarką i właśnie skończyła nocny dyżur w szpitalu.",
+    "key": "e5077fa3"
+   },
+   {
+    "n": 66,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W kawiarni opowiedziała, że Józef był jej wujkiem.",
+    "key": "0017f8e9"
+   },
+   {
+    "n": 67,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Kiedyś długo chorował i Barbara opiekowała się nim po operacji.",
+    "key": "5003deff"
+   },
+   {
+    "n": 68,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Dał mi wtedy ten list i powiedział: kiedyś ktoś przyjdzie z kluczem.”",
+    "key": "017bcff8"
+   },
+   {
+    "n": 69,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa otworzyła list drżącymi rękami.",
+    "key": "e9cb09cd"
+   },
+   {
+    "n": 70,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Zofio, przepraszam. Byłem wtedy głupi i dumny. Wciąż o tobie myślę.”",
+    "key": "a2e21ce7"
+   },
+   {
+    "n": 71,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Na kopercie był adres: Augustów, ulica Nadrzeczna.",
+    "key": "9f5eaae3"
+   },
+   {
+    "n": 72,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Może Zofia jeszcze tam mieszka” – powiedziała Barbara. – „Jedź!”",
+    "key": "52b78b1b"
+   }
+  ]
+ },
+ {
+  "id": "aug",
+  "city": "Kapitel 9: Am Kanal · Augustów",
+  "rows": [
+   {
+    "n": 73,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W Augustowie Ewa szybko znalazła ulicę Nadrzeczną.",
+    "key": "30cc1fbf"
+   },
+   {
+    "n": 74,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Niestety w starym domu mieszkała teraz młoda rodzina.",
+    "key": "a2b06fc3"
+   },
+   {
+    "n": 75,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa poszła do urzędu, ale urzędniczka nie mogła podać adresu Zofii.",
+    "key": "00c90cdd"
+   },
+   {
+    "n": 76,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Przepraszam, ochrona danych osobowych” – wytłumaczyła cierpliwie.",
+    "key": "3c1bee09"
+   },
+   {
+    "n": 77,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Smutna Ewa usiadła nad kanałem, przy wypożyczalni kajaków.",
+    "key": "714233f9"
+   },
+   {
+    "n": 78,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Starszy pan z wypożyczalni zapytał, dlaczego jest taka smutna.",
+    "key": "fb44e5a8"
+   },
+   {
+    "n": 79,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Kiedy usłyszał imię Zofia, zaczął się śmiać.",
+    "key": "db535666"
+   },
+   {
+    "n": 80,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Zofia? Malarka? Uczyła mnie rysować w szkole! Teraz mieszka w Kazimierzu Dolnym.”",
+    "key": "6606b03a"
+   },
+   {
+    "n": 81,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa poczuła, że jest coraz bliżej końca podróży.",
+    "key": "b4b71c53"
+   }
+  ]
+ },
+ {
+  "id": "kaz",
+  "city": "Kapitel 10: Die Malerin · Kazimierz Dolny",
+  "rows": [
+   {
+    "n": 82,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Kazimierz Dolny był pełen artystów, turystów i kolorów.",
+    "key": "1995b480"
+   },
+   {
+    "n": 83,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W małej galerii nad Wisłą Ewa zobaczyła portret swojego dziadka.",
+    "key": "64a4b041"
+   },
+   {
+    "n": 84,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Obok obrazu stała starsza pani z pędzlem w ręku.",
+    "key": "8c849dad"
+   },
+   {
+    "n": 85,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Pani Zofia?” – zapytała Ewa cicho.",
+    "key": "c6b608f4"
+   },
+   {
+    "n": 86,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Zofia długo patrzyła na Ewę, a potem przeczytała list Józefa.",
+    "key": "aae42ea0"
+   },
+   {
+    "n": 87,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Miała łzy w oczach, ale się uśmiechała.",
+    "key": "c03eeab8"
+   },
+   {
+    "n": 88,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Byliśmy młodzi i głupi. Ja też nigdy o nim nie zapomniałam.”",
+    "key": "c02b0a6f"
+   },
+   {
+    "n": 89,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Opowiedziała, że Józef pracował kiedyś w kopalni soli w Wieliczce.",
+    "key": "de6762f2"
+   },
+   {
+    "n": 90,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Ale zanim tam pojedziemy, pokażę ci jeszcze Ojców” – powiedziała.",
+    "key": "7d34d295"
+   }
+  ]
+ },
+ {
+  "id": "ojc",
+  "city": "Kapitel 11: Wenn ich jünger wäre · Ojców",
+  "rows": [
+   {
+    "n": 91,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa i Zofia pojechały razem do Ojcowa.",
+    "key": "efc0aa30"
+   },
+   {
+    "n": 92,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Szły powoli wąwozem między białymi skałami.",
+    "key": "4968e13e"
+   },
+   {
+    "n": 93,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Gdybym była młodsza, poszłabym z tobą na koniec świata” – zażartowała Zofia.",
+    "key": "f28b9c1a"
+   },
+   {
+    "n": 94,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Zapytała Ewę, co chciałaby robić w przyszłości.",
+    "key": "fbc0bb64"
+   },
+   {
+    "n": 95,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa długo myślała, a potem powiedziała, że chciałaby pracować z turystami.",
+    "key": "4873e56a"
+   },
+   {
+    "n": 96,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Gdybym mogła, pokazywałabym ludziom takie miejsca jak to” – dodała.",
+    "key": "70b2f0ee"
+   },
+   {
+    "n": 97,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Przy jaskini Zofia opowiedziała legendę o królu i pająku.",
+    "key": "bf4cc0f1"
+   },
+   {
+    "n": 98,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Józef zawsze mówił, że małe rzeczy mogą zmienić historię” – powiedziała.",
+    "key": "70a65213"
+   },
+   {
+    "n": 99,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Wieczorem zadzwonił Tomek: „Jutro mam wolne. Spotkamy się w Wieliczce?”",
+    "key": "42a50509"
+   }
+  ]
+ },
+ {
+  "id": "wie",
+  "city": "Kapitel 12: Der Schlüssel · Wieliczka",
+  "rows": [
+   {
+    "n": 100,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W Wieliczce czekał na nie Tomek z bukietem kwiatów.",
+    "key": "a50b4e94"
+   },
+   {
+    "n": 101,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Razem zeszli głęboko pod ziemię, do kaplicy świętej Kingi.",
+    "key": "615e6441"
+   },
+   {
+    "n": 102,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Stary górnik, który znał Józefa, zaprowadził ich do małej komory.",
+    "key": "518fe743"
+   },
+   {
+    "n": 103,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Na ścianie wisiała drewniana szkatułka z małym zamkiem.",
+    "key": "4740b553"
+   },
+   {
+    "n": 104,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa wyjęła klucz dziadka. Pasował idealnie.",
+    "key": "5dd0f805"
+   },
+   {
+    "n": 105,
+    "who": "Erzählung",
+    "form": "",
+    "text": "W środku nie było złota, tylko zdjęcia i krótki list.",
+    "key": "101eb7fa"
+   },
+   {
+    "n": 106,
+    "who": "Erzählung",
+    "form": "",
+    "text": "„Największy skarb to ludzie, których spotkasz po drodze. Józef”",
+    "key": "964b4922"
+   },
+   {
+    "n": 107,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Ewa spojrzała na Zofię, Tomka i starego górnika i wszystko zrozumiała.",
+    "key": "4360c60c"
+   },
+   {
+    "n": 108,
+    "who": "Erzählung",
+    "form": "",
+    "text": "Rok później została przewodniczką w kopalni i codziennie opowiada turystom tę historię.",
+    "key": "79c9ba72"
+   }
+  ]
+ }
+]

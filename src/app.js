@@ -426,11 +426,12 @@
   function audioKey(text) { return ('00000000' + C.hash(String(text).replace(/…/g, '').replace(/\s+/g, ' ').trim().toLowerCase()).toString(16)).slice(-8); }
   function needAV(cb) {
     if (AV) { if (cb) cb(); return; }
-    if (!avWait) avWait = fetch(AV_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { var k = {}; (j.keys || []).forEach(function (x) { k[x] = 1; }); AV = { keys: k, voices: j.voices || [] }; }, function (e) { avWait = null; throw e; });
+    if (!avWait) avWait = fetch(AV_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { var k = {}, nk = {}; (j.keys || []).forEach(function (x) { k[x] = 1; }); (j.native || []).forEach(function (x) { nk[x] = 1; }); AV = { keys: k, native: nk, voices: j.voices || [] }; }, function (e) { avWait = null; throw e; });
     avWait.then(function () { if (cb) cb(); }, function () {});
   }
   function audioFor(text) {
     var m = D.audio || {}, k = String(text).replace(/…/g, '').trim(); if (m[k] || m[k.toLowerCase()]) return m[k] || m[k.toLowerCase()];
+    if (AV && AV.native[audioKey(text)] && S.vnat !== false) return 'audio/native/' + audioKey(text) + '.mp3'; /* 3.9: Muttersprachler-Aufnahme vor App-Stimme */
     if (S.vsrc && VSRC[S.vsrc] && AV && AV.keys[audioKey(text)]) return 'audio/' + S.vsrc + '/' + audioKey(text) + '.mp3';
     return null;
   }
@@ -3116,7 +3117,7 @@
 
   function boot() {
     if (REVIEW) { needS3(function () { renderReview(); }); renderReview(); if (!RAW.polacy && RAW.polacyLazy) needPolacy(function () { renderReview(); }); return; }
-    startSafety(); sbFromHash(); if (S.vsrc) needAV();
+    startSafety(); sbFromHash(); if (S.vsrc) needAV(); else setTimeout(function () { needAV(); }, 3000); /* 3.9: Muttersprachler-Aufnahmen auch ohne App-Stimme */
     /* Erst zeichnen, wenn Szlak 2/3 da sind (aus dem Cache: Millisekunden) – spätestens nach 1,2 s; kommt es später, Startseite neu zeichnen */
     var first = false;
     function go1() { if (first) return; first = true; render(); setTimeout(installHint, 1200); if (A && A.uid) syncNow(); }

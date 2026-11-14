@@ -156,41 +156,34 @@
   "rows": [
    {
     "n": 20,
-    "who": "Gegenüber",
-    "form": "",
-    "text": "Dzień dobry! Co podać?",
-    "key": "1102c050"
-   },
-   {
-    "n": 21,
     "who": "Antwort",
     "form": "",
     "text": "Poproszę herbatę.",
     "key": "977f87c2"
    },
    {
-    "n": 22,
+    "n": 21,
     "who": "Gegenüber",
     "form": "",
     "text": "Z cukrem?",
     "key": "7016a449"
    },
    {
-    "n": 23,
+    "n": 22,
     "who": "Antwort",
     "form": "",
     "text": "Nie, bez cukru.",
     "key": "31cdc28a"
    },
    {
-    "n": 24,
+    "n": 23,
     "who": "Gegenüber",
     "form": "",
     "text": "Proszę bardzo. Smacznego!",
     "key": "6f7a40ea"
    },
    {
-    "n": 25,
+    "n": 24,
     "who": "Antwort",
     "form": "",
     "text": "Dziękuję!",
@@ -203,49 +196,49 @@
   "city": "Gdańsk",
   "rows": [
    {
-    "n": 26,
+    "n": 25,
     "who": "Gegenüber",
     "form": "",
     "text": "To moja rodzina. Masz rodzeństwo?",
     "key": "2039f9a3"
    },
    {
-    "n": 27,
+    "n": 26,
     "who": "Antwort",
     "form": "",
     "text": "Tak, mam brata.",
     "key": "8f559a5e"
    },
    {
-    "n": 28,
+    "n": 27,
     "who": "Gegenüber",
     "form": "",
     "text": "A to mój pies, Burek.",
     "key": "bbd77fff"
    },
    {
-    "n": 29,
+    "n": 28,
     "who": "Antwort",
     "form": "",
     "text": "Ja też mam psa!",
     "key": "69ff7a97"
    },
    {
-    "n": 30,
+    "n": 29,
     "who": "Gegenüber",
     "form": "",
     "text": "A ty? Masz dzieci?",
     "key": "39c9350e"
    },
    {
-    "n": 31,
+    "n": 30,
     "who": "Antwort",
     "form": "",
     "text": "Tak, mam syna i córkę.",
     "key": "dbeee9d8"
    },
    {
-    "n": 32,
+    "n": 31,
     "who": "Antwort",
     "form": "",
     "text": "Nie, nie mam dzieci.",
@@ -258,42 +251,42 @@
   "city": "Toruń",
   "rows": [
    {
-    "n": 33,
+    "n": 32,
     "who": "Gegenüber",
     "form": "",
     "text": "Idziemy jutro do Muzeum Piernika?",
     "key": "a2a4b99a"
    },
    {
-    "n": 34,
+    "n": 33,
     "who": "Antwort",
     "form": "",
     "text": "Tak, jutro mam czas.",
     "key": "90a97d15"
    },
    {
-    "n": 35,
+    "n": 34,
     "who": "Gegenüber",
     "form": "",
     "text": "Super! O której?",
     "key": "142afa98"
    },
    {
-    "n": 36,
+    "n": 35,
     "who": "Antwort",
     "form": "",
     "text": "Rano, o dziesiątej.",
     "key": "1fa30f38"
    },
    {
-    "n": 37,
+    "n": 36,
     "who": "Gegenüber",
     "form": "",
     "text": "Dobrze, do jutra!",
     "key": "4c9a7b25"
    },
    {
-    "n": 38,
+    "n": 37,
     "who": "Antwort",
     "form": "",
     "text": "Do jutra!",
@@ -306,42 +299,42 @@
   "city": "Białystok",
   "rows": [
    {
-    "n": 39,
+    "n": 38,
     "who": "Gegenüber",
     "form": "",
     "text": "Patrz! Tam jest żubr!",
     "key": "1e712e05"
    },
    {
-    "n": 40,
+    "n": 39,
     "who": "Antwort",
     "form": "",
     "text": "Gdzie? Nie widzę.",
     "key": "02a85bc4"
    },
    {
-    "n": 41,
+    "n": 40,
     "who": "Gegenüber",
     "form": "",
     "text": "Tam, obok drzewa.",
     "key": "d7c8306d"
    },
    {
-    "n": 42,
+    "n": 41,
     "who": "Antwort",
     "form": "",
     "text": "Jaki duży!",
     "key": "90ff8ea3"
    },
    {
-    "n": 43,
+    "n": 42,
     "who": "Gegenüber",
     "form": "",
     "text": "Uwaga, pada deszcz. Masz parasol?",
     "key": "ff1deeaf"
    },
    {
-    "n": 44,
+    "n": 43,
     "who": "Antwort",
     "form": "",
     "text": "Nie, ale mam kurtkę.",
@@ -354,42 +347,42 @@
   "city": "Lublin",
   "rows": [
    {
-    "n": 45,
+    "n": 44,
     "who": "Gegenüber",
     "form": "",
     "text": "Dzień dobry, w czym mogę pomóc?",
     "key": "2004c630"
    },
    {
-    "n": 46,
+    "n": 45,
     "who": "Antwort",
     "form": "",
     "text": "Szukam koszuli.",
     "key": "72d8177b"
    },
    {
-    "n": 47,
+    "n": 46,
     "who": "Gegenüber",
     "form": "",
     "text": "Jaki kolor?",
     "key": "93734684"
    },
    {
-    "n": 48,
+    "n": 47,
     "who": "Antwort",
     "form": "",
     "text": "Niebieski, proszę.",
     "key": "2e47b3cb"
    },
    {
-    "n": 49,
+    "n": 48,
     "who": "Gegenüber",
     "form": "",
     "text": "Proszę. Rozmiar M?",
     "key": "8bba0100"
    },
    {
-    "n": 50,
+    "n": 49,
     "who": "Antwort",
     "form": "",
     "text": "Tak. Mogę przymierzyć?",
@@ -402,42 +395,35 @@
   "city": "Kraków",
   "rows": [
    {
-    "n": 51,
+    "n": 50,
     "who": "Gegenüber",
     "form": "",
     "text": "Pomóc w czymś?",
     "key": "6fd9a7b1"
    },
    {
-    "n": 52,
+    "n": 51,
     "who": "Antwort",
     "form": "",
     "text": "Tak, gdzie jest Wawel?",
     "key": "023fd78b"
    },
    {
-    "n": 53,
+    "n": 52,
     "who": "Gegenüber",
     "form": "",
     "text": "Prosto, potem w prawo. Dziesięć minut.",
     "key": "eddb6d8a"
    },
    {
-    "n": 54,
-    "who": "Antwort",
-    "form": "",
-    "text": "Dziękuję bardzo!",
-    "key": "f3a19623"
-   },
-   {
-    "n": 55,
+    "n": 53,
     "who": "Gegenüber",
     "form": "",
     "text": "Słyszysz? To hejnał!",
     "key": "020cb5e5"
    },
    {
-    "n": 56,
+    "n": 54,
     "who": "Antwort",
     "form": "",
     "text": "Tak, piękny!",
@@ -450,42 +436,42 @@
   "city": "Zakopane",
   "rows": [
    {
-    "n": 57,
+    "n": 55,
     "who": "Gegenüber",
     "form": "",
     "text": "Dobry wieczór! Czy jest rezerwacja?",
     "key": "217824e0"
    },
    {
-    "n": 58,
+    "n": 56,
     "who": "Antwort",
     "form": "",
     "text": "Tak, na dwie noce.",
     "key": "d5dc1976"
    },
    {
-    "n": 59,
+    "n": 57,
     "who": "Gegenüber",
     "form": "",
     "text": "Proszę, oto klucz. Pokój numer siedem.",
     "key": "0540b848"
    },
    {
-    "n": 60,
+    "n": 58,
     "who": "Antwort",
     "form": "",
     "text": "Dziękuję! O której jest śniadanie?",
     "key": "3685d6fc"
    },
    {
-    "n": 61,
+    "n": 59,
     "who": "Gegenüber",
     "form": "",
     "text": "Od siódmej do dziesiątej. Dobranoc!",
     "key": "6cd3505f"
    },
    {
-    "n": 62,
+    "n": 60,
     "who": "Antwort",
     "form": "",
     "text": "Dobranoc!",
@@ -498,42 +484,42 @@
   "city": "Katowice",
   "rows": [
    {
-    "n": 63,
+    "n": 61,
     "who": "Gegenüber",
     "form": "",
     "text": "Dzień dobry wszystkim! Zaczynamy?",
     "key": "fb4a6778"
    },
    {
-    "n": 64,
+    "n": 62,
     "who": "Antwort",
     "form": "",
     "text": "Tak, zaczynamy.",
     "key": "949d9ab1"
    },
    {
-    "n": 65,
+    "n": 63,
     "who": "Gegenüber",
     "form": "",
     "text": "Czy dane są gotowe?",
     "key": "16e5f9e5"
    },
    {
-    "n": 66,
+    "n": 64,
     "who": "Antwort",
     "form": "",
     "text": "Tak, dane są w systemie.",
     "key": "989661a5"
    },
    {
-    "n": 67,
+    "n": 65,
     "who": "Gegenüber",
     "form": "",
     "text": "Świetnie. Następne spotkanie w piątek?",
     "key": "77279d6f"
    },
    {
-    "n": 68,
+    "n": 66,
     "who": "Antwort",
     "form": "",
     "text": "W porządku, zgadzam się.",
@@ -546,42 +532,42 @@
   "city": "Wrocław",
   "rows": [
    {
-    "n": 69,
+    "n": 67,
     "who": "Gegenüber",
     "form": "",
     "text": "Dzień dobry, boli mnie kolano.",
     "key": "6a21c78c"
    },
    {
-    "n": 70,
+    "n": 68,
     "who": "Antwort",
     "form": "",
     "text": "Proszę usiąść. Od kiedy boli?",
     "key": "89463878"
    },
    {
-    "n": 71,
+    "n": 69,
     "who": "Gegenüber",
     "form": "",
     "text": "Od tygodnia. Najbardziej rano.",
     "key": "2e0dac4b"
    },
    {
-    "n": 72,
+    "n": 70,
     "who": "Antwort",
     "form": "",
     "text": "Dobrze. Proszę podnieść nogę.",
     "key": "1f0db92a"
    },
    {
-    "n": 73,
+    "n": 71,
     "who": "Gegenüber",
     "form": "",
     "text": "Au! Tutaj boli.",
     "key": "dd48c3e2"
    },
    {
-    "n": 74,
+    "n": 72,
     "who": "Antwort",
     "form": "",
     "text": "Rozumiem. Zrobimy ćwiczenia.",
@@ -594,56 +580,56 @@
   "city": "W gabinecie",
   "rows": [
    {
-    "n": 75,
+    "n": 73,
     "who": "Gegenüber",
     "form": "",
     "text": "Dzień dobry, mam skierowanie na fizjoterapię.",
     "key": "0780dfae"
    },
    {
-    "n": 76,
+    "n": 74,
     "who": "Antwort",
     "form": "",
     "text": "Dzień dobry, zapraszam. Co pani dolega?",
     "key": "a8c5802d"
    },
    {
-    "n": 77,
+    "n": 75,
     "who": "Gegenüber",
     "form": "",
     "text": "Od miesiąca boli mnie kręgosłup, najbardziej rano.",
     "key": "eac45a67"
    },
    {
-    "n": 78,
+    "n": 76,
     "who": "Antwort",
     "form": "",
     "text": "Rozumiem. Proszę się położyć na brzuchu.",
     "key": "80cdd3db"
    },
    {
-    "n": 79,
+    "n": 77,
     "who": "Gegenüber",
     "form": "",
     "text": "Au, tutaj!",
     "key": "ef8ca666"
    },
    {
-    "n": 80,
+    "n": 78,
     "who": "Antwort",
     "form": "",
     "text": "Czy to boli mocno? W skali od 1 do 10?",
     "key": "29bac1ab"
    },
    {
-    "n": 81,
+    "n": 79,
     "who": "Gegenüber",
     "form": "",
     "text": "Chyba siedem.",
     "key": "dbf4552b"
    },
    {
-    "n": 82,
+    "n": 80,
     "who": "Antwort",
     "form": "",
     "text": "Dobrze. Pokażę pani ćwiczenia do domu.",
@@ -656,56 +642,56 @@
   "city": "Na ratunek!",
   "rows": [
    {
-    "n": 83,
+    "n": 81,
     "who": "Gegenüber",
     "form": "",
     "text": "Dzień dobry. Coś się stało?",
     "key": "ad2e6adf"
    },
    {
-    "n": 84,
+    "n": 82,
     "who": "Antwort",
     "form": "",
     "text": "Tak, ktoś ukradł mi portfel!",
     "key": "37d809ee"
    },
    {
-    "n": 85,
+    "n": 83,
     "who": "Gegenüber",
     "form": "",
     "text": "Kiedy to było?",
     "key": "496624fb"
    },
    {
-    "n": 86,
+    "n": 84,
     "who": "Antwort",
     "form": "",
     "text": "Pięć minut temu, na peronie.",
     "key": "e63d9e35"
    },
    {
-    "n": 87,
+    "n": 85,
     "who": "Gegenüber",
     "form": "",
     "text": "Co było w portfelu?",
     "key": "9cc93910"
    },
    {
-    "n": 88,
+    "n": 86,
     "who": "Antwort",
     "form": "",
     "text": "Dowód osobisty, karta i sto złotych.",
     "key": "0a2054b9"
    },
    {
-    "n": 89,
+    "n": 87,
     "who": "Gegenüber",
     "form": "",
     "text": "Proszę pójść ze mną na komisariat i zgłosić kradzież.",
     "key": "d9457255"
    },
    {
-    "n": 90,
+    "n": 88,
     "who": "Antwort",
     "form": "",
     "text": "Dobrze, dziękuję za pomoc.",
@@ -718,56 +704,56 @@
   "city": "Małe słówka",
   "rows": [
    {
-    "n": 91,
+    "n": 89,
     "who": "Gegenüber",
     "form": "",
     "text": "Przepraszam, czy to miejsce jest wolne?",
     "key": "431a558d"
    },
    {
-    "n": 92,
+    "n": 90,
     "who": "Antwort",
     "form": "",
     "text": "Tak, oczywiście. Proszę.",
     "key": "d1219397"
    },
    {
-    "n": 93,
+    "n": 91,
     "who": "Gegenüber",
     "form": "männlich",
     "text": "Skąd pan jest i dokąd pan jedzie?",
     "key": "674fb6a0"
    },
    {
-    "n": 94,
+    "n": 92,
     "who": "Gegenüber",
     "form": "weiblich",
     "text": "Skąd pani jest i dokąd pani jedzie?",
     "key": "99398282"
    },
    {
-    "n": 95,
+    "n": 93,
     "who": "Antwort",
     "form": "",
     "text": "Jestem z Niemiec, a jadę do Krakowa.",
     "key": "a8b91e19"
    },
    {
-    "n": 96,
+    "n": 94,
     "who": "Gegenüber",
     "form": "männlich",
     "text": "O, Kraków jest piękny! Był pan już tam?",
     "key": "740374a0"
    },
    {
-    "n": 97,
+    "n": 95,
     "who": "Gegenüber",
     "form": "weiblich",
     "text": "O, Kraków jest piękny! Była pani już tam?",
     "key": "da7170b8"
    },
    {
-    "n": 98,
+    "n": 96,
     "who": "Antwort",
     "form": "",
     "text": "Jeszcze nie, ale bardzo się cieszę.",
@@ -780,63 +766,63 @@
   "city": "Czasowniki",
   "rows": [
    {
-    "n": 99,
+    "n": 97,
     "who": "Gegenüber",
     "form": "männlich",
     "text": "Cześć! Co dzisiaj robiłeś?",
     "key": "a1304655"
    },
    {
-    "n": 100,
+    "n": 98,
     "who": "Gegenüber",
     "form": "weiblich",
     "text": "Cześć! Co dzisiaj robiłaś?",
     "key": "dad4cfb9"
    },
    {
-    "n": 101,
+    "n": 99,
     "who": "Antwort",
     "form": "männlich",
     "text": "Rano pracowałem, a potem czytałem książkę.",
     "key": "b6abd05f"
    },
    {
-    "n": 102,
+    "n": 100,
     "who": "Antwort",
     "form": "weiblich",
     "text": "Rano pracowałam, a potem czytałam książkę.",
     "key": "d31891df"
    },
    {
-    "n": 103,
+    "n": 101,
     "who": "Gegenüber",
     "form": "männlich",
     "text": "A jadłeś już kolację?",
     "key": "7a072dac"
    },
    {
-    "n": 104,
+    "n": 102,
     "who": "Gegenüber",
     "form": "weiblich",
     "text": "A jadłaś już kolację?",
     "key": "3e359820"
    },
    {
-    "n": 105,
+    "n": 103,
     "who": "Antwort",
     "form": "",
     "text": "Jeszcze nie. Chcesz iść na pizzę?",
     "key": "f65c57be"
    },
    {
-    "n": 106,
+    "n": 104,
     "who": "Gegenüber",
     "form": "",
     "text": "Chętnie! Wezmę Szymka. Za pół godziny?",
     "key": "a0f45abc"
    },
    {
-    "n": 107,
+    "n": 105,
     "who": "Antwort",
     "form": "",
     "text": "Dobrze, czekam przed domem.",
