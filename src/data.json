@@ -31540,7 +31540,7 @@
    ]
   }
  ],
- "news": [
+ "news": [{"v": "3.9", "date": "2026-11-14", "de": ["Neu: die Tagesrunde – 9 kurze Aufgaben (fällige Wörter, Hören, Schreiben, Satzbau) für Tage mit wenig Zeit. Sie hält deine Serie, und einen verpassten Tag pro Woche verzeiht die Serie jetzt.", "Die Urkunde lässt sich als Bild teilen oder speichern.", "Leichterer Einstieg: In einer neuen Stadt sind die Zusatzübungen erst eingeklappt, Joker und Installations-Hinweis kommen erst, wenn sie nützen."], "en": ["New: the daily round – 9 short tasks (due words, listening, writing, sentence building) for days with little time. It keeps your streak, and the streak now forgives one missed day per week.", "The certificate can be shared or saved as an image.", "Easier start: in a new city the extra exercises are folded away at first; jokers and the install hint appear only once they’re useful."]},
   {
    "v": "3.8",
    "date": "2026-11-06",

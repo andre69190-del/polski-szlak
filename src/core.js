@@ -334,6 +334,9 @@
     o.onboarded = !!(nw.onboarded || ol.onboarded); o.tour = !!(nw.tour || ol.tour); o.letterQuiz = max(nw.letterQuiz, ol.letterQuiz);
     if (ol.plv != null && (nw.plv == null || ol.plv > nw.plv)) o.plv = ol.plv;
     ['active', 'weekXp', 'boss', 'plBest', 'best', 'read'].forEach(function (k) { each(k, max); });
+    /* 3.9 Tagesrunde: der Stand mit dem späteren Tag gewinnt, am selben Tag die längere Serie */
+    var sa = obj(nw.streak), sb = obj(ol.streak);
+    if (sa.last || sb.last) o.streak = (sa.last || '') > (sb.last || '') ? sa : (sb.last || '') > (sa.last || '') ? sb : ((sa.n | 0) >= (sb.n | 0) ? sa : sb);
     /* 3.3 B1-Probeprüfung: bestes Ergebnis, Anzahl Versuche, „bestanden“ bleibt */
     var ea = obj(nw.exam), eb = obj(ol.exam);
     if (Object.keys(ea).length || Object.keys(eb).length) o.exam = { n: max(ea.n, eb.n), best: max(ea.best, eb.best), passed: ea.passed || eb.passed || undefined, last: ea.last || eb.last };
@@ -386,6 +389,26 @@
     if (typeof obj.xp !== 'number' || obj.xp < 0) return false;
     if (!obj.cards || typeof obj.cards !== 'object') return false;
     return true;
+  }
+
+  /* 3.9 Tagesrunde: Serie in Tagen. Ein ausgelassener Tag pro Woche (Montag–Sonntag) bricht die Serie nicht („Pausentag“). */
+  function streakGap(a, b) { return Math.round((parseDay(b) - parseDay(a)) / 86400000); }
+  function streakAdd(sk, d) {
+    sk = sk && sk.last ? { last: sk.last, n: sk.n | 0, fz: sk.fz || '' } : { last: '', n: 0, fz: '' };
+    if (sk.last === d) return sk;
+    var gap = sk.last ? streakGap(sk.last, d) : 99;
+    if (gap === 1) sk.n += 1;
+    else if (gap === 2 && sk.fz !== weekKey(d)) { sk.n += 1; sk.fz = weekKey(d); }
+    else sk.n = 1;
+    sk.last = d; return sk;
+  }
+  /* Angezeigte Serie heute (0, wenn sie gerissen ist; heute noch nicht gespielt zählt nicht als Abbruch) */
+  function streakNow(sk, d) {
+    if (!sk || !sk.last) return 0;
+    var gap = streakGap(sk.last, d);
+    if (gap <= 1) return sk.n | 0;
+    if (gap === 2 && sk.fz !== weekKey(d)) return sk.n | 0;
+    return 0;
   }
 
   /* 3.2 Sicherung: beschädigten Spielstand retten statt verwerfen. Gibt einen gültigen Stand zurück oder null. */
@@ -569,6 +592,6 @@
     duelPlan: duelPlan, duelNewCode: duelNewCode, duelParse: duelParse, duelCheck: duelCheck, duelResultText: duelResultText, duelReadResult: duelReadResult, duelCompare: duelCompare, fmtTime: fmtTime, duelWeight: duelWeight, duelScore: duelScore, duelSign: duelSign, duelName: duelName, rankAdd: rankAdd, rankList: rankList, mergeSave: mergeSave,
     hash: hash, rng: rng, shuffle: shuffle, sample: sample,
     xpForLevel: xpForLevel, levelFromXp: levelFromXp, comboBonus: comboBonus, xpFor: xpFor,
-    shareText: shareText, tokens: tokens, sameSentence: sameSentence, validateSave: validateSave, repairSave: repairSave, saveStats: saveStats, saveWeight: saveWeight, addBackup: addBackup
+    shareText: shareText, tokens: tokens, sameSentence: sameSentence, validateSave: validateSave, streakAdd: streakAdd, streakNow: streakNow, repairSave: repairSave, saveStats: saveStats, saveWeight: saveWeight, addBackup: addBackup
   };
 })(typeof globalThis !== 'undefined' ? globalThis : this);

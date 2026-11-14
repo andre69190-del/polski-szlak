@@ -474,3 +474,18 @@ test('3.3 Szlak 3: 12 Orte nach Szlak 2, je 40 Wörter, Kapitel mit 3 Fragen', (
   r3.forEach(u => { assert.equal(u.words.length, 40); assert.equal(u.read.q.length, 3); assert.ok(DATA.missions[u.id]); });
   assert.ok(DATA.book && DATA.book.prolog && DATA.book.finale);
 });
+
+test('3.9 Tagesrunde: Serie mit einem Pausentag pro Woche', () => {
+  let sk = C.streakAdd(null, '2026-11-09');                 // Mo
+  assert.equal(sk.n, 1);
+  sk = C.streakAdd(sk, '2026-11-10'); assert.equal(sk.n, 2);  // Di
+  sk = C.streakAdd(sk, '2026-11-10'); assert.equal(sk.n, 2);  // gleicher Tag zählt nicht doppelt
+  assert.equal(C.streakNow(sk, '2026-11-11'), 2);            // Mi noch nicht gespielt: Serie steht
+  assert.equal(C.streakNow(sk, '2026-11-12'), 2);            // Do: ein Tag Pause erlaubt
+  sk = C.streakAdd(sk, '2026-11-12'); assert.equal(sk.n, 3); assert.equal(sk.fz, '2026-11-09');
+  sk = C.streakAdd(sk, '2026-11-14'); assert.equal(sk.n, 1);  // zweite Pause in derselben Woche: neu
+  sk = C.streakAdd({ last: '2026-11-15', n: 7, fz: '2026-11-09' }, '2026-11-17'); assert.equal(sk.n, 8); // neue Woche, neuer Pausentag
+  assert.equal(C.streakNow({ last: '2026-11-01', n: 9 }, '2026-11-14'), 0);
+  const m = C.mergeSave({ app: 'polski-szlak', xp: 1, cards: {}, ts: 2, streak: { last: '2026-11-12', n: 3 } }, { app: 'polski-szlak', xp: 1, cards: {}, ts: 1, streak: { last: '2026-11-13', n: 4 } });
+  assert.equal(m.streak.n, 4);
+});

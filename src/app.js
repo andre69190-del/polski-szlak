@@ -112,7 +112,7 @@
       speak_tap: 'Tippe aufs Mikro und sprich', speak_self: 'Sprich laut nach. Wie lief es?', speak_good: 'Gut', speak_retry: 'Nochmal', you_said: 'Erkannt',
       no_mic: 'Spracherkennung ist hier nicht verfügbar. Sprich laut nach und bewerte dich selbst.',
       tts_missing: 'Dein Gerät hat keine polnische Stimme. Der Text bleibt sichtbar.',
-      ob_title: 'Polnisch lernen, Stadt für Stadt.', ob_sub: 'Eine Reise über den Szlak: 12 Städte, echte Gespräche, kurze Runden. Ohne Druck, ohne schlechtes Gewissen.',
+      ob_title: 'Polnisch lernen, Stadt für Stadt.', ob_sub: 'Eine Reise über den Szlak: 36 Orte von A1 bis B1, echte Gespräche, kurze Runden. Ohne Druck, ohne schlechtes Gewissen.',
       ob_why: 'Wofür lernst du?', why_travel: 'Reisen', why_family: 'Familie & Freunde', why_work: 'Arbeit', why_curious: 'Neugier',
       ob_goal: 'An wie vielen Tagen pro Woche willst du üben?', ob_go: 'Los nach Warszawa',
       hear: 'Was hörst du?', choose_meaning: 'Was bedeutet das?', choose_pl: 'Wie sagt man das auf Polnisch?', type_pl: 'Schreib es auf Polnisch', build_pl: 'Bau den Satz', fill: 'Welches Wort fehlt?',
@@ -176,6 +176,9 @@
       sz_done: 'Szlak {r} geschafft!', sz_done_res: 'Auf der Startseite warten deine Urkunde und ein kurzer Check.', sz_cert: 'Urkunde ansehen', sz_check: 'Wiederholungs-Check', sz_check_ok: 'Stark – das sitzt!', sz_check_low: 'Ein paar Wörter wackeln noch – sie kommen jetzt öfter in „Wiederholen“.', sz_print: 'Drucken oder als PDF speichern', sz_cert_h: 'Szlak {r} geschafft', sz_cert_you: 'Du', sz_cert_d: 'hat alle {n} Orte dieser Etappe auf Polnisch gemeistert – mit Szenen, Prüfungen und viel Wiederholung.', sz_cert_note: 'Eine Urkunde der App, kein offizielles Zertifikat – aber ein echter Meilenstein. Deinen Namen trägst du oben ein – er gilt auch fürs Duell.',
       sz_out_1: 'Gratulacje! Du kannst grüßen, bestellen, einkaufen, nach dem Weg fragen und dich vorstellen. Auf Szlak 2 (A2) erzählst du von gestern und morgen, gehst zum Arzt, mietest eine Wohnung – und Ania schickt dir Postkarten. Tipp: Mach vorher den Wiederholungs-Check.', sz_out_2: 'Gratulacje! Du sprichst über Vergangenheit und Zukunft und kommst im Alltag zurecht. Auf Szlak 3 (B1-Einstieg) geht es um Arbeit, Reklamationen, Gefühle und Ämter – und du liest Anias Buch.', sz_out_3: 'Gratulacje! Du hast den Weg zum B1-Einstieg geschafft. Zeit für die B1-Probeprüfung – und für echte Gespräche auf Polnisch.',
       sz_name: 'Name auf der Urkunde',
+      city_all_ex: 'Alle Übungen dieser Stadt anzeigen',
+      dr_title: 'Tagesrunde · 5 Minuten', dr_go: 'Los', dr_done: 'Tagesrunde erledigt', dr_start: 'Jeden Tag eine kurze Runde – fällige Wörter, Hören, Schreiben, ein Satz.', dr_streak: '{n} Tage in Folge', dr_more: 'Weiter so! Ein Tag Pause pro Woche bricht die Serie nicht.', dr_same: 'Heute schon gezählt – morgen geht es weiter.',
+      sz_share: 'Als Bild teilen', sz_share_txt: 'Ich habe Szlak {r} in Polski Szlak geschafft!', sz_saved: 'Bild gespeichert', sz_share_fail: 'Das Bild konnte nicht erstellt werden.',
       vc_diag: 'Ton-Test mit Diagnose'
     },
     en: {
@@ -240,7 +243,7 @@
       speak_tap: 'Tap the mic and speak', speak_self: 'Say it out loud. How did it go?', speak_good: 'Good', speak_retry: 'Again', you_said: 'Heard',
       no_mic: 'Speech recognition isn’t available here. Say it out loud and rate yourself.',
       tts_missing: 'Your device has no Polish voice. The text stays visible.',
-      ob_title: 'Learn Polish, city by city.', ob_sub: 'A journey along the Szlak: 12 cities, real conversations, short rounds. No pressure, no guilt.',
+      ob_title: 'Learn Polish, city by city.', ob_sub: 'A journey along the Szlak: 36 places from A1 to B1, real conversations, short rounds. No pressure, no guilt.',
       ob_why: 'Why are you learning?', why_travel: 'Travel', why_family: 'Family & friends', why_work: 'Work', why_curious: 'Curiosity',
       ob_goal: 'How many days a week do you want to practise?', ob_go: 'Off to Warszawa',
       hear: 'What do you hear?', choose_meaning: 'What does it mean?', choose_pl: 'How do you say it in Polish?', type_pl: 'Write it in Polish', build_pl: 'Build the sentence', fill: 'Which word is missing?',
@@ -304,6 +307,9 @@
       sz_done: 'Szlak {r} completed!', sz_done_res: 'Your certificate and a short check are waiting on the home screen.', sz_cert: 'View certificate', sz_check: 'Review check', sz_check_ok: 'Strong – that has stuck!', sz_check_low: 'A few words are still wobbly – they will now come up more often in “Review”.', sz_print: 'Print or save as PDF', sz_cert_h: 'Szlak {r} completed', sz_cert_you: 'You', sz_cert_d: 'mastered all {n} places of this stage in Polish – with scenes, tests and lots of review.', sz_cert_note: 'A certificate from the app, not an official one – but a real milestone. Enter your name above – it is also used for duels.',
       sz_out_1: 'Gratulacje! You can greet, order, shop, ask the way and introduce yourself. On Szlak 2 (A2) you talk about yesterday and tomorrow, go to the doctor, rent a flat – and Ania sends you postcards. Tip: do the review check first.', sz_out_2: 'Gratulacje! You talk about past and future and get by in everyday life. Szlak 3 (B1 entry) is about work, complaints, feelings and offices – and you read Ania’s book.', sz_out_3: 'Gratulacje! You have made it to B1 entry level. Time for the B1 practice exam – and for real conversations in Polish.',
       sz_name: 'Name on the certificate',
+      city_all_ex: 'Show all exercises for this city',
+      dr_title: 'Daily round · 5 minutes', dr_go: 'Go', dr_done: 'Daily round done', dr_start: 'A short round every day – due words, listening, typing, a sentence.', dr_streak: '{n} days in a row', dr_more: 'Keep it up! One day off per week doesn’t break the streak.', dr_same: 'Already counted today – back tomorrow.',
+      sz_share: 'Share as image', sz_share_txt: 'I completed Szlak {r} in Polski Szlak!', sz_saved: 'Image saved', sz_share_fail: 'The image could not be created.',
       vc_diag: 'Sound test with diagnostics'
     }
   };
@@ -690,7 +696,7 @@
       (alt ? '<button class="btn primary block" id="cta">' + (alt === 'review' ? esc(t('more_review')) + ' · ' + due : blaze(U[pre].trail) + esc(t('more_pre').replace('{c}', U[pre].city))) + '</button><p class="small muted">' + esc(t('more_wait').replace('{c}', u.city)) + '</p>'
         : '<button class="btn primary block" id="cta">' + blaze(u.trail) + esc(t('continue')) + ': ' + esc(u.city) + (step ? ' · ' + esc(t(step)) : '') + '</button>') +
       (step ? '<div class="row small" style="justify-content:space-between"><span class="muted">' + (alt ? '' : esc(t('next_up')) + ': ' + esc(t('step_' + step))) + '</span><button class="btn ghost small" id="cta-city" style="min-height:36px;padding:4px 0">' + esc(t('view_city')) + ' →</button></div>' : '') + '</section>' +
-      szlakCelebrate() +
+      dayBox() + szlakCelebrate() +
       (step === 'wait' ? moreBox(nUnit, pre, preOk, due, alt) : '') +
       storyCard() +
       '<section class="map-wrap card" style="padding:8px">' + mapSeg() + mapSvg() + '</section>' +
@@ -749,6 +755,14 @@
     if (!Object.keys(S.cards).length) return '';
     return '<span class="small week-sure' + (m ? ' good-t' : ' muted') + '">' + esc(m ? t('ws_line').replace('{n}', m) + (lm ? ' · ' + t('ws_last').replace('{n}', lm) : '') : t('ws_none')) + '</span>';
   }
+  /* 3.9 Tagesrunde auf der Startseite: Serie in Tagen, ein Pausentag pro Woche */
+  function dayBox() {
+    if (!Object.keys(S.cards).length) return '';
+    var d = today(), n = C.streakNow(S.streak, d), done = S.streak && S.streak.last === d;
+    return '<section class="card row day-box' + (done ? ' done' : '') + '" style="align-items:center;flex-wrap:nowrap"><span class="day-flame" aria-hidden="true">' + (n ? '🔥' : '✨') + '</span>' +
+      '<div class="stack grow" style="gap:2px"><b>' + esc(done ? t('dr_done') : t('dr_title')) + '</b><span class="small muted">' + esc(n ? t('dr_streak').replace('{n}', n) : t('dr_start')) + '</span></div>' +
+      (done ? '<span class="badge good">✓</span>' : '<button class="btn primary" data-more="dayround">' + esc(t('dr_go')) + '</button>') + '</section>';
+  }
   /* 3.8 Abschluss eines Szlak: Feier, Urkunde, Ausblick, Wiederholungs-Check */
   function szlakDone(r) { var us = szlakUnits(r); return us.length > 0 && us.every(function (i) { return S.boss[U[i].id] || S.skipped[U[i].id]; }); }
   function szlakCelebrate() {
@@ -763,6 +777,29 @@
     }
     return '';
   }
+  /* 3.9 Urkunde als Bild (1080×1350, passt für Messenger und Instagram) – gezeichnet im Browser, nichts geht an einen Server */
+  function certPng(r, us, learned, sure, ds) {
+    return new Promise(function (res, rej) {
+      try {
+        var W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H; var x = cv.getContext('2d');
+        var font = function (w, sz) { return w + ' ' + sz + 'px "Bricolage Grotesque", "Atkinson Hyperlegible", system-ui, sans-serif'; };
+        x.fillStyle = '#faf7f2'; x.fillRect(0, 0, W, H);
+        x.strokeStyle = '#c4122f'; x.lineWidth = 10; x.strokeRect(40, 40, W - 80, H - 80); x.lineWidth = 3; x.strokeRect(62, 62, W - 124, H - 124);
+        x.fillStyle = '#ffffff'; x.fillRect(64, 64, W - 128, 70); x.fillStyle = '#c4122f'; x.fillRect(64, 134, W - 128, 70);
+        x.textAlign = 'center'; x.fillStyle = '#546572'; x.font = font('700', 34); x.fillText('POLSKI SZLAK · CERTYFIKAT', W / 2, 300);
+        x.fillStyle = '#14212b'; x.font = font('800', 92); x.fillText(t('sz_cert_h').replace('{r}', r), W / 2, 430);
+        x.fillStyle = '#c4122f'; x.font = font('700', 44); x.fillText({ 1: 'A1', 2: 'A2', 3: 'B1' }[r] + ' · ' + U[us[0]].city + ' → ' + U[us[us.length - 1]].city, W / 2, 510);
+        x.fillStyle = '#14212b'; x.font = font('800', 84); x.fillText(S.name || t('sz_cert_you'), W / 2, 680);
+        x.fillStyle = '#33424d'; x.font = font('400', 36);
+        var words = t('sz_cert_d').replace('{n}', us.length).split(' '), line = '', y = 760;
+        words.forEach(function (w) { var tl = line ? line + ' ' + w : w; if (x.measureText(tl).width > W - 260) { x.fillText(line, W / 2, y); y += 50; line = w; } else line = tl; }); if (line) x.fillText(line, W / 2, y);
+        var st = [[us.length, t('bk_cities')], [learned, t('bk_words')], [sure, t('sure_ok')]];
+        st.forEach(function (v, i) { var cx = W / 2 + (i - 1) * 290; x.strokeStyle = '#d3dce2'; x.lineWidth = 3; x.strokeRect(cx - 125, 960, 250, 170); x.fillStyle = '#14212b'; x.font = font('800', 72); x.fillText(String(v[0]), cx, 1055); x.fillStyle = '#546572'; x.font = font('400', 30); x.fillText(v[1], cx, 1105); });
+        x.fillStyle = '#546572'; x.font = font('400', 32); x.fillText(ds + ' · polski.arndt-software.de', W / 2, 1220);
+        cv.toBlob(function (b) { if (b) res(b); else rej(new Error('png')); }, 'image/png');
+      } catch (e) { rej(e); }
+    });
+  }
   function renderCert(r) {
     r = +r || 1; var us = szlakUnits(r), ws = []; us.forEach(function (i) { ws = ws.concat(wordsOf(i)); });
     var learned = ws.filter(function (x) { return S.cards[x.id]; }).length, sure = masteredCount(ws), d = (S.szSeen && S.szSeen[r] && S.szSeen[r].d) || today();
@@ -774,11 +811,19 @@
       '<div class="stats3"><div class="stat"><b class="num">' + us.length + '</b><span class="small muted">' + esc(t('bk_cities')) + '</span></div><div class="stat"><b class="num">' + learned + '</b><span class="small muted">' + esc(t('bk_words')) + '</span></div><div class="stat"><b class="num">' + sure + '</b><span class="small muted">' + esc(t('sure_ok')) + '</span></div></div>' +
       '<p class="small muted">' + esc(ds) + '</p><div class="cert-blaze" aria-hidden="true">' + blaze('red') + blaze('blue') + blaze('green') + '</div></div></article>' +
       '<label class="fld no-print">' + esc(t('sz_name')) + '<input type="text" id="cert-name" maxlength="24" autocomplete="name" value="' + esc(S.name || '') + '"></label>' +
-      '<div class="row no-print"><button class="btn primary" id="cert-print">🖨 ' + esc(t('sz_print')) + '</button><button class="btn" data-more="szcheck" data-ui="' + r + '">' + esc(t('sz_check')) + '</button></div><p class="small muted no-print">' + esc(t('sz_cert_note')) + '</p>';
+      '<div class="row no-print"><button class="btn primary" id="cert-share">📤 ' + esc(t('sz_share')) + '</button><button class="btn" id="cert-print">🖨 ' + esc(t('sz_print')) + '</button><button class="btn" data-more="szcheck" data-ui="' + r + '">' + esc(t('sz_check')) + '</button></div><p class="small muted no-print">' + esc(t('sz_cert_note')) + '</p>';
     shell(html);
     document.getElementById('back').onclick = function () { go('home'); };
     document.getElementById('cert-print').onclick = function () { try { window.print(); } catch (e) {} };
     document.getElementById('cert-name').onchange = function () { S.name = C.duelName(this.value); save(); renderCert(r); };
+    document.getElementById('cert-share').onclick = function () {
+      certPng(r, us, learned, sure, ds).then(function (blob) {
+        var name = 'polski-szlak-szlak-' + r + '.png', file = null;
+        try { file = new File([blob], name, { type: 'image/png' }); } catch (e) {}
+        if (file && navigator.canShare && navigator.canShare({ files: [file] })) return navigator.share({ files: [file], text: t('sz_share_txt').replace('{r}', r) + ' ' + SITE }).catch(function () {});
+        var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000); toast(t('sz_saved'));
+      }, function () { toast(t('sz_share_fail')); });
+    };
     document.querySelectorAll('[data-more]').forEach(function (b) { b.onclick = function () { startMode(b.getAttribute('data-more'), +b.getAttribute('data-ui')); }; });
   }
   /* 3.5 „Mehr für heute“: wenn die aktuelle Stadt erst morgen weitergeht */
@@ -844,7 +889,9 @@
           : rp.seen < rp.n ? '<button class="btn primary" data-mode="learn" style="justify-self:start">' + esc(t('ripe_go_learn')) + ' →</button>'
           : nst && nst !== 'wait' && nst !== 'boss' ? '<button class="btn primary" data-mode="' + nst + '" style="justify-self:start">' + esc(t(nst)) + ' →</button>'
           : '<button class="btn" id="ripe-home" style="justify-self:start">' + esc(t('ripe_go_more')) + ' →</button>') + '</section>';
-      html += '<section class="tiles">' +
+      /* 3.9: In einer ganz neuen Stadt (noch kein Wort gelernt) nicht 13 Kacheln auf einmal – erst der eine klare Schritt oben, die übrigen Übungen aufklappbar */
+      var fresh0 = !list.some(function (x) { return S.cards[x.id]; }) && !S.boss[u.id] && !(S.scenes && S.scenes[u.id]) && !(S.read && S.read[u.id] != null);
+      html += (fresh0 ? '<details class="card more-tiles"><summary class="small" style="cursor:pointer;font-weight:700">' + esc(t('city_all_ex')) + '</summary>' : '') + '<section class="tiles">' +
         tileBtn('learn', t('learn'), t('learn_d'), nx('learn')) + tileBtn('scene', t('scene'), t('scene_d'), S.scenes[u.id] ? '<span class="badge good">✓</span>' : nx('scene')) +
         (u.read ? tileBtn('read', t('rd_tile'), t('rd_tile_d'), S.read && S.read[u.id] != null ? '<span class="badge good num">' + S.read[u.id] + '%</span>' : '<span class="badge next">📖</span>') : '') +
         tileBtn('quiz', t('quiz'), t('quiz_d'), nx('quiz')) + tileBtn('listen', t('listen'), t('listen_d')) +
@@ -853,6 +900,7 @@
         tileBtn('speak', t('speak'), t('speak_d')) + tileBtn('chat', t('chat'), t('chat_city_d'), '<span class="badge">Beta</span>') + tileBtn('boss', t('boss'), t('boss_d'), S.boss[u.id] ? '<span class="badge good num">' + S.boss[u.id] + '%</span>' : ready ? nx('boss') : '<span class="badge num">🔒 ' + rp.ripe + '/' + rp.need + '</span>') +
         '</section>';
       if (!S.boss[u.id] && !u.pack && ui < lastRoute()) html += '<button class="btn ghost" id="skip-city" style="justify-self:start">' + esc(t('skip_city')) + ' →</button>';
+      if (fresh0) html += '</details>';
       html += missionBox(u);
     }
     html += '<section class="tip"><span class="eyebrow">' + esc(t('tip')) + '</span><p>' + esc(L(u.tip)) + '</p></section>' + radioBox(u) +
@@ -1191,7 +1239,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '3.8', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '3.9', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<textarea maxlength="1000" rows="3" aria-label="' + esc(t('rep')) + '" placeholder="' + esc(t('rep_ph')) + '"></textarea>' +
@@ -1613,7 +1661,7 @@
   window.addEventListener('appinstalled', function () { instEvt = null; S.instHint = true; save(); refreshInstallBox(); });
   /* Einmalig 2 Sekunden einblenden, nicht in der installierten App, nicht während der Einstufung beim ersten Start */
   function installHint() {
-    if (S.instHint || !S.onboarded || isStandalone()) return;
+    if (S.instHint || !S.onboarded || isStandalone() || !hasProgress(S) || G) return;   /* 3.9: erst nach der ersten Runde, nie mitten im Spiel */
     S.instHint = true; save();
     var el = document.createElement('button'); el.className = 'inst-hint'; el.type = 'button';
     el.textContent = '📲 ' + t('inst_hint'); el.onclick = function () { el.remove(); doInstall(); };
@@ -1825,6 +1873,19 @@
     if (mode === 'cloze') return runGame({ title: t('cloze'), qs: C.shuffle(u.sentences, R).map(function (s) { return qCloze(s, list); }), unit: ui });
     if (mode === 'speak') return runGame({ title: t('speak'), qs: u.sentences.map(qSpeak), unit: ui });
     if (mode === 'wait') return go('city', ui);
+    /* 3.9 Tagesrunde (ca. 5 Minuten): fällige Wörter, eine Hörfrage, eine Schreibfrage, ein Satz zum Bauen */
+    if (mode === 'dayround') {
+      var dd = today(), known = allWords().filter(function (x) { return S.cards[x.id]; });
+      if (known.length < 4) { toast(t('learn_first')); return startMode('learn', nextUnit()); }
+      var dueW = known.filter(function (x) { return C.isDue(S.cards[x.id], dd); });
+      var base = pickWeighted(dueW.length >= 4 ? dueW : known, 6, function (x) { var c = S.cards[x.id]; return (C.isDue(c, dd) ? 3 : 1) * (C.MASTERED_BOX + 1 - Math.min(c.box | 0, C.MASTERED_BOX)); });
+      var qd = mixedFor(base, poolOpen().concat(known), base.length);
+      var rest = known.filter(function (x) { return base.indexOf(x) < 0; }), lw = rest.length ? rest[Math.floor(R() * rest.length)] : base[0];
+      qd.push(qListen(lw, known));
+      var tw = pickWeighted(known, 1, function (x) { return C.MASTERED_BOX + 1 - Math.min(S.cards[x.id].box | 0, C.MASTERED_BOX); })[0], tq = qType(tw); tq.forceWrite = true; qd.push(tq);
+      var cu = U[nextUnit()]; if (cu && cu.sentences && cu.sentences.length) qd.push(qBuild(cu.sentences[Math.floor(R() * cu.sentences.length)]));
+      return runGame({ title: t('dr_title'), qs: qd, dayround: true });
+    }
     /* 3.8 Wiederholungs-Check nach einem Szlak: 20 gemischte Wörter aus allen Städten dieses Szlak */
     if (mode === 'szcheck') {
       var rr = ui || 1, pc = []; szlakUnits(rr).forEach(function (i) { pc = pc.concat(wordsOf(i).filter(function (x) { return S.cards[x.id]; })); });
@@ -2143,7 +2204,7 @@
     }, 1000);
   }
   function renderJokers(q) {
-    var jk = document.getElementById('jk'); if (!jk || G.players || G.cfg.placement || G.cfg.duel) return;
+    var jk = document.getElementById('jk'); if (!jk || G.players || G.cfg.placement || G.cfg.duel || S.xp < 50) return;   /* 3.9: Joker erst nach der ersten Runde, nicht schon beim allerersten Wort */
     var J = S.jokers, h = '';
     if (q.type === 'mc' && q.opts && q.opts.length >= 3 && J.five0 > 0) h += '<button class="chip" id="j5050" title="' + esc(t('jokers_d')) + '">' + esc(t('j_5050')) + ' <span class="num muted">' + J.five0 + '</span></button>';
     if (q.type === 'type' && (S.input || 'write') === 'write' && J.hint > 0) h += '<button class="chip" id="jhint" title="' + esc(t('jokers_d')) + '">' + esc(t('j_hint')) + ' <span class="num muted">' + J.hint + '</span></button>';
@@ -2386,6 +2447,10 @@
     var total = g.right + g.wrong, pct = total ? Math.round(g.right / total * 100) : 0, extras = '', shareTxt = '', party = false;
     if (!g.players) { addXp(g.xp); if (total >= 3 || g.cfg.timer) markActive(); }
     if (g.cfg.daily) { S.daily[g.cfg.daily] = { score: g.right, results: g.results }; }
+    if (g.cfg.dayround && g.i >= g.qs.length - 1) {
+      var was = C.streakNow(S.streak, today()); S.streak = C.streakAdd(S.streak, today());
+      extras += '<div class="banner pop"><strong>🔥 ' + esc(t('dr_streak').replace('{n}', S.streak.n)) + '</strong><span>' + esc(S.streak.n > was ? t('dr_more') : t('dr_same')) + '</span></div>';
+    }
     if (g.cfg.szcheck) { S.szCheck = S.szCheck || {}; S.szCheck[g.cfg.szcheck] = Math.max(S.szCheck[g.cfg.szcheck] || 0, pct); extras += '<div class="banner pop"><strong>' + esc(t('sz_check')) + ': ' + pct + ' %</strong><span>' + esc(pct >= 80 ? t('sz_check_ok') : t('sz_check_low')) + '</span></div>'; }
     if (g.cfg.survival) { S.best = S.best || {}; if (g.right > (S.best.survival || 0)) { S.best.survival = g.right; extras += '<div class="banner pop"><strong>' + esc(t('best')) + ': ' + g.right + '</strong></div>'; } }
     if (g.cfg.boss) {

@@ -1,5 +1,14 @@
 # Polski Szlak – Änderungsprotokoll
 
+## 3.9 · 14.11.2026 · Tagesrunde, Urkunde als Bild, leichterer Einstieg
+
+- **Tagesrunde** (`dayround`, Karte `dayBox` auf der Startseite): 6 fällige Wörter (gewichtet), 1 Hörübung, 1 Schreibaufgabe, 1 Satzbau aus der aktuellen Stadt. Ergebnis zählt für die Serie.
+- **Serie mit freiem Tag:** `core.streakAdd/streakNow/streakGap` – ein verpasster Tag pro Kalenderwoche bricht die Serie nicht (`fz` = Wochenschlüssel). Tests in core.test.js.
+- **Urkunde als Bild** (`certPng`): 1080×1350-PNG im Browser gezeichnet, Teilen über das Teilen-Menü des Handys, sonst Download. Nichts geht an einen Server.
+- **Erste 10 Minuten:** neue Stadt ohne Fortschritt zeigt nur „Weiter“, die übrigen Übungen eingeklappt („Alle Übungen dieser Stadt“); Joker erst ab 50 XP; Installations-Hinweis erst nach der ersten Runde; Willkommenstext nennt 36 Orte A1–B1.
+- **Leselisten für Aufnahmen:** `tools/reading_list.py` → `docs/aufnahmen/paket1_*` (107 Sätze, 16 Städte, Formen aufgelöst, Audio-Schlüssel im Manifest).
+- Service Worker Cache v3-9.
+
 ## 3.8 · 06.11.2026 · Szlak-Abschluss: Urkunde und Wiederholungs-Check
 
 - Anlass: Eine Lernende hat Szlak 1 fast geschafft; der Übergang zu Szlak 2 soll motivieren.

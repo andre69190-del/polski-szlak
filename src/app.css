@@ -360,3 +360,5 @@ a.ext { font-weight: 700; color: var(--ink); }
 body.in-play .seo-about { display: none; }
 @media (display-mode: standalone) { .seo-about { display: none; } }
 @media print { .seo-about { display: none !important; } }
+.more-tiles > .tiles { margin-top: 12px; }
+.day-box { gap: 12px; } .day-box .day-flame { font-size: 1.8rem; } .day-box.done { border-color: var(--good); }

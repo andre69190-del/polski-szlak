@@ -193,7 +193,7 @@ with sync_playwright() as p:
     page.locator('[data-tu]').nth(1).click(); page.wait_for_selector('.city-head')
     (ok if 'szlak 2' in page.inner_text('.city-head').lower() else bad)('Giżycko zeigt Szlak 2')
     if page.locator('#open-city').count():
-        page.click('#open-city'); page.wait_for_selector('.tiles [data-mode="learn"]'); ok('Gesperrte Stadt per „Trotzdem öffnen“ lernbar')
+        page.click('#open-city'); page.wait_for_selector('.ripe [data-mode="learn"]'); ok('Gesperrte Stadt per „Trotzdem öffnen“ lernbar')
     else: bad('„Trotzdem öffnen“ fehlt')
     page.click('#back'); page.wait_for_selector('[data-tu]'); ok('Zurück von der Stadt ins Thema')
     page.locator('[data-tu]').nth(2).click(); page.wait_for_selector('.city-head')
@@ -256,7 +256,7 @@ with sync_playwright() as p:
     # 3.1.2: übersprungene Stadt bleibt Ziel des Weiter-Knopfs, Prüfung erst nach Festigen
     page.evaluate("() => { const s = window.PSApp.state(); s._bk = JSON.stringify({b: s.boss, k: s.skipped, u: s.unlocked}); s.boss = {}; s.skipped = { waw: true, lod: true }; s.unlocked = 3; window.PSApp.go('home'); }")
     (ok if 'Warszawa' in page.inner_text('#cta') else bad)('Weiter führt zur übersprungenen Stadt Warszawa')
-    page.evaluate("() => window.PSApp.go('city', 2)"); page.locator('.tiles [data-mode="boss"]').click(); page.wait_for_timeout(200)
+    page.evaluate("() => window.PSApp.go('city', 2)"); (ok if page.locator('details.more-tiles').count() == 1 else bad)('Neue Stadt: übrige Übungen eingeklappt'); page.evaluate("() => document.querySelectorAll('details.more-tiles').forEach(d => d.open = true)"); page.locator('.tiles [data-mode="boss"]').click(); page.wait_for_timeout(200)
     (ok if not page.locator('.game').count() else bad)('Stadtprüfung vor dem Festigen gesperrt')
     page.evaluate("() => { const s = window.PSApp.state(); const o = JSON.parse(s._bk); s.boss = o.b; s.skipped = o.k; s.unlocked = o.u; delete s._bk; }")
 
@@ -519,9 +519,24 @@ with sync_playwright() as p:
     (ok if 'Szlak 1 geschafft' in cp.inner_text('.cert') and '12' in cp.inner_text('.cert') else bad)('Urkunde Szlak 1')
     cp.fill('#cert-name', 'Lena'); cp.dispatch_event('#cert-name', 'change'); cp.wait_for_timeout(200)
     (ok if 'Lena' in cp.inner_text('.cert') else bad)('Name auf der Urkunde')
+    with cp.expect_download() as dl: cp.click('#cert-share')
+    import tempfile as _tf2; pth = _tf2.mktemp(suffix='.png'); dl.value.save_as(pth); hdr = open(pth, 'rb').read(24)
+    (ok if hdr[:8] == b'\x89PNG\r\n\x1a\n' and int.from_bytes(hdr[16:20], 'big') == 1080 else bad)('Urkunde als Bild (PNG 1080 px)')
     cp.click('.no-print [data-more="szcheck"]'); cp.wait_for_timeout(300)
     (ok if cp.evaluate("() => { const g = window.PSApp.game(); return g && g.qs.length; }") == 20 else bad)('Wiederholungs-Check: 20 Fragen')
     cx2.close()
+
+    # 3.9 Tagesrunde mit Serie
+    dx = b.new_context(); dp = dx.new_page(); dp.on('pageerror', lambda e: errors.append(str(e))); dp.goto(URL); dp.wait_for_selector('#app')
+    dp.evaluate("() => { const s = { app: 'polski-szlak', v: 1, base: 'de', onboarded: true, tour: true, xp: 300, cards: {}, unlocked: 1, boss: { waw: 80 }, appVer: '3.9', seenVer: '3.9' }; for (let i = 0; i < 18; i++) s.cards['waw:' + i] = { box: 2, seen: 3, due: '2000-01-01' }; localStorage.setItem('polski_szlak_v1', JSON.stringify(s)); }")
+    dp.reload(); dp.wait_for_selector('.day-box')
+    dp.click('.day-box [data-more="dayround"]'); dp.wait_for_timeout(300)
+    nq = dp.evaluate("() => window.PSApp.game() && window.PSApp.game().qs.length")
+    (ok if nq and 8 <= nq <= 10 else bad)('Tagesrunde: etwa 9 Fragen (%s)' % nq)
+    (ok if play_through(dp) and '1 Tage in Folge' in dp.inner_text('.result') else bad)('Tagesrunde: Serie startet mit 1')
+    dp.evaluate("() => window.PSApp.go('home')"); dp.wait_for_selector('.day-box')
+    (ok if 'erledigt' in dp.inner_text('.day-box') else bad)('Startseite: Tagesrunde erledigt')
+    dx.close()
 
     (ok if not OPTQ else bad)('Antwortoptionen eindeutig in allen Modi' + ('' if not OPTQ else ': ' + ' | '.join(OPTQ[:3])))
     real = [e for e in errors if 'speechSynthesis' not in e and 'supabase' not in e and 'Failed to load resource' not in e and 'CORS' not in e]
