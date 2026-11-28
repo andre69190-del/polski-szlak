@@ -22,7 +22,7 @@ for fn in sys.argv[1:]:
         for k, ok in items:
             if k not in state or state[k][0] <= t: state[k] = (t, ok, who)
 def keys(u):
-    i = u['id']; ks = ['w:%s:%d' % (i, n) for n in range(len(u['words']))] + ['s:%s:%d' % (i, n) for n in range(len(u['sentences']))]
+    i = u['id']; ks = ['w:%s:%d' % (i, n) for n in range(len(u['words'])) if n not in (u.get('off') or [])] + ['s:%s:%d' % (i, n) for n in range(len(u['sentences']))]
     for si, st in enumerate((u.get('scene') or {}).get('steps', [])):
         ks.append('sc:%s:%d:n' % (i, si)); ks += ['sc:%s:%d:%d' % (i, si, oi) for oi in range(len(st['opts']))]
     if u.get('read'): ks += ['r:%s:%d' % (i, n) for n in range(len(u['read']['lines']))] + ['rq:%s:%d' % (i, n) for n in range(len(u['read']['q']))]

@@ -1,5 +1,11 @@
 # Polski Szlak – Änderungsprotokoll
 
+## 3.14 · 28.11.2026 · Malbork: nützlichere Wörter
+
+- Anlass: „Wozu braucht man die Kreuzritter?“ – Krzyżacy, zbroja, rycerz, król, królowa werden **ausgemustert** (`units[].off`): Sie bleiben an ihrer Position in den Daten (Fortschritt hängt an `Stadt:Position`, progress_lock bleibt grün), erscheinen aber nicht mehr in Lernen, Wiederholung, Reife, Übersicht und Prüfmodus. Neu hinten angehängt: audioprzewodnik, godziny otwarcia, czynne, nieczynne, szatnia. Satz „Zamek zbudowali Krzyżacy …“ ersetzt durch „Jakie są godziny otwarcia zamku?“.
+- `core.cityRipe/nextStep` mit `off` (Test in core.test.js); `review_apply.py` zählt ausgemusterte Wörter nicht mit.
+- Tondateien für die neuen Wörter und den Satz (Piper neu installiert). Service Worker Cache v3-14.
+
 ## 3.13 · 28.11.2026 · Sätze von Anfang an, iPhone-Ton trotz Stummschalter
 
 - Anlass: „Bisher immer nur einzelne Wörter“ – Sätze kamen erst im vierten Schritt (Satzbau). Jetzt endet jede Lernrunde mit zwei Sätzen der Stadt, die möglichst die neuen Wörter enthalten (`learnSentences`): Satzkarte (anhören, mitlesen) + Satzbau. Karten ohne Wort-ID verändern keine Lernkarten.

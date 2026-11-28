@@ -154,13 +154,14 @@
   var STEPS = ['learn', 'scene', 'quiz', 'build'];
   /* Reife einer Stadt: wie viele ihrer n Wörter gesehen sind und an zwei Tagen saßen (Box ≥ 2) */
   var RIPE_BOX = 2, RIPE_SHARE = 1;   /* 3.1.2: ALLE Wörter einer Stadt müssen an zwei Tagen gesessen haben (Wunsch des Nutzers) */
-  function cityRipe(st, uid, n) {
-    var seen = 0, ripe = 0, cards = st.cards || {};
-    for (var i = 0; i < n; i++) { var c = cards[uid + ':' + i]; if (c) { seen++; if (c.box >= RIPE_BOX) ripe++; } }
-    return { n: n, seen: seen, ripe: ripe, need: Math.ceil(n * RIPE_SHARE) };
+  /* 3.14: off = Positionen ausgemusterter Wörter (bleiben in den Daten, damit der Fortschritt an den Positionen hängt, zählen aber nicht mehr) */
+  function cityRipe(st, uid, n, off) {
+    var seen = 0, ripe = 0, cards = st.cards || {}, k = 0;
+    for (var i = 0; i < n; i++) { if (off && off.indexOf(i) >= 0) continue; k++; var c = cards[uid + ':' + i]; if (c) { seen++; if (c.box >= RIPE_BOX) ripe++; } }
+    return { n: k, seen: seen, ripe: ripe, need: Math.ceil(k * RIPE_SHARE) };
   }
   /* n = Wortzahl der Stadt; ohne n entfällt die Reife-Bremse vor der Prüfung */
-  function nextStep(st, uid, n) {
+  function nextStep(st, uid, n, off) {
     var d = (st.done && st.done[uid]) || {};
     if (st.boss && st.boss[uid]) return null;
     for (var i = 0; i < STEPS.length; i++) {
@@ -168,8 +169,8 @@
       if (m === 'scene' ? !(st.scenes && st.scenes[uid]) : !d[m]) return m;
     }
     if (n) {
-      var r = cityRipe(st, uid, n);
-      if (r.seen < n) return 'learn';
+      var r = cityRipe(st, uid, n, off);
+      if (r.seen < r.n) return 'learn';
       if (r.ripe < r.need) return 'ripen';
     }
     return 'boss';

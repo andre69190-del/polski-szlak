@@ -4992,6 +4992,31 @@
      "zbudować",
      "bauen (vollendet)",
      "to build (perfective)"
+    ],
+    [
+     "audioprzewodnik",
+     "Audioguide",
+     "audio guide"
+    ],
+    [
+     "godziny otwarcia",
+     "Öffnungszeiten",
+     "opening hours"
+    ],
+    [
+     "czynne",
+     "geöffnet (Schild)",
+     "open (sign)"
+    ],
+    [
+     "nieczynne",
+     "geschlossen (Schild)",
+     "closed (sign)"
+    ],
+    [
+     "szatnia",
+     "Garderobe",
+     "cloakroom"
     ]
    ],
    "sentences": [
@@ -5016,9 +5041,9 @@
      "Unfortunately, it is not allowed inside."
     ],
     [
-     "Zamek zbudowali Krzyżacy w średniowieczu.",
-     "Die Burg haben die Kreuzritter im Mittelalter gebaut.",
-     "The Teutonic Knights built the castle in the Middle Ages."
+     "Jakie są godziny otwarcia zamku?",
+     "Wie sind die Öffnungszeiten der Burg?",
+     "What are the castle’s opening hours?"
     ],
     [
      "Przewodnik mówił bardzo ciekawie.",
@@ -5247,7 +5272,14 @@
       ]
      }
     ]
-   }
+   },
+   "off": [
+    0,
+    9,
+    11,
+    12,
+    13
+   ]
   },
   {
    "id": "giz",
@@ -35135,6 +35167,16 @@
   }
  ],
  "news": [
+  {
+   "v": "3.14",
+   "date": "2026-11-28",
+   "de": [
+    "Malbork mit alltagstauglicheren Wörtern: statt Kreuzritter, Rüstung, Ritter, König und Königin jetzt Audioguide, Öffnungszeiten, „czynne“/„nieczynne“ (geöffnet/geschlossen auf Schildern) und Garderobe. Schon Gelerntes bleibt erhalten."
+   ],
+   "en": [
+    "Malbork with more everyday words: instead of Teutonic Knights, armour, knight, king and queen you now learn audio guide, opening hours, “czynne”/“nieczynne” (open/closed on signs) and cloakroom. Everything you’ve learnt is kept."
+   ]
+  },
   {
    "v": "3.13",
    "date": "2026-11-28",

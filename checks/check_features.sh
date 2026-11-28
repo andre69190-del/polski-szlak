@@ -118,6 +118,7 @@ chk "3.11 Weg zu B1" "function b1Box"
 chk "3.12 Hördialoge Szlak 1 und 2 (nachgeladen)" "data-dialogi.json"
 chk "3.13 iPhone-Ton trotz Stummschalter" "function iosUnlock"
 chk "3.13 Sätze schon in jeder Lernrunde" "function learnSentences"
+chk "3.14 ausgemusterte Wörter" "function isOff"
 [ -f sw.js ] && echo "  [OK] sw.js vorhanden" || { echo "  [!!] sw.js fehlt"; fail=1; }
 [ -f manifest.json ] && echo "  [OK] manifest.json vorhanden" || { echo "  [!!] manifest.json fehlt"; fail=1; }
 [ $fail -eq 0 ] && echo PASS || echo FAIL

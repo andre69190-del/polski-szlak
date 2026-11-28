@@ -405,11 +405,12 @@
   /* ---------- Karten / Wörter ---------- */
   function allWords() {
     var out = [];
-    U.forEach(function (u, ui) { u.words.forEach(function (w, i) { out.push({ id: u.id + ':' + i, w: w, u: ui }); }); });
+    U.forEach(function (u, ui) { u.words.forEach(function (w, i) { if (!isOff(u, i)) out.push({ id: u.id + ':' + i, w: w, u: ui }); }); });
     S.custom.forEach(function (w, i) { out.push({ id: 'my:' + i, w: w, u: -1 }); });
     return out;
   }
-  function wordsOf(ui) { return U[ui].words.map(function (w, i) { return { id: U[ui].id + ':' + i, w: w, u: ui }; }); }
+  function isOff(u, i) { return !!(u.off && u.off.indexOf(i) >= 0); }
+  function wordsOf(ui) { var u = U[ui]; return u.words.map(function (w, i) { return { id: u.id + ':' + i, w: w, u: ui }; }).filter(function (x, i) { return !isOff(u, i); }); }
   function byId(id) { var a = allWords(); for (var i = 0; i < a.length; i++) if (a[i].id === id) return a[i]; return null; }
   function masteredCount(list) { return (list || allWords()).filter(function (x) { var c = S.cards[x.id]; return c && c.box >= C.MASTERED_BOX; }).length; }
   function dueList() { var d = today(); return allWords().filter(function (x) { return C.isDue(S.cards[x.id], d); }); }
@@ -418,7 +419,7 @@
   /* Wörter der Stadt, die heute zum Festigen fällig sind (noch nicht an zwei Tagen gesessen) */
   function ripenList(ui) { var d = today(); return wordsOf(ui).filter(function (x) { var c = S.cards[x.id]; return c && c.box < 2 && C.isDue(c, d); }); }
   /* Nächster Schritt einer Stadt; 'ripen' ohne fällige Wörter wird zu 'wait' (morgen geht es weiter) */
-  function cityStep(ui) { var s = C.nextStep(S, U[ui].id, U[ui].words.length); return s === 'ripen' && !ripenList(ui).length ? 'wait' : s; }
+  function cityStep(ui) { var s = C.nextStep(S, U[ui].id, U[ui].words.length, U[ui].off); return s === 'ripen' && !ripenList(ui).length ? 'wait' : s; }
   /* 3.1.2: „Weiter“ führt immer zur ersten Stadt ohne bestandene Prüfung – übersprungene Städte zählen nicht als geschafft */
   function nextUnit() { var ri = routeIdx(); for (var k = 0; k < ri.length; k++) { var i = ri[k]; if (isOpen(i) && !S.boss[U[i].id]) return i; } return Math.min(S.unlocked, lastRoute()); }
   function poolOpen() { var p = []; openUnits().forEach(function (ui) { p = p.concat(wordsOf(ui)); }); return p; }
@@ -922,7 +923,7 @@
       html += '<section class="card stack"><b>' + esc(t('locked')) + '</b><button class="btn primary" data-mode="boss">' + esc(t('test_out')) + '</button><button class="btn" id="skip-city">' + esc(t('skip_city')) + '</button><p class="small muted">' + esc(t('skip_city_d')) + '</p>' +
         '<button class="btn ghost" id="open-city" style="justify-self:start">' + esc(t('open_city')) + '</button><p class="small muted">' + esc(t('open_city_d')) + '</p></section>';
     } else {
-      var nst = cityStep(ui), rp = C.cityRipe(S, u.id, list.length), ready = S.boss[u.id] || (rp.seen >= rp.n && rp.ripe >= rp.need), nx = function (k) { return k === nst ? '<span class="badge next">' + esc(t('next_up')) + '</span>' : ''; };
+      var nst = cityStep(ui), rp = C.cityRipe(S, u.id, u.words.length, u.off), ready = S.boss[u.id] || (rp.seen >= rp.n && rp.ripe >= rp.need), nx = function (k) { return k === nst ? '<span class="badge next">' + esc(t('next_up')) + '</span>' : ''; };
       if (!S.boss[u.id]) html += '<section class="card stack ripe"><div class="row" style="justify-content:space-between"><span class="eyebrow">' + esc(t('ripe_title')) + '</span><span class="small num">' + rp.ripe + '/' + rp.need + '</span></div>' +
         '<div class="bar"><i style="width:' + Math.min(100, rp.ripe / rp.need * 100) + '%"></i></div><p class="small muted">' + esc(ready ? t('ripe_ok') : rp.seen < rp.n ? t('ripe_learn').replace('{n}', rp.n - rp.seen) : nst === 'wait' ? t('ripe_wait') : t('ripe_d')) + '</p>' +
         /* 3.5.1: Die Karte zeigt immer einen klaren nächsten Schritt (vorher sah sie nur anklickbar aus) */
@@ -1149,7 +1150,7 @@
   function b1Stats() {
     if (RAW.unitsLazy) return null;
     var us = U.filter(function (u) { return !u.pack; }), words = 0, sure = 0, cities = 0, sc = 0, scN = 0;
-    us.forEach(function (u) { u.words.forEach(function (w, i) { words++; var c = S.cards[u.id + ':' + i]; if (c && c.box >= C.MASTERED_BOX) sure++; });
+    us.forEach(function (u) { u.words.forEach(function (w, i) { if (isOff(u, i)) return; words++; var c = S.cards[u.id + ':' + i]; if (c && c.box >= C.MASTERED_BOX) sure++; });
       if (S.boss[u.id] || S.skipped[u.id]) cities++; if (u.scene) { scN++; if (S.scenes && S.scenes[u.id]) sc++; } });
     var sum = function (o, keys) { return keys.reduce(function (a, k) { return a + Math.min(100, +(o && o[k]) || 0); }, 0); };
     var lis = us.filter(function (u) { return u.listen || u.dl; }).map(function (u) { return u.id; }), rds = us.filter(function (u) { return u.read; }).map(function (u) { return u.id; });
@@ -1456,7 +1457,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '3.13', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '3.14', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<textarea maxlength="1000" rows="3" aria-label="' + esc(t('rep')) + '" placeholder="' + esc(t('rep_ph')) + '"></textarea>' +
@@ -3262,7 +3263,7 @@
     function add(k, sec, pl, de, en, note) { it.push({ k: k, sec: sec, pl: rvShow(pl), de: de ? rvShow(de) : '', en: en ? rvShow(en) : '', note: note || '', r: rvR }); }
     var rvR = 1;
     R0.units.forEach(function (u) { rvR = u.pack ? 2 : (u.r || 1);
-      u.words.forEach(function (w, i) { add('w:' + u.id + ':' + i, 'w', w[0], w[1], w[2], u.city); });
+      u.words.forEach(function (w, i) { if (!isOff(u, i)) add('w:' + u.id + ':' + i, 'w', w[0], w[1], w[2], u.city); });
       u.sentences.forEach(function (s, i) { add('s:' + u.id + ':' + i, 's', s[0], s[1], s[2], u.city); });
       if (u.read) {
         u.read.lines.forEach(function (l, i) { add('r:' + u.id + ':' + i, 'rd', l.pl, l.tr[0], l.tr[1], u.city + ' · ' + L(u.read.t)); });

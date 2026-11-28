@@ -497,3 +497,12 @@ test('mergeSave: Schreibwerkstatt behält das beste Ergebnis', () => {
   const m = C.mergeSave(a, b);
   assert.equal(m.write.ogrz.best, 80); assert.equal(m.write.ogrz.n, 3); assert.equal(m.write.ogrz.txt, 'neu'); assert.equal(m.write.ogrz.ai, 80); assert.equal(m.write.hotel.best, 60);
 });
+
+test('cityRipe/nextStep: ausgemusterte Wörter zählen nicht mit', () => {
+  const st = { cards: {}, done: { mal: { learn: 1, quiz: 1, build: 1 } }, scenes: { mal: true } };
+  for (let i = 0; i < 5; i++) if (i !== 1) st.cards['mal:' + i] = { box: 2, seen: 3 };
+  const r = C.cityRipe(st, 'mal', 5, [1]);
+  assert.equal(r.n, 4); assert.equal(r.seen, 4); assert.equal(r.ripe, 4);
+  assert.equal(C.nextStep(st, 'mal', 5, [1]), 'boss');
+  assert.equal(C.nextStep(st, 'mal', 5), 'learn');
+});
