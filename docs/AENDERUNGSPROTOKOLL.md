@@ -1,5 +1,11 @@
 # Polski Szlak – Änderungsprotokoll
 
+## 3.13 · 28.11.2026 · Sätze von Anfang an, iPhone-Ton trotz Stummschalter
+
+- Anlass: „Bisher immer nur einzelne Wörter“ – Sätze kamen erst im vierten Schritt (Satzbau). Jetzt endet jede Lernrunde mit zwei Sätzen der Stadt, die möglichst die neuen Wörter enthalten (`learnSentences`): Satzkarte (anhören, mitlesen) + Satzbau. Karten ohne Wort-ID verändern keine Lernkarten.
+- Anlass: Auf dem iPhone war bei Stummschalter nichts zu hören (andere Apps spielen trotzdem). iOS schaltet die Gerätestimme (speechSynthesis) wie Klingeltöne stumm, Medien (`<audio>`) nicht. Neu: `iosUnlock()` spielt im Fingertipp einen 0,1-s-Stillton über ein `<audio>`-Element (beim ersten Tipp und vor jeder Gerätestimme), zusätzlich `navigator.audioSession.type = 'playback'` schon beim Start. Auf Apple-Geräten einmalig Standardstimme Gosia (Tondateien sind Medien und daher nie stumm); eigene Wahl bleibt (`S.vsrcAuto`). Hinweis 🔕 in Ich → Stimme bei Gerätestimme.
+- Tests: iPhone-Simulation (Audio-Sitzung, Stillton, Standardstimme), Lernrunde mit 2 Sätzen. Service Worker Cache v3-13.
+
 ## 3.12 · 14.11.2026 · Hördialoge in allen Orten
 
 - 24 neue Gespräche: Szlak 1 (A1, 6–7 Zeilen, Gegenwart) und Szlak 2 (A2, Vergangenheit/Zukunft), je drei Fragen. Inhalte `content/sluchanie/dialogs12.py`.

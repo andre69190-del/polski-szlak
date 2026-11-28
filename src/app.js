@@ -176,7 +176,7 @@
       ex_title: 'B1-Probeprüfung', ex_tile_d: 'Fünf Teile wie die echte Prüfung – ohne Stress', ex_start_btn: 'Zur B1-Probeprüfung', ex_intro: 'Wie weit bist du auf dem Weg zu B1? Die Probeprüfung hat fünf Teile wie die staatliche Prüfung – nur kürzer, ohne Zeitdruck und mit Rückmeldung sofort. Jedes Mal kommen andere Aufgaben.', ex_p_listen: 'Hören', ex_p_gram: 'Grammatik', ex_p_read: 'Lesen', ex_p_write: 'Schreiben', ex_p_speak: 'Sprechen', ex_pd_listen: '5 Sätze hören und verstehen', ex_pd_gram: '6 Lücken mit der richtigen Form', ex_pd_read: 'ein kurzer Text mit Fragen', ex_pd_write: 'eine kurze Nachricht oder E-Mail', ex_pd_speak: 'eine Minute frei sprechen', ex_note: 'Bestanden: im Schnitt mindestens 60 % und jeder Teil mindestens 50 %. Dauer etwa 15 Minuten.', ex_passed_once: 'schon bestanden', ex_tries: 'Versuche', ex_go: 'Los geht’s', ex_l_ask: 'Hör zu: Was bedeutet der Satz?', ex_g_ask: 'Welche Form passt in die Lücke?', ex_words: 'Wörter',
       ex_w_len: 'mindestens 30 Wörter', ex_w_hi: 'Anrede (z. B. Dzień dobry, Cześć, Szanowni Państwo)', ex_w_ask: 'eine Frage oder Bitte', ex_w_bye: 'Gruß am Ende (z. B. Pozdrawiam)', ex_w_gram: 'Vergangenheit oder Konditional und ein Verbindungswort (bo, ale, że …)', ex_ai_fix: 'Text von der KI korrigieren lassen', ex_ai_login: 'Mit Konto kann die KI deinen Text korrigieren.', ex_ai_sc: 'Bitte korrigiere meinen Text Satz für Satz und erkläre kurz die Fehler.', ex_ai_open: 'Wklej swój tekst, a ja go poprawię.', ex_s_how: 'Sprich laut etwa eine Minute (5–8 Sätze) – allein, mit jemandem oder im KI-Gespräch. Danach schätzt du dich ehrlich ein.', ex_s_ai: 'Mit der KI sprechen', ex_s_rate: 'Wie ist es gelaufen?', ex_s_r1: 'Ich habe eine Minute gesprochen, fast ohne Pausen', ex_s_r2: 'Es ging, mit ein paar Pausen und Lücken', ex_s_r3: 'Schwierig – nur einzelne Sätze',
       ex_result: 'Ergebnis', ex_pass: 'Zdane! Bestanden!', ex_fail: 'Noch nicht ganz – aber du bist auf dem Weg!', ex_pass_d: 'Gratulacje! Das ist eine Probeprüfung der App, kein offizielles Zertifikat – aber ein richtig gutes Zeichen. Probier es ruhig noch einmal mit neuen Aufgaben.', ex_tip_listen: 'Tipp: Hören übst du am besten mit den Szenen und dem Radio-Link der Städte – und mit „Langsam sprechen“ aus.', ex_tip_gram: 'Tipp: Die Grammatik-Lücken kommen aus „Fälle“ und „Aspekt“. Ein paar Runden davon helfen sofort.', ex_tip_read: 'Tipp: Lies die Kapitel aus Anias Buch zuerst ohne Übersetzung.', ex_tip_write: 'Tipp: Achte auf Anrede, Bitte oder Frage, Gruß – und schreib mindestens 30 Wörter.', ex_tip_speak: 'Tipp: Erledige die Sprech-Missionen der Städte – am besten mit echten Menschen.', ex_disclaimer: 'Hinweis: Die echte staatliche Prüfung (certyfikatpolski.pl) ist länger und anders bewertet.',
-      vs_src: 'Stimme der App', vs_dev: 'Gerät', vs_d: 'Gosia und Darek sind natürliche polnische Stimmen (kostenlos, offen lizenziert). Sie sprechen alle Wörter, Sätze, Szenen und Buchkapitel. Ohne Netz oder bei freien Antworten spricht dein Gerät.', vs_on_d: 'Alle Wörter, Sätze, Szenen und Kapitel kommen jetzt von dieser Stimme. Was sie nicht kennt (z. B. KI-Antworten) oder offline noch nicht geladen ist, spricht die Gerätestimme.', vs_native: 'Dazu {n} Sätze mit echter Stimme einer Muttersprachlerin aus Kraków – sie haben immer Vorrang.', vs_test: 'Probehören', vs_dev_more: 'Gerätestimme für alles andere:',
+      vs_src: 'Stimme der App', vs_dev: 'Gerät', vs_d: 'Gosia und Darek sind natürliche polnische Stimmen (kostenlos, offen lizenziert). Sie sprechen alle Wörter, Sätze, Szenen und Buchkapitel. Ohne Netz oder bei freien Antworten spricht dein Gerät.', vs_on_d: 'Alle Wörter, Sätze, Szenen und Kapitel kommen jetzt von dieser Stimme. Was sie nicht kennt (z. B. KI-Antworten) oder offline noch nicht geladen ist, spricht die Gerätestimme.', vs_native: 'Dazu {n} Sätze mit echter Stimme einer Muttersprachlerin aus Kraków – sie haben immer Vorrang.', vs_ios: 'Tipp fürs iPhone: Gosia und Darek sind auch bei stummgeschaltetem Klingelton zu hören. Die Gerätestimme schaltet iOS manchmal mit stumm.', learn_sent: 'Jetzt im Satz – hör zu und lies mit', vs_test: 'Probehören', vs_dev_more: 'Gerätestimme für alles andere:',
       due_city: 'Fällige Wörter wiederholen', due_none_city: 'In dieser Stadt ist heute kein Wort fällig – morgen wieder.', more_review: 'Fällige Wörter wiederholen', more_pre: 'Schon vorlernen: {c}', more_wait: '{c} ist für heute gefestigt – morgen geht es dort weiter. Bis dahin zählt alles hier auch.', more_title: 'Mehr für heute', more_d: 'Alles hier bringt dich weiter: Fällige Wörter machen Wörter „sicher“, neue Wörter der nächsten Stadt kannst du schon vorlernen – sie festigen sich dann parallel.',
       sure_title: 'Wie sicher sind die Wörter?', sure_ok: 'sicher', sure_build: 'im Aufbau', sure_new: 'neu', sure_tomorrow: 'morgen', sure_next: 'Nächste Wiederholung: {d}. Vorher kannst du gern üben – das hilft dem Gedächtnis, gibt aber noch keinen Punkt.', sure_d: 'Sicher (4 Punkte) wird ein Wort, wenn du es an mehreren Tagen mit wachsendem Abstand richtig weißt: nach 1, 2 und 4 Tagen. Einen Punkt gibt es nur, wenn das Wort dran ist – auch nach bestandener Prüfung. Fällige Wörter aus allen Städten findest du unter „Wiederholen“.',
       sync_keep: 'Dein bisheriger Fortschritt auf diesem Gerät bleibt beim Anmelden erhalten und wird mit dem Konto zusammengeführt – es geht nichts verloren.', sync_merged: 'Angemeldet – dein Fortschritt ist im Konto ({x} XP).', sync_app_hint: 'Hier in Safari ist noch kein Fortschritt. Hast du Polski Szlak als App installiert? Dann öffne die App und melde dich dort unter Ich → Geräte-Abgleich mit derselben E-Mail an – dein Fortschritt aus der App wird übernommen.',
@@ -310,7 +310,7 @@
       ex_title: 'B1 practice exam', ex_tile_d: 'Five parts like the real exam – without the stress', ex_start_btn: 'Go to the B1 practice exam', ex_intro: 'How far along are you on the way to B1? The practice exam has five parts like the state exam – just shorter, with no time pressure and instant feedback. You get different tasks every time.', ex_p_listen: 'Listening', ex_p_gram: 'Grammar', ex_p_read: 'Reading', ex_p_write: 'Writing', ex_p_speak: 'Speaking', ex_pd_listen: 'hear and understand 5 sentences', ex_pd_gram: '6 gaps with the right form', ex_pd_read: 'a short text with questions', ex_pd_write: 'a short message or email', ex_pd_speak: 'speak freely for a minute', ex_note: 'Pass: at least 60 % on average and at least 50 % in every part. Takes about 15 minutes.', ex_passed_once: 'already passed', ex_tries: 'attempts', ex_go: 'Let’s go', ex_l_ask: 'Listen: what does the sentence mean?', ex_g_ask: 'Which form fits the gap?', ex_words: 'words',
       ex_w_len: 'at least 30 words', ex_w_hi: 'a greeting (e.g. Dzień dobry, Cześć, Szanowni Państwo)', ex_w_ask: 'a question or request', ex_w_bye: 'a closing (e.g. Pozdrawiam)', ex_w_gram: 'past tense or conditional plus a linking word (bo, ale, że …)', ex_ai_fix: 'Have the AI correct your text', ex_ai_login: 'With an account, the AI can correct your text.', ex_ai_sc: 'Please correct my text sentence by sentence and briefly explain the mistakes.', ex_ai_open: 'Wklej swój tekst, a ja go poprawię.', ex_s_how: 'Speak out loud for about a minute (5–8 sentences) – on your own, with someone or in the AI conversation. Then rate yourself honestly.', ex_s_ai: 'Talk to the AI', ex_s_rate: 'How did it go?', ex_s_r1: 'I spoke for a minute, almost without pauses', ex_s_r2: 'It went OK, with a few pauses and gaps', ex_s_r3: 'Difficult – only single sentences',
       ex_result: 'Result', ex_pass: 'Zdane! Passed!', ex_fail: 'Not quite yet – but you’re on your way!', ex_pass_d: 'Gratulacje! This is the app’s practice exam, not an official certificate – but a really good sign. Feel free to try again with new tasks.', ex_tip_listen: 'Tip: practise listening with the scenes and each town’s radio link – and with “Speak slowly” switched off.', ex_tip_gram: 'Tip: the grammar gaps come from “Cases” and “Aspect”. A few rounds of those help straight away.', ex_tip_read: 'Tip: read the chapters of Ania’s book without the translation first.', ex_tip_write: 'Tip: remember the greeting, a request or question, a closing – and write at least 30 words.', ex_tip_speak: 'Tip: do the towns’ speaking missions – ideally with real people.', ex_disclaimer: 'Note: the real state exam (certyfikatpolski.pl) is longer and marked differently.',
-      vs_src: 'App voice', vs_dev: 'Device', vs_d: 'Gosia and Darek are natural Polish voices (free, openly licensed). They speak all words, sentences, scenes and book chapters. Offline or for free answers, your device speaks.', vs_on_d: 'All words, sentences, scenes and chapters now come from this voice. Anything it doesn’t know (e.g. AI replies) or hasn’t loaded offline is spoken by the device voice.', vs_native: 'Plus {n} sentences recorded by a native speaker from Kraków – these always play first.', vs_test: 'Listen', vs_dev_more: 'Device voice for everything else:',
+      vs_src: 'App voice', vs_dev: 'Device', vs_d: 'Gosia and Darek are natural Polish voices (free, openly licensed). They speak all words, sentences, scenes and book chapters. Offline or for free answers, your device speaks.', vs_on_d: 'All words, sentences, scenes and chapters now come from this voice. Anything it doesn’t know (e.g. AI replies) or hasn’t loaded offline is spoken by the device voice.', vs_native: 'Plus {n} sentences recorded by a native speaker from Kraków – these always play first.', vs_ios: 'Tip for iPhone: Gosia and Darek can be heard even with the ringer on silent. iOS sometimes mutes the device voice too.', learn_sent: 'Now in a sentence – listen and read along', vs_test: 'Listen', vs_dev_more: 'Device voice for everything else:',
       due_city: 'Review due words', due_none_city: 'No words are due in this city today – back tomorrow.', more_review: 'Review due words', more_pre: 'Get a head start: {c}', more_wait: '{c} is consolidated for today – it continues there tomorrow. Until then, everything here counts too.', more_title: 'More for today', more_d: 'Everything here moves you forward: due words make words “solid”, and you can already learn the next city’s new words – they consolidate in parallel.',
       sure_title: 'How solid are the words?', sure_ok: 'solid', sure_build: 'building', sure_new: 'new', sure_tomorrow: 'tomorrow', sure_next: 'Next review: {d}. Feel free to practise before then – it helps your memory but doesn’t give a point yet.', sure_d: 'A word becomes solid (4 points) when you know it on several days with growing gaps: after 1, 2 and 4 days. You only get a point when the word is due – even after passing the test. Due words from all cities are under “Review”.',
       sync_keep: 'Your existing progress on this device is kept when you sign in and merged with the account – nothing is lost.', sync_merged: 'Signed in – your progress is in your account ({x} XP).', sync_app_hint: 'There is no progress in Safari yet. Did you install Polski Szlak as an app? Then open the app and sign in there under Me → Device sync with the same email – your progress from the app will be taken over.',
@@ -483,7 +483,7 @@
     if (typeof speechSynthesis === 'undefined' || typeof SpeechSynthesisUtterance === 'undefined') { tlog('keine Sprachausgabe im Browser'); toast(t('tts_missing')); return; }
     if (!voice && !retry) pickVoice();
     if (!voice && !vcWarned && speechSynthesis.getVoices().length && !plVoices().length) { vcWarned = true; toast(t('vc_none_toast')); }
-    audioPlayback();
+    audioPlayback(); if (!retry) iosUnlock();
     try {
       /* Lief noch etwas: abbrechen und kurz warten – Safari verschluckt sonst den neuen Satz oder bleibt „hängen“ */
       var busy = speechSynthesis.speaking || speechSynthesis.pending;
@@ -505,6 +505,24 @@
   function audioPlayback() {
     try { if (navigator.audioSession && navigator.audioSession.type !== 'playback') { navigator.audioSession.type = 'playback'; tlog('Audio-Sitzung: playback'); } } catch (e) { tlog('Audio-Sitzung: ' + e); }
   }
+  /* 3.13 iPhone mit Stummschalter: Die Gerätestimme (speechSynthesis) wird von iOS stumm geschaltet, Medien (<audio>) nicht.
+     Ein kurzer stiller Ton über ein <audio>-Element – im Fingertipp gestartet – schaltet die Seite in die Medien-Wiedergabe;
+     zusammen mit audioSession „playback“ (iOS 16.4+/17) ist die Sprache dann auch bei stummem Klingelton zu hören. */
+  var SILENT = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==', silentEl = null;
+  function iosUnlock(why) {
+    if (!isApple()) return;
+    try {
+      if (!silentEl) { silentEl = new Audio(SILENT); silentEl.setAttribute('playsinline', ''); silentEl.preload = 'auto'; }
+      silentEl.currentTime = 0; var p = silentEl.play(); tlog('stiller Ton (' + (why || 'Sprache') + ')');
+      if (p && p.catch) p.catch(function (e) { tlog('stiller Ton abgelehnt: ' + (e && e.name)); });
+    } catch (e) { tlog('stiller Ton: ' + e); }
+  }
+  /* Erster Fingertipp entsperrt den Ton – auch für Sätze, die später automatisch (ohne Tipp) gesprochen werden */
+  (function () {
+    var done = false, h = function () { if (done) return; done = true; audioPlayback(); iosUnlock('erster Tipp'); ['pointerdown', 'touchend', 'keydown'].forEach(function (ev) { document.removeEventListener(ev, h, true); }); };
+    ['pointerdown', 'touchend', 'keydown'].forEach(function (ev) { document.addEventListener(ev, h, true); });
+    audioPlayback();
+  })();
   /* Ton-Test mit Diagnose (Ich → Stimme): zeigt, was der Browser meldet – für Fehlersuche per Bildschirmfoto */
   function ttsDiag() {
     var vs = []; try { vs = speechSynthesis.getVoices(); } catch (e) {}
@@ -1438,7 +1456,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '3.12', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '3.13', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<textarea maxlength="1000" rows="3" aria-label="' + esc(t('rep')) + '" placeholder="' + esc(t('rep_ph')) + '"></textarea>' +
@@ -1527,7 +1545,7 @@
     var vs = plVoices(), ios = isIOS(), and = /android/i.test(navigator.userAgent);
     return '<section class="card stack" id="voice"><h2>' + esc(t('vc')) + '</h2>' +
       '<div class="stack"><b>' + esc(t('vs_src')) + '</b><div class="seg" id="vs-src">' + segBtn('', t('vs_dev'), !S.vsrc) + segBtn('gosia', 'Gosia ♀', S.vsrc === 'gosia') + segBtn('darkman', 'Darek ♂', S.vsrc === 'darkman') + '</div>' +
-      '<p class="small muted">' + esc(S.vsrc ? t('vs_on_d') : t('vs_d')) + '</p>' + (AV && Object.keys(AV.native).length ? '<p class="small">🎙 ' + esc(t('vs_native').replace('{n}', Object.keys(AV.native).length)) + '</p>' : '') + (S.vsrc ? '<button class="btn" id="vs-test" style="justify-self:start">' + I.spk + esc(t('vs_test')) + '</button>' : '') + '</div>' +
+      '<p class="small muted">' + esc(S.vsrc ? t('vs_on_d') : t('vs_d')) + '</p>' + (!S.vsrc && isApple() ? '<p class="small">🔕 ' + esc(t('vs_ios')) + '</p>' : '') + (AV && Object.keys(AV.native).length ? '<p class="small">🎙 ' + esc(t('vs_native').replace('{n}', Object.keys(AV.native).length)) + '</p>' : '') + (S.vsrc ? '<button class="btn" id="vs-test" style="justify-self:start">' + I.spk + esc(t('vs_test')) + '</button>' : '') + '</div>' +
       (S.vsrc ? '<p class="small"><b>' + esc(t('vs_dev_more')) + '</b></p>' : '') +
       (vs.length ? '<label class="fld">' + esc(t('vc_pick')) + '<select id="vc-sel"><option value=""' + (!S.voice ? ' selected' : '') + '>' + esc(t('vc_auto')) + '</option>' + vs.map(function (v) { return '<option value="' + esc(v.name) + '"' + (S.voice && S.voice === v.name ? ' selected' : '') + '>' + esc(v.name) + '</option>'; }).join('') + '</select></label>' +
         '<div class="row"><button class="btn" id="vc-test">' + I.spk + esc(t('vc_test')) + '</button><button class="btn ghost" id="vc-diag">' + esc(t('vc_diag')) + '</button></div><pre id="vc-out" class="vc-out" hidden></pre><p class="small muted">' + esc(t('vc_d')) + (isApple() ? ' ' + esc(t('vc_apple')) : '') + '</p>'
@@ -2041,6 +2059,11 @@
     }
     return qs;
   }
+  function learnSentences(u, pick) {
+    var ws = pick.map(function (x) { return C.norm(String(x.w[0]).replace(/[?!.,]/g, '')); }).filter(function (w) { return w.length > 1; });
+    var sc = u.sentences.map(function (s2) { var n = C.norm(s2[0]); return { s: s2, hit: ws.filter(function (w) { return n.indexOf(w) >= 0; }).length, len: C.tokens(s2[0]).length }; });
+    return C.shuffle(sc, R).sort(function (a, b) { return (b.hit - a.hit) || (a.len - b.len); }).slice(0, 2).map(function (x) { return x.s; });
+  }
   function sentencesOf(uis) { var s = []; uis.forEach(function (ui) { s = s.concat(U[ui].sentences); }); return s; }
 
   /* ================================================================
@@ -2057,6 +2080,8 @@
       /* 3.5.1: Schwer = schon beim Kennenlernen selbst schreiben statt nur antippen */
       if (S.diff === 'hard') qs = qs.concat(C.shuffle(pick, R).map(function (x) { return qMC(x, list, 'x2pl'); })).concat(C.shuffle(pick, R).slice(0, 4).map(qType));
       else qs = qs.concat(C.shuffle(pick, R).map(function (x) { return qMC(x, list, 'pl2x'); })).concat(C.shuffle(pick, R).slice(0, 3).map(function (x) { return S.diff === 'medium' ? qListen(x, list) : qMC(x, list, 'x2pl'); }));
+      /* 3.13: gleich von Anfang an kurze Sätze – zwei Sätze der Stadt, die die neuen Wörter enthalten: erst ansehen/anhören, dann selbst bauen */
+      learnSentences(u, pick).forEach(function (s2) { qs.push({ type: 'card', id: null, ask: t('learn_sent'), big: s2[0], sub: L([s2[1], s2[2]]), say: s2[0], small: true, bigPl: true }); qs.push(qBuild(s2)); });
       return runGame({ title: t('learn'), qs: qs, unit: ui });
     }
     /* 3.1.2: Abfragen nur mit Wörtern, die man schon kennengelernt hat (sonst erst „Neue Wörter“) */
@@ -2429,7 +2454,7 @@
 
   function drawCard(q, area) {
     area.innerHTML = '<button class="btn primary block" id="nx">' + esc(t('next')) + '</button>';
-    document.getElementById('nx').onclick = function () { if (!S.cards[q.id]) { S.cards[q.id] = { box: 0, due: today(), seen: 0, wrong: 0 }; wlog('n'); } G.i++; drawQ(); };
+    document.getElementById('nx').onclick = function () { if (q.id && !S.cards[q.id]) { S.cards[q.id] = { box: 0, due: today(), seen: 0, wrong: 0 }; wlog('n'); } G.i++; drawQ(); };
   }
   function drawMC(q, area) {
     area.innerHTML = '<div class="opts">' + q.opts.map(function (o, i) { return '<button class="opt" data-i="' + i + '" lang="' + (looksPl(o, q) ? 'pl' : S.base) + '">' + esc(o) + '</button>'; }).join('') + '</div>';
@@ -3323,6 +3348,7 @@
 
   function boot() {
     if (REVIEW) { needS3(function () { renderReview(); }); needWrite(function () { renderReview(); }, true); needDlg(function () { renderReview(); }, true); renderReview(); if (!RAW.polacy && RAW.polacyLazy) needPolacy(function () { renderReview(); }); return; }
+    if (isApple() && !S.vsrc && !S.vsrcAuto) { S.vsrc = 'gosia'; S.vsrcAuto = 1; save(); } /* 3.13: iPhone einmalig auf Gosia (Tondatei ignoriert den Stummschalter); eigene Wahl danach bleibt */
     startSafety(); sbFromHash(); if (S.vsrc) needAV(); else setTimeout(function () { needAV(); }, 3000); /* 3.9: Muttersprachler-Aufnahmen auch ohne App-Stimme */
     /* Erst zeichnen, wenn Szlak 2/3 da sind (aus dem Cache: Millisekunden) – spätestens nach 1,2 s; kommt es später, Startseite neu zeichnen */
     var first = false;

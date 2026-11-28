@@ -483,6 +483,24 @@ with sync_playwright() as p:
     (ok if re.search('echter Stimme|native speaker from Krak', np_.inner_text('#voice')) else bad)('Einstellungen nennen die Muttersprachler-Aufnahmen')
     nx.close()
 
+    # ---------- 3.13 iPhone mit Stummschalter + Sätze schon in der ersten Runde ----------
+    ix = b.new_context(user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1', viewport={'width': 390, 'height': 844}, has_touch=True)
+    ip = ix.new_page(); ip.on('pageerror', lambda e: errors.append(str(e)))
+    ip.add_init_script("""window.__pl = []; HTMLMediaElement.prototype.play = function () { window.__pl.push(this.src.slice(0, 22)); setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); };
+      navigator.audioSession = { type: 'auto', state: 'inactive' }; window.__tts = []; try { speechSynthesis.speak = (u) => window.__tts.push(u.text); } catch (e) {}""")
+    ip.goto(URL); ip.wait_for_selector('#ob-go')
+    st = ip.evaluate("() => [navigator.audioSession.type, window.PSApp.state().vsrc]")
+    (ok if st == ['playback', 'gosia'] else bad)('iPhone: Audio-Sitzung „playback“ und Stimme Gosia als Standard: %s' % st)
+    ip.click('#ob-why [data-v="travel"]')
+    (ok if 'data:audio/wav;base64,' in ip.evaluate("() => window.__pl") else bad)('iPhone: erster Tipp spielt stillen Ton (entsperrt Ton trotz Stummschalter)')
+    ip.evaluate("() => { const s = window.PSApp.state(); s.vsrc = ''; }")
+    ip.evaluate("() => { window.__pl = []; window.PSApp.startMode('learn', 0); }"); ip.wait_for_timeout(600)
+    pl = ip.evaluate("() => window.__pl")
+    (ok if any(x.startswith('data:audio/wav') for x in pl) else bad)('Gerätestimme auf dem iPhone: vor dem Sprechen stiller Ton: %s' % pl[:2])
+    qs = ip.evaluate("() => window.PSApp.game().qs.map(q => q.type + (q.small ? ':satz' : ''))")
+    (ok if qs.count('card:satz') == 2 and qs.count('build') == 2 and qs[-1] == 'build' else bad)('Erste Lernrunde endet mit 2 Sätzen (ansehen + bauen): %s' % qs[-4:])
+    ix.close()
+
     # ---------- 3.12 Hördialog in Szlak 1 (nachgeladen aus data-dialogi.json) ----------
     dx = b.new_context(); dp = dx.new_page(); dp.on('pageerror', lambda e: errors.append(str(e)))
     dp.add_init_script("window.__pl = []; HTMLMediaElement.prototype.play = function () { window.__pl.push(this.src); setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); };")
