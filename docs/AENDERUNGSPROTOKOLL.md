@@ -1,5 +1,9 @@
 # Polski Szlak – Änderungsprotokoll
 
+## 3.15 · 28.11.2026 · Weitere Spezialwörter ausgemustert
+
+- Wie 3.14 (`units[].off`, Fortschritt bleibt): bia żubr → chmura (Satz „W lesie żyje żubr.“ → „Na niebie jest dużo chmur.“); sop mewa → parasol; bie połonina, GOPR, kompas → ścieżka, iść pieszo, zawrócić. Tondateien ergänzt. Service Worker Cache v3-15.
+
 ## 3.14 · 28.11.2026 · Malbork: nützlichere Wörter
 
 - Anlass: „Wozu braucht man die Kreuzritter?“ – Krzyżacy, zbroja, rycerz, król, królowa werden **ausgemustert** (`units[].off`): Sie bleiben an ihrer Position in den Daten (Fortschritt hängt an `Stadt:Position`, progress_lock bleibt grün), erscheinen aber nicht mehr in Lernen, Wiederholung, Reife, Übersicht und Prüfmodus. Neu hinten angehängt: audioprzewodnik, godziny otwarcia, czynne, nieczynne, szatnia. Satz „Zamek zbudowali Krzyżacy …“ ersetzt durch „Jakie są godziny otwarcia zamku?“.

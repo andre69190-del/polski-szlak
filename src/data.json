@@ -2418,6 +2418,11 @@
      "zima",
      "Winter",
      "winter"
+    ],
+    [
+     "chmura",
+     "Wolke",
+     "cloud"
     ]
    ],
    "sentences": [
@@ -2427,9 +2432,9 @@
      "Today it's cold and snowing."
     ],
     [
-     "W lesie żyje żubr.",
-     "Im Wald lebt ein Wisent.",
-     "A bison lives in the forest."
+     "Na niebie jest dużo chmur.",
+     "Am Himmel sind viele Wolken.",
+     "There are lots of clouds in the sky."
     ],
     [
      "Latem jest gorąco.",
@@ -2648,7 +2653,10 @@
       ]
      }
     ]
-   }
+   },
+   "off": [
+    14
+   ]
   },
   {
    "id": "lub",
@@ -4560,6 +4568,11 @@
      "przyjechać",
      "ankommen (mit Fahrzeug)",
      "to arrive (by vehicle)"
+    ],
+    [
+     "parasol",
+     "Sonnenschirm, Regenschirm",
+     "sunshade, umbrella"
     ]
    ],
    "sentences": [
@@ -4815,7 +4828,10 @@
       ]
      }
     ]
-   }
+   },
+   "off": [
+    24
+   ]
   },
   {
    "id": "mal",
@@ -7628,6 +7644,21 @@
      "wodospad",
      "Wasserfall",
      "waterfall"
+    ],
+    [
+     "ścieżka",
+     "Pfad, Weg",
+     "path"
+    ],
+    [
+     "iść pieszo",
+     "zu Fuß gehen",
+     "to walk, go on foot"
+    ],
+    [
+     "zawrócić",
+     "umkehren",
+     "to turn back"
     ]
    ],
    "sentences": [
@@ -7883,7 +7914,12 @@
       ]
      }
     ]
-   }
+   },
+   "off": [
+    4,
+    22,
+    28
+   ]
   },
   {
    "id": "prz",
@@ -35167,6 +35203,16 @@
   }
  ],
  "news": [
+  {
+   "v": "3.15",
+   "date": "2026-11-28",
+   "de": [
+    "Weitere Wörter für den Alltag: In Białystok „chmura“ (Wolke) statt Wisent, am Meer „parasol“ (Sonnen-/Regenschirm) statt Möwe, in den Bergen „ścieżka“ (Pfad), „iść pieszo“ (zu Fuß gehen) und „zawrócić“ (umkehren) statt Bergwiese, Kompass und Bergwacht-Abkürzung."
+   ],
+   "en": [
+    "More everyday words: in Białystok “chmura” (cloud) instead of bison, at the seaside “parasol” (sunshade/umbrella) instead of seagull, in the mountains “ścieżka” (path), “iść pieszo” (to go on foot) and “zawrócić” (to turn back) instead of mountain meadow, compass and the mountain-rescue acronym."
+   ]
+  },
   {
    "v": "3.14",
    "date": "2026-11-28",
