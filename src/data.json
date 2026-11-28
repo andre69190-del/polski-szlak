@@ -35204,6 +35204,18 @@
  ],
  "news": [
   {
+   "v": "3.16",
+   "date": "2026-11-28",
+   "de": [
+    "Neu bei jedem Gespräch: „Rolle übernehmen“. Die App spricht die andere Person, du sprichst deine Sätze ins Mikrofon und siehst sofort, welche Wörter erkannt wurden. Zuerst nur mit Übersetzung – den polnischen Text kannst du dir zeigen lassen.",
+    "Die App startet schneller: Kultur-Spiele (Wer bin ich?, Wahr oder falsch, Zeitstrahl …) werden erst bei Bedarf geladen."
+   ],
+   "en": [
+    "New in every conversation: “Take a role”. The app speaks the other person, you say your lines into the microphone and see right away which words were recognised. First with the translation only – you can show the Polish text.",
+    "The app starts faster: culture games (Who am I?, True or false, Timeline …) are loaded only when needed."
+   ]
+  },
+  {
    "v": "3.15",
    "date": "2026-11-28",
    "de": [

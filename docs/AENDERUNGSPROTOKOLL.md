@@ -1,5 +1,11 @@
 # Polski Szlak – Änderungsprotokoll
 
+## 3.16 · 28.11.2026 · Rolle übernehmen, schnellerer Start
+
+- **Rolle übernehmen** (`renderRole`, auf jeder Gesprächsseite „Ich bin …“): Die Zeilen der anderen Person spielt die App (Gosia/Darek nach Rolle, automatisch weiter), eigene Zeilen zeigen zuerst nur die Übersetzung; Mikrofon → Spracherkennung pl-PL → Anteil erkannter Wörter mit farbiger Wortanzeige (`wdiffHtml`), „Nochmal“/„Weiter“. Ohne Spracherkennung: laut sagen und selbst bewerten. Ergebnis je Rolle in `S.dlgRole["<id>:<rolle>"]` (mergeSave: Maximum), XP. Nach dem Mikrofon wird die Audio-Sitzung wieder auf „playback“ gestellt (iPhone-Lautsprecher).
+- **Platz geschaffen:** Kultur-Daten (Personen, Wahr/Falsch, Zeitstrahl, Orte, Höher/Tiefer) in `data-kultura.json` ausgelagert, 4 s nach dem Start im Hintergrund geladen, spätestens beim ersten Spiel/Reiter, der sie braucht (`needCult`). Kern jetzt ca. 198 KB statt 227 KB (gzip). Dockerfile, Service Worker, Sicherheitsprüfung ergänzt.
+- Service Worker Cache v3-16.
+
 ## 3.15 · 28.11.2026 · Weitere Spezialwörter ausgemustert
 
 - Wie 3.14 (`units[].off`, Fortschritt bleibt): bia żubr → chmura (Satz „W lesie żyje żubr.“ → „Na niebie jest dużo chmur.“); sop mewa → parasol; bie połonina, GOPR, kompas → ścieżka, iść pieszo, zawrócić. Tondateien ergänzt. Service Worker Cache v3-15.

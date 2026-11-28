@@ -41,6 +41,12 @@ def main():
         lazy['writeLazy'] = 'data-pisanie.json'; lazy['writeN'] = len(wr)
         with open(os.path.join(ROOT, 'data-pisanie.json'), 'w', encoding='utf-8') as f:
             json.dump(wr, f, ensure_ascii=False, separators=(',', ':'))
+    # 3.16: Kultur (Personen, Wahr/Falsch, Zeitstrahl, Orte, Höher/Tiefer) wird nachgeladen (data-kultura.json, ca. 30 KB gzip)
+    cu = lazy.pop('culture', None)
+    if cu is not None:
+        lazy['cultLazy'] = 'data-kultura.json'
+        with open(os.path.join(ROOT, 'data-kultura.json'), 'w', encoding='utf-8') as f:
+            json.dump(cu, f, ensure_ascii=False, separators=(',', ':'))
     # 3.12: Hördialoge von Szlak 1 und 2 werden nachgeladen (data-dialogi.json); die Orte tragen nur das Merkmal "dl"
     dlg = {}
     def _strip(u):

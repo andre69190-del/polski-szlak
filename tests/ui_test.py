@@ -511,6 +511,18 @@ with sync_playwright() as p:
     dp.wait_for_timeout(400); dp.click('#dl-all'); dp.wait_for_timeout(500)
     pl = dp.evaluate("() => window.__pl")
     (ok if len(pl) == 6 and '/audio/darkman/' in pl[0] and '/audio/gosia/' in pl[1] else bad)('Rezeptionist = Darek, Touristin = Gosia')
+    # 3.16 Rolle übernehmen (Spracherkennung nachgebaut: erkennt genau den Zielsatz)
+    dp.evaluate("""() => { window.webkitSpeechRecognition = function () { const me = this; this.start = () => setTimeout(() => {
+        const cur = document.querySelector('.dl-line.on'); const u = window.PSApp.data().units[0].listen; const i = [...document.querySelectorAll('.dl-line')].indexOf(cur);
+        const txt = u.lines[i][1]; const r = [{ transcript: txt }]; me.onresult && me.onresult({ results: [r] }); me.onend && me.onend(); }, 10); }; window.SpeechRecognition = window.webkitSpeechRecognition; }""")
+    dp.click('[data-role="1"]'); dp.wait_for_selector('#dr-mic')
+    for _ in range(12):
+        if dp.locator('.banner').count(): break
+        if dp.locator('#dr-mic').count(): dp.click('#dr-mic'); dp.wait_for_selector('#dr-next')
+        if dp.locator('#dr-next').count(): dp.click('#dr-next')
+        dp.wait_for_timeout(150)
+    st = dp.evaluate("() => window.PSApp.state().dlgRole")
+    (ok if dp.locator('.banner').count() and st and st.get('waw:1') == 100 else bad)('Rolle übernehmen: Touristin gesprochen, 100 %% gespeichert: %s' % st)
     dx.close()
 
     # ---------- 3.5 Weiterlernen statt warten, „sicher“ erklärt ----------

@@ -25,6 +25,13 @@
   var PI_URL = 'data-pisanie.json', piWait = null, piOff = false;
   /* 3.12: Hördialoge Szlak 1/2 aus data-dialogi.json (Orte tragen nur "dl"); DLM wird bei jedem loadData eingesetzt */
   var DL_URL = 'data-dialogi.json', dlWait = null, DLM = null;
+  /* 3.16: Kultur-Daten aus data-kultura.json – wird kurz nach dem Start im Hintergrund geholt, spätestens beim ersten Spiel, das sie braucht */
+  var CU_URL = 'data-kultura.json', cuWait = null, CU_MODES = ['whoami', 'tf', 'timeline', 'hl', 'pin', 'memo_p', 'memo_y', 'daily', 'duel', 'face'];
+  function needCult(cb, quiet) {
+    if (RAW.culture || !RAW.cultLazy) return cb();
+    if (!cuWait) cuWait = fetch(CU_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { RAW.culture = j; delete RAW.cultLazy; loadData(); }, function (e) { cuWait = null; throw e; });
+    cuWait.then(cb, function () { if (!quiet) toast(t('lazy_fail')); });
+  }
   function needDlg(cb, quiet) {
     if (DLM || !RAW.dlgLazy) return cb();
     if (!dlWait) dlWait = fetch(DL_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) { DLM = j; loadData(); }, function (e) { dlWait = null; throw e; });
@@ -196,6 +203,7 @@
       pi_title: 'Schreibwerkstatt', pi_tile_d: 'E-Mails, Nachrichten, Meinungen – wie in der B1-Prüfung', pi_intro: 'Echte Texte schreiben: erst selbst, dann mit der Musterlösung vergleichen. Mit Konto korrigiert die KI deinen Text und erklärt jeden Fehler.', pi_points: 'Das gehört hinein:', pi_min: 'Ziel: {n} Wörter', pi_check: 'Fertig – prüfen', pi_last: 'Letzten Text laden', pi_self: 'Deine Prüfung', pi_ai: 'Von der KI korrigieren lassen', pi_ai_d: 'Zählt wie eine Nachricht im KI-Gespräch (Tageslimit).', pi_ai_busy: 'Die KI liest deinen Text …', pi_ai_login: 'Mit Konto (Ich → Geräte-Abgleich) korrigiert die KI deinen Text und erklärt die Fehler.', pi_ai_old: 'Die KI-Korrektur wird gerade eingerichtet – bald verfügbar. Bis dahin: Musterlösung vergleichen.', pi_ai_err: 'Die KI ist gerade nicht erreichbar. Versuch es später noch einmal.', pi_score: 'Bewertung der KI', pi_errs: 'Fehler und Erklärung', pi_noerr: 'Keine Fehler gefunden – stark!', pi_corr: 'Korrigierte Fassung', pi_model: 'Musterlösung', pi_tr: 'Übersetzung', pi_again: 'Neu schreiben', pi_list: 'Alle Aufgaben', pi_best: 'Bestes', pi_listen: 'Vorlesen',
       dl_tile: 'Gespräch hören', dl_tile_d: 'Zwei Stimmen, ein Alltagsgespräch, drei Fragen', dl_intro: 'Hör zu, wie {a} und {b} sprechen – erst ohne Text. Dann beantworte die Fragen. Den Text kannst du jederzeit aufklappen.', dl_play: 'Gespräch anhören', dl_show: 'Text anzeigen', dl_perfect: 'Alles verstanden – super Ohren!', dl_ok: 'Gut! Hör dir die Stelle noch einmal mit Text an.',
       b1_title: 'Weg zu B1', b1_d: 'Alles zusammen: Wörter, Orte, Hören, Lesen, Schreiben, Sprechen und die Probeprüfung. Tippe auf eine Zeile, um dort weiterzumachen.', b1_words: 'Wörter sicher', b1_cities: 'Orte geschafft', b1_listen: 'Hören (Gespräche)', b1_read: 'Lesen (Buchkapitel)', b1_write: 'Schreiben (Werkstatt)', b1_speak: 'Sprechen (Szenen)', b1_exam: 'Probeprüfung (bestes)', b1_later: 'Kommt in Szlak 3 – erst die Orte davor schaffen.', b1_tip_words: 'Tipp: Wiederholen macht Wörter sicher – ein paar Minuten am Tag reichen.', b1_tip_cities: 'Tipp: Die nächste Stadt bringt neue Wörter und Situationen.', b1_tip_listen: 'Tipp: Ein Gespräch hören dauert nur drei Minuten – mit Kopfhörern am besten.', b1_tip_read: 'Tipp: Ein Buchkapitel am Abend trainiert das Lesen nebenbei.', b1_tip_write: 'Tipp: Eine kurze E-Mail in der Schreibwerkstatt bringt am meisten für die Prüfung.', b1_tip_speak: 'Tipp: Szenen laut mitsprechen – oder im KI-Gespräch frei reden.',
+      dr_title: 'Rolle übernehmen', dr_d: 'Die App spricht die andere Person, du sprichst deine Sätze ins Mikrofon. Erst nur mit Übersetzung – den polnischen Text kannst du dir zeigen lassen.', dr_as: 'Ich bin {n}', dr_you: 'Du bist {n}', dr_me: 'du', dr_your_turn: 'Du bist dran – sag es auf Polnisch.', dr_show: 'Text zeigen', dr_self: 'Sag den Satz laut und bewerte dich dann selbst.', dr_selfbtn: 'Ohne Mikrofon', dr_again_line: 'Nochmal', dr_great: 'Stark gesprochen!', dr_ok: 'Gut! Übe die markierten Wörter noch einmal.',
       vc_diag: 'Ton-Test mit Diagnose'
     },
     en: {
@@ -330,6 +338,7 @@
       pi_title: 'Writing workshop', pi_tile_d: 'Emails, messages, opinions – like in the B1 exam', pi_intro: 'Write real texts: first on your own, then compare with the model answer. With an account, the AI corrects your text and explains every mistake.', pi_points: 'What to include:', pi_min: 'Target: {n} words', pi_check: 'Done – check', pi_last: 'Load last text', pi_self: 'Your check', pi_ai: 'Have the AI correct it', pi_ai_d: 'Counts like one message in the AI chat (daily limit).', pi_ai_busy: 'The AI is reading your text …', pi_ai_login: 'With an account (Me → Device sync), the AI corrects your text and explains the mistakes.', pi_ai_old: 'AI correction is being set up – coming soon. Until then: compare with the model answer.', pi_ai_err: 'The AI can’t be reached right now. Please try again later.', pi_score: 'AI rating', pi_errs: 'Mistakes and explanation', pi_noerr: 'No mistakes found – great!', pi_corr: 'Corrected version', pi_model: 'Model answer', pi_tr: 'Translation', pi_again: 'Write again', pi_list: 'All tasks', pi_best: 'Best', pi_listen: 'Read aloud',
       dl_tile: 'Listen to a conversation', dl_tile_d: 'Two voices, an everyday conversation, three questions', dl_intro: 'Listen to {a} and {b} talking – first without the text. Then answer the questions. You can open the text at any time.', dl_play: 'Play conversation', dl_show: 'Show text', dl_perfect: 'You understood everything – great ears!', dl_ok: 'Good! Listen to that part again with the text.',
       b1_title: 'Road to B1', b1_d: 'Everything together: words, places, listening, reading, writing, speaking and the practice exam. Tap a row to continue there.', b1_words: 'Words solid', b1_cities: 'Places completed', b1_listen: 'Listening (conversations)', b1_read: 'Reading (book chapters)', b1_write: 'Writing (workshop)', b1_speak: 'Speaking (scenes)', b1_exam: 'Practice exam (best)', b1_later: 'Comes in Szlak 3 – complete the places before it first.', b1_tip_words: 'Tip: reviewing makes words solid – a few minutes a day are enough.', b1_tip_cities: 'Tip: the next town brings new words and situations.', b1_tip_listen: 'Tip: a conversation only takes three minutes – best with headphones.', b1_tip_read: 'Tip: a book chapter in the evening trains reading on the side.', b1_tip_write: 'Tip: a short email in the writing workshop helps most for the exam.', b1_tip_speak: 'Tip: say the scenes out loud – or talk freely in the AI chat.',
+      dr_title: 'Take a role', dr_d: 'The app speaks the other person, you say your lines into the microphone. First with the translation only – you can show the Polish text.', dr_as: 'I am {n}', dr_you: 'You are {n}', dr_me: 'you', dr_your_turn: 'Your turn – say it in Polish.', dr_show: 'Show text', dr_self: 'Say the sentence out loud, then rate yourself.', dr_selfbtn: 'Without microphone', dr_again_line: 'Again', dr_great: 'Well spoken!', dr_ok: 'Good! Practise the marked words once more.',
       vc_diag: 'Sound test with diagnostics'
     }
   };
@@ -619,6 +628,7 @@
     var jw = C.weekKey(today()); if (S.jokerWeek !== jw) { S.jokers = { five0: 3, freeze: 3, hint: 3 }; S.jokerWeek = jw; save(); }
     if (!S.onboarded) return renderOnboarding();
     if (tab === 'home') return renderHome();
+    if (RAW.cultLazy && (tab === 'land' || tab === 'duel' || tab === 'face')) return needCult(function () { render(arg); });
     if (tab === 'city') return renderCity(arg);
     if (tab === 'practice') return renderPractice();
     if (tab === 'album') return renderAlbum();
@@ -632,6 +642,7 @@
     if (tab === 'letter') return renderLetter(arg);
     if (tab === 'read') return renderRead(arg);
     if (tab === 'dialog') return renderDialog(arg);
+    if (tab === 'role') return DR ? renderRole() : go('home');
     if (tab === 'cert') return renderCert(arg);
     if (tab === 'exam') return renderExam();
     if (tab === 'write') return RAW.writeLazy ? needWrite(function () { if (tab === 'write') renderWrite(arg); }) : renderWrite(arg);
@@ -1101,10 +1112,10 @@
      Mit Tondateien: weibliche Rollen Gosia, männliche Darek (auch ohne gewählte App-Stimme); sonst Gerätestimme in einem Stück. */
   var dlAns = null, dlShow = false;
   function dlSrc(l, who) { var k = audioKey(l[1]); return AV && AV.keys[k] ? 'audio/' + (who[l[0]][1] === 'f' ? 'gosia' : 'darkman') + '/' + k + '.mp3' : null; }
-  function dlPlay(ls, who, from, only) {
+  function dlPlay(ls, who, from, only, done) {
     var list = ls.slice(from || 0, only ? (from || 0) + 1 : ls.length);
     if (!list.every(function (l) { return dlSrc(l, who); })) return ttsSpeak(list.map(function (l) { return l[1]; }).join(' '));
-    var i = 0; (function next() { if (i >= list.length) return markLine(-1); var l = list[i++]; markLine(ls.indexOf(l)); playClip(dlSrc(l, who), !!S.slow, next, function () { ttsSpeak(list.slice(i - 1).map(function (x) { return x[1]; }).join(' ')); }); })();
+    var i = 0; (function next() { if (i >= list.length) { markLine(-1); if (done) done(); return; } var l = list[i++]; markLine(ls.indexOf(l)); playClip(dlSrc(l, who), !!S.slow, next, function () { ttsSpeak(list.slice(i - 1).map(function (x) { return x[1]; }).join(' ')); }); })();
     function markLine(n) { document.querySelectorAll('.dl-line').forEach(function (e, j) { e.classList.toggle('on', j === n); }); }
   }
   function renderDialog(ui) {
@@ -1117,6 +1128,7 @@
       '<span class="eyebrow">🎧 ' + esc(t('dl_tile')) + (D.reviewed && D.reviewed[u.id + ':dl'] ? ' · ✓ ' + esc(t('rev_ok')) : ' · Beta') + '</span><h1>' + esc(L(dl.t)) + '</h1>' +
       '<p class="small muted">' + esc(t('dl_intro').replace('{a}', who[0][0]).replace('{b}', who[1][0])) + '</p>' +
       '<div class="row"><button class="btn primary" id="dl-all">' + I.spk + esc(t('dl_play')) + '</button><label class="row small"><input type="checkbox" id="dl-slow"' + (S.slow ? ' checked' : '') + '> ' + esc(t('slow')) + '</label></div>' +
+      '<section class="card stack"><b>🎙 ' + esc(t('dr_title')) + '</b><p class="small muted">' + esc(t('dr_d')) + '</p><div class="row">' + who.map(function (w, wi) { var b = S.dlgRole && S.dlgRole[u.id + ':' + wi]; return '<button class="btn" data-role="' + wi + '">' + esc(t('dr_as').replace('{n}', w[0])) + (b != null ? ' <span class="badge good num">' + b + '%</span>' : '') + '</button>'; }).join('') + '</div></section>' +
       '<details class="card" id="dl-txt"' + (dlShow || dlAns.done ? ' open' : '') + '><summary style="cursor:pointer;font-weight:700">' + esc(t('dl_show')) + '</summary><div class="stack dl-log" style="margin-top:10px">' + dl.lines.map(function (l, i) {
         return '<div class="dl-line ' + (who[l[0]][1] === 'f' ? 'f' : 'm') + '"><b class="small">' + esc(who[l[0]][0]) + '</b><button class="rd-pl" data-i="' + i + '" lang="pl">' + esc(l[1]) + '</button><span class="small muted">' + esc(S.base === 'en' ? l[3] : l[2]) + '</span></div>';
       }).join('') + '</div></details>' +
@@ -1144,6 +1156,67 @@
     };
     var ag = document.getElementById('dl-again'); if (ag) ag.onclick = function () { dlAns = null; renderDialog(ui); };
     var tc = document.getElementById('dl-chat'); if (tc) tc.onclick = function () { stopAll(); dlAns = null; startMode('chat', ui); };
+    document.querySelectorAll('[data-role]').forEach(function (b) { b.onclick = function () { stopAll(); DR = { ui: ui, role: +b.getAttribute('data-role'), i: 0, res: {}, show: false }; tab = 'role'; renderRole(); window.scrollTo(0, 0); }; });
+  }
+  /* ---------- 3.16 Rolle übernehmen: Die App spricht die andere Person, du sprichst deine Zeilen ins Mikrofon ----------
+     Bewertung je Zeile über die Spracherkennung (Anteil richtig erkannter Wörter, wie beim Sprechen-Üben); ohne Erkennung: selbst bewerten. */
+  var DR = null;
+  function renderRole() {
+    var u = U[DR.ui]; if (!u || !u.listen) return go('home');
+    var dl = u.listen, who = dl.who, me = DR.role, L2 = dl.lines, i = DR.i, done = i >= L2.length;
+    var Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+    var html = '<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(L(dl.t)) + '</button>' +
+      '<span class="eyebrow">🎙 ' + esc(t('dr_title')) + ' · <span class="num">' + Math.min(i + 1, L2.length) + '/' + L2.length + '</span></span><h1>' + esc(t('dr_you').replace('{n}', who[me][0])) + '</h1>' +
+      '<section class="stack dl-log">' + L2.slice(0, Math.min(i + 1, L2.length)).map(function (l, k) {
+        var mine = l[0] === me, r = DR.res[k], cur = k === i && !done;
+        var txt = mine && cur && !DR.show && r == null ? '<span class="muted">' + esc(t('dr_your_turn')) + '</span>' : '<span lang="pl">' + esc(l[1]) + '</span>';
+        return '<div class="dl-line ' + (who[l[0]][1] === 'f' ? 'f' : 'm') + (cur ? ' on' : '') + '"><b class="small">' + esc(who[l[0]][0]) + (mine ? ' (' + esc(t('dr_me')) + ')' : '') + '</b>' + txt +
+          '<span class="small muted">' + esc(S.base === 'en' ? l[3] : l[2]) + '</span>' + (mine && r != null ? '<span class="small num">' + (r >= 70 ? '✓ ' : '○ ') + r + ' %</span>' : '') + (mine && cur && DR.heard ? '<span class="small">' + DR.heard + '</span>' : '') + '</div>';
+      }).join('') + '</section>';
+    if (done) {
+      var ks = Object.keys(DR.res), avg = ks.length ? Math.round(ks.reduce(function (a, k) { return a + DR.res[k]; }, 0) / ks.length) : 0;
+      if (!DR.saved) { DR.saved = 1; S.dlgRole = S.dlgRole || {}; var key = u.id + ':' + me, first = S.dlgRole[key] == null; S.dlgRole[key] = Math.max(S.dlgRole[key] || 0, avg); addXp(first ? 20 : 8); markActive(); save(); toast('+' + (first ? 20 : 8) + ' XP'); DR.avg = avg; }
+      html += '<div class="banner pop"><strong class="num">' + DR.avg + ' %</strong> · ' + esc(DR.avg >= 70 ? t('dr_great') : t('dr_ok')) + '</div><div class="row"><button class="btn primary" id="dr-other">' + esc(t('dr_as').replace('{n}', who[1 - me][0])) + '</button><button class="btn" id="dr-again">' + esc(t('again')) + '</button></div>';
+    } else if (L2[i][0] !== me) {
+      html += '<div class="row"><button class="btn" id="dr-replay">' + I.spk + esc(t('listen_again')) + '</button><button class="btn primary" id="dr-next">' + esc(t('next')) + ' →</button></div>';
+    } else if (DR.res[i] == null) {
+      html += '<div class="stack">' + (Rec && !DR.self ? '<button class="btn primary block" id="dr-mic">' + I.mic + esc(t('inp_say')) + '</button>' : '<p class="small muted">' + esc(t('dr_self')) + '</p>') +
+        '<div class="row">' + (DR.show ? '<button class="btn" id="dr-hear">' + I.spk + esc(t('listen_again')) + '</button>' : '<button class="btn ghost" id="dr-show">' + esc(t('dr_show')) + '</button>') +
+        (Rec && !DR.self ? '<button class="btn ghost" id="dr-noself">' + esc(t('dr_selfbtn')) + '</button>' : '<button class="btn primary" id="dr-sok">' + esc(t('inp_ok')) + '</button><button class="btn" id="dr-sno">' + esc(t('dr_again_line')) + '</button>') + '</div></div>';
+    } else {
+      html += '<div class="row"><button class="btn" id="dr-retry">↺ ' + esc(t('dr_again_line')) + '</button><button class="btn primary" id="dr-next">' + esc(t('next')) + ' →</button></div>';
+    }
+    shell(html);
+    var $ = function (id) { return document.getElementById(id); }, b;
+    var next = function () { DR.i++; DR.show = false; DR.heard = ''; renderRole(); var lg = document.querySelector('.dl-line.on'); if (lg) lg.scrollIntoView({ block: 'nearest' }); autoPlay(); };
+    function autoPlay() { if (DR.i < L2.length && L2[DR.i][0] !== me) { var k = DR.i; dlPlay(L2, who, k, true, function () { if (DR && DR.i === k && tab === 'role') next(); }); } }
+    $('back').onclick = function () { stopAll(); DR = null; tab = 'dialog'; renderDialog(u ? U.indexOf(u) : 0); };
+    if ((b = $('dr-next'))) b.onclick = function () { stopAll(); next(); };
+    if ((b = $('dr-replay'))) b.onclick = function () { dlPlay(L2, who, i, true); };
+    if ((b = $('dr-show'))) b.onclick = function () { DR.show = true; renderRole(); };
+    if ((b = $('dr-hear'))) b.onclick = function () { dlPlay(L2, who, i, true); };
+    if ((b = $('dr-noself'))) b.onclick = function () { DR.self = true; renderRole(); };
+    if ((b = $('dr-sok'))) b.onclick = function () { DR.res[i] = 80; DR.show = true; renderRole(); };
+    if ((b = $('dr-sno'))) b.onclick = function () { DR.show = true; dlPlay(L2, who, i, true); renderRole(); };
+    if ((b = $('dr-retry'))) b.onclick = function () { delete DR.res[i]; DR.heard = ''; renderRole(); };
+    if ((b = $('dr-other'))) b.onclick = function () { DR = { ui: DR.ui, role: 1 - me, i: 0, res: {}, show: false }; renderRole(); window.scrollTo(0, 0); };
+    if ((b = $('dr-again'))) b.onclick = function () { DR = { ui: DR.ui, role: me, i: 0, res: {}, show: false }; renderRole(); window.scrollTo(0, 0); };
+    if ((b = $('dr-mic'))) b.onclick = function () {
+      stopAll(); b.disabled = true;
+      try {
+        var rec = new Rec(); rec.lang = 'pl-PL'; rec.interimResults = false; rec.maxAlternatives = 3;
+        rec.onresult = function (e) {
+          var alts = []; for (var k = 0; k < e.results[0].length; k++) alts.push(e.results[0][k].transcript);
+          var target = L2[i][1], best = 0;
+          alts.forEach(function (a) { var d = C.wordDiff(target, a), n = d.filter(function (x) { return x.ok; }).length; best = Math.max(best, Math.round(n / Math.max(1, d.length) * 100)); });
+          DR.res[i] = best; DR.heard = wdiffHtml(target, alts, best >= 70); DR.show = true; audioPlayback(); renderRole();
+        };
+        rec.onerror = function () { audioPlayback(); DR.self = true; renderRole(); };
+        rec.onend = function () { audioPlayback(); var m = $('dr-mic'); if (m) m.disabled = false; };
+        rec.start();
+      } catch (e) { DR.self = true; renderRole(); }
+    };
+    if (DR.i === 0 && !DR.started) { DR.started = 1; autoPlay(); }
   }
 
   /* ---------- 3.11 „Weg zu B1“: alle Fertigkeiten auf einen Blick (nur aus vorhandenen Daten, nichts Neues gespeichert) ---------- */
@@ -1457,7 +1530,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '3.15', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '3.16', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<textarea maxlength="1000" rows="3" aria-label="' + esc(t('rep')) + '" placeholder="' + esc(t('rep_ph')) + '"></textarea>' +
@@ -2072,6 +2145,7 @@
      ================================================================ */
   var lastMode = null;
   function startMode(mode, ui) {
+    if (RAW.cultLazy && CU_MODES.indexOf(mode) >= 0) return needCult(function () { startMode(mode, ui); });
     lastMode = { m: mode, ui: ui };
     var n = S.len, u = ui != null ? U[ui] : null, list = ui != null ? wordsOf(ui) : null, pool = poolOpen(), qs;
     if (pool.length < 8) pool = pool.concat(wordsOf(Math.min(1, U.length - 1)));
@@ -3350,6 +3424,7 @@
   function boot() {
     if (REVIEW) { needS3(function () { renderReview(); }); needWrite(function () { renderReview(); }, true); needDlg(function () { renderReview(); }, true); renderReview(); if (!RAW.polacy && RAW.polacyLazy) needPolacy(function () { renderReview(); }); return; }
     if (isApple() && !S.vsrc && !S.vsrcAuto) { S.vsrc = 'gosia'; S.vsrcAuto = 1; save(); } /* 3.13: iPhone einmalig auf Gosia (Tondatei ignoriert den Stummschalter); eigene Wahl danach bleibt */
+    setTimeout(function () { needCult(function () {}, true); }, 4000);
     startSafety(); sbFromHash(); if (S.vsrc) needAV(); else setTimeout(function () { needAV(); }, 3000); /* 3.9: Muttersprachler-Aufnahmen auch ohne App-Stimme */
     /* Erst zeichnen, wenn Szlak 2/3 da sind (aus dem Cache: Millisekunden) – spätestens nach 1,2 s; kommt es später, Startseite neu zeichnen */
     var first = false;

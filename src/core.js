@@ -334,7 +334,7 @@
     o.xp = max(nw.xp, ol.xp); o.unlocked = max(nw.unlocked, ol.unlocked); o.letterSeen = max(nw.letterSeen, ol.letterSeen); o.diarySeen = max(nw.diarySeen, ol.diarySeen);
     o.onboarded = !!(nw.onboarded || ol.onboarded); o.tour = !!(nw.tour || ol.tour); o.letterQuiz = max(nw.letterQuiz, ol.letterQuiz);
     if (ol.plv != null && (nw.plv == null || ol.plv > nw.plv)) o.plv = ol.plv;
-    ['active', 'weekXp', 'boss', 'plBest', 'best', 'read', 'dlg'].forEach(function (k) { each(k, max); });
+    ['active', 'weekXp', 'boss', 'plBest', 'best', 'read', 'dlg', 'dlgRole'].forEach(function (k) { each(k, max); });
     /* 3.9 Tagesrunde: der Stand mit dem späteren Tag gewinnt, am selben Tag die längere Serie */
     var sa = obj(nw.streak), sb = obj(ol.streak);
     if (sa.last || sb.last) o.streak = (sa.last || '') > (sb.last || '') ? sa : (sb.last || '') > (sa.last || '') ? sb : ((sa.n | 0) >= (sb.n | 0) ? sa : sb);
