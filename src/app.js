@@ -474,7 +474,13 @@
     a.onerror = fail; a.onended = function () { if (onEnd) onEnd(); };
     try { var p = a.play(); if (p && p.catch) p.catch(fail); } catch (e) { fail(); }
   }
+  /* 3.17: gleiche Ansage nicht doppelt – derselbe Text innerhalb von 1,2 s wird ignoriert (Doppelauslösung) */
+  var SAID = {};
+  /* Nach richtiger Antwort zur Bestätigung vorsprechen – aber nicht, wenn das Wort die Frage war (Hören) oder gerade erst zu hören war */
+  function confirmSay(q) { if (q.hideText && q.say) return; if (saidAgo(q.a) > 45000) speak(q.a); }
+  function saidAgo(text) { var k = C.norm(String(text || '')); return SAID[k] ? Date.now() - SAID[k] : Infinity; }
   function speak(text, slow) {
+    var k = C.norm(String(text || '')); if (!slow && SAID[k] && Date.now() - SAID[k] < 1200) return; SAID[k] = Date.now();
     var src = audioFor(text), sl = !!(slow || S.slow);
     if (src) return playClip(src, sl, null, function () { ttsSpeak(text, slow); });
     ttsSpeak(text, slow);
@@ -507,7 +513,7 @@
       ttsKeep.push(u); if (ttsKeep.length > 5) ttsKeep.shift();
       tlog('sprich: ' + String(text).slice(0, 30) + (v0 ? ' · Stimme ' + v0.name : ' · ohne feste Stimme'));
       if (busy) setTimeout(function () { speechSynthesis.speak(u); }, 80); else speechSynthesis.speak(u);
-      if (!retry) setTimeout(function () { if (!started && !speechSynthesis.speaking) { tlog('nach 1,5 s kein Start – zweiter Versuch'); ttsSpeak(text, slow, true); } }, 1500);
+      if (!retry) setTimeout(function () { if (!started && !speechSynthesis.speaking) { tlog('nach 1,5 s kein Start – zweiter Versuch'); try { speechSynthesis.cancel(); } catch (e) {} ttsSpeak(text, slow, true); } }, 1500);
     } catch (e) { tlog('ausnahme: ' + e); toast(t('tts_missing')); }
   }
   /* iPhone/iPad: Web-Apps laufen sonst in der Audio-Sitzung „ambient“ – die folgt dem Stumm-Schalter, die Sprachausgabe
@@ -1530,7 +1536,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '3.16', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '3.17', SITE = 'https://polski.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<textarea maxlength="1000" rows="3" aria-label="' + esc(t('rep')) + '" placeholder="' + esc(t('rep_ph')) + '"></textarea>' +
@@ -2584,7 +2590,7 @@
         var ok = C.norm(opts[+b.getAttribute('data-i')]) === C.norm(q.a);
         area.querySelectorAll('button').forEach(function (bb) { bb.disabled = true; if (bb.hasAttribute('data-i') && C.norm(opts[+bb.getAttribute('data-i')]) === C.norm(q.a)) bb.classList.add('right'); });
         if (!ok) b.classList.add('wrong');
-        if (ok) speak(q.a);
+        if (ok) confirmSay(q);
         answer(q, ok, ok ? '' : q.a, '', 0.7);
       };
     });
@@ -2611,7 +2617,7 @@
           var alts = []; for (var i = 0; i < e.results[0].length; i++) alts.push(e.results[0][i].transcript);
           var ok = alts.some(function (a) { var r = chk(a, q.a, {}); return r.ok || C.lev(C.norm(a, true), C.norm(q.a, true)) <= Math.max(1, Math.round(q.a.length * 0.15)); });
           document.getElementById('heard').innerHTML = wdiffHtml(q.a, alts, ok);
-          lock(); if (ok) speak(q.a);
+          lock(); if (ok) confirmSay(q);
           answer(q, ok, ok ? '' : q.a);
         };
         rec.onerror = function () { selfRate(); };
@@ -2653,7 +2659,7 @@
         var built = picked.map(function (i) { return q.tiles[i]; }).join(' '), ok = C.sameSentence(built, q.a);
         area.querySelectorAll('button').forEach(function (b) { b.disabled = true; });
         answer(q, ok, ok ? '' : q.a);
-        if (ok) speak(q.a);
+        if (ok) confirmSay(q);
       };
     }
     paint();
@@ -2724,7 +2730,7 @@
     if (q.id && !g.players) grade(q.id, ok);
     if (ok && q.id && g.learned.length < 3) { var x = byId(q.id); if (x) g.learned.push(x.w); }
     if (!ok && q.sayAfter) speak(q.sayAfter);
-    if (ok && q.sayAfter && q.type === 'mc') speak(q.sayAfter);
+    if (ok && q.sayAfter && q.type === 'mc' && saidAgo(q.sayAfter) > 45000) speak(q.sayAfter); /* 3.17: nur, wenn das Wort nicht schon kurz vorher zu hören war */
     if (g.cfg.timer) { g.i++; setTimeout(function () { if (G === g) drawQ(); }, ok ? 250 : 900); return; } /* PATCH007 */
     var fb = document.getElementById('fb'), html = '<div class="feedback ' + (ok ? 'ok' : 'no') + ' pop" role="status"><span class="h">' + esc(ok ? t('right') : t('wrong')) + (ok && xp ? ' <span class="num small">+' + xp + ' XP</span>' : '') + '</span>';
     if (note) html += '<span>' + esc(note) + '</span>';

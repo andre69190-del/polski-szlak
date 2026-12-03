@@ -35204,6 +35204,16 @@
  ],
  "news": [
   {
+   "v": "3.17",
+   "date": "2026-12-03",
+   "de": [
+    "Weniger Wiederholungen beim Vorsprechen: Bei Hör-Aufgaben wird das Wort nach der richtigen Antwort nicht noch einmal gesagt, und ein Wort, das du gerade erst gehört hast, kommt nicht gleich wieder – statt dreimal „dzień dobry“ hörst du es pro Runde höchstens zweimal."
+   ],
+   "en": [
+    "Less repetition: in listening tasks the word isn’t said again after a correct answer, and a word you’ve just heard isn’t repeated straight away – instead of “dzień dobry” three times you hear it at most twice per round."
+   ]
+  },
+  {
    "v": "3.16",
    "date": "2026-11-28",
    "de": [

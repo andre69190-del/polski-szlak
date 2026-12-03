@@ -1,5 +1,12 @@
 # Polski Szlak – Änderungsprotokoll
 
+## 3.17 · 03.12.2026 · Kein dreifaches Vorsprechen
+
+- Anlass: In einer Lernrunde hörte man z. B. „dzień dobry“ dreimal hintereinander (Karte, „Was bedeutet das?“, und nach der richtigen Antwort noch einmal).
+- `confirmSay(q)`: Bestätigungs-Vorsprechen nach richtiger Antwort entfällt, wenn das Wort selbst die Frage war (Hören/Diktat, auch mit Antippen) oder in den letzten 45 s schon zu hören war (`saidAgo`). Gilt für Antippen-, Sprech- und Satzbau-Antworten sowie „Wie sagt man das auf Polnisch?“ (`sayAfter`). Bei falscher Antwort wird weiterhin vorgesprochen.
+- `speak()`: derselbe Text innerhalb von 1,2 s wird nicht doppelt gestartet. Gerätestimme: Vor dem zweiten Startversuch wird der erste abgebrochen (verhindert doppelte Ansage auf langsamen Geräten).
+- Test: Lernrunde (Leicht) – jedes Wort höchstens zweimal. Service Worker Cache v3-17.
+
 ## 3.16 · 28.11.2026 · Rolle übernehmen, schnellerer Start
 
 - **Rolle übernehmen** (`renderRole`, auf jeder Gesprächsseite „Ich bin …“): Die Zeilen der anderen Person spielt die App (Gosia/Darek nach Rolle, automatisch weiter), eigene Zeilen zeigen zuerst nur die Übersetzung; Mikrofon → Spracherkennung pl-PL → Anteil erkannter Wörter mit farbiger Wortanzeige (`wdiffHtml`), „Nochmal“/„Weiter“. Ohne Spracherkennung: laut sagen und selbst bewerten. Ergebnis je Rolle in `S.dlgRole["<id>:<rolle>"]` (mergeSave: Maximum), XP. Nach dem Mikrofon wird die Audio-Sitzung wieder auf „playback“ gestellt (iPhone-Lautsprecher).

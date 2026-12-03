@@ -501,6 +501,26 @@ with sync_playwright() as p:
     (ok if qs.count('card:satz') == 2 and qs.count('build') == 2 and qs[-1] == 'build' else bad)('Erste Lernrunde endet mit 2 Sätzen (ansehen + bauen): %s' % qs[-4:])
     ix.close()
 
+    # ---------- 3.17 Kein dreifaches Vorsprechen: nach richtiger Antwort nur, wenn das Wort nicht gerade erst zu hören war ----------
+    sx = b.new_context(locale='de-DE'); sp = sx.new_page(); sp.on('pageerror', lambda e: errors.append(str(e)))
+    sp.add_init_script("""window.__said = []; HTMLMediaElement.prototype.play = function () { setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); };
+      speechSynthesis.speak = function (u) { window.__said.push(u.text); setTimeout(() => { u.onstart && u.onstart(); u.onend && u.onend(); }, 5); };""")
+    sp.goto(URL); sp.wait_for_selector('#ob-go'); sp.click('#ob-why [data-v="travel"]'); sp.click('#ob-goal [data-v="3"]'); sp.click('#ob-go'); sp.wait_for_selector('.city-head')
+    sp.evaluate("() => { const s = window.PSApp.state(); s.diff = 'easy'; s.vsrc = ''; window.PSApp.startMode('learn', 0); }")
+    for _ in range(40):
+        g = sp.evaluate("() => { const g = window.PSApp.game(); if (!g) return null; const q = g.qs[g.i]; return q ? { type: q.type, a: q.a } : null; }")
+        if not g or g['type'] not in ('card', 'mc'): break
+        sp.wait_for_timeout(350)
+        if g['type'] == 'card': sp.click('#nx')
+        else:
+            sp.evaluate("(a) => { for (const b of document.querySelectorAll('.opt')) if (b.textContent.trim() === a) { b.click(); return; } }", g['a']); sp.wait_for_timeout(350)
+            if sp.locator('#next').count(): sp.click('#next')
+    said = sp.evaluate("() => window.__said")
+    from collections import Counter as _Cn
+    mx = max(_Cn([x for x in said if len(x) < 20]).values()) if said else 0
+    (ok if said and mx <= 2 else bad)('Lernrunde: jedes Wort höchstens 2× vorgesprochen (Karte + „Was bedeutet das?“): max %d' % mx)
+    sx.close()
+
     # ---------- 3.12 Hördialog in Szlak 1 (nachgeladen aus data-dialogi.json) ----------
     dx = b.new_context(); dp = dx.new_page(); dp.on('pageerror', lambda e: errors.append(str(e)))
     dp.add_init_script("window.__pl = []; HTMLMediaElement.prototype.play = function () { window.__pl.push(this.src); setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); };")
